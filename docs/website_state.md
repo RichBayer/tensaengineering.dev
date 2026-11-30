@@ -55,6 +55,8 @@ Blog images, none of which exist yet:
 - Rich states the GitHub account is on the free plan; not checked in billing settings. As far as known, Pages from a private repository needs a paid plan; not tested.
 - Public contact address: `contact@tensaengineering.dev`, through Cloudflare Email Routing, configured and tested before the Contact page was published.
 
+- 2026-11-29: Google Analytics 4 deployed at `b4f4772`, GitHub Pages run #83 SUCCESS. Analytics requires explicit visitor consent and loads only on the official HTTPS domain. Privacy policy at `/privacy.html`; privacy settings available in all 26 content-page footers. Live event collection, consent withdrawal and cookie removal verified through owner browser testing. Detailed configuration and evidence are maintained in `docs/logs/website_seo.md`.
+
 ## Open decisions
 
 - Whether to move the internal docs to a private repository. The exclude hides them from the website only.
