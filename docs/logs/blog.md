@@ -1,40 +1,43 @@
 # Blog — V2 work log
 
 ## Purpose
-Prove TENSA's practical Blog with an approved, sourced AI Coding article, then a category page and Blog home, keeping all unpublished paths out of navigation and sitemap.
+Prove TENSA's practical Blog with sourced AI Coding articles, a category page and Blog home, keeping unpublished paths out of navigation and sitemap.
 
 ## Gates
 | Gate | Status | Evidence and limits |
 | --- | --- | --- |
-| B1: Article #1 topic and source packet approved | PASS | 2026-10-11 decision in Blog branch `docs/planning/blog_strategy.md` |
-| B2: current provider/account statements reverified | OPEN | Official sources and account wording need fresh checks before publication |
-| B3: branch updated from main without losing approved Blog research | OPEN | The Blog branch has newer `blog_*` files and older shared docs; integrate main locally before publication, not after every log save |
-| B4: proof article drafted and reviewed | OPEN | No public Blog HTML exists on main |
-| B5: category/home, links/metadata and publication checked | OPEN | No Blog URLs should enter public nav or sitemap until approved real pages |
+| B1: Article #1 topic and source packet approved | PASS | 2026-10-11 decision in Blog-branch `docs/planning/blog_strategy.md` |
+| B2: current provider/account statements reverified | OPEN | December ChatGPT correction staged; verify all provider statements, account wording and links before release |
+| B3: branch updated from main without losing approved Blog research | OPEN | Local reconciliation pending |
+| B4: proof article drafted and reviewed | OPEN | Article #1 revised draft staged; Article #2 drafted, initial owner feedback positive; final review and HTML pending |
+| B5: category/home, links/metadata and publication checked | OPEN | No Blog HTML, navigation or sitemap changes authorized yet |
 
 ## Last session
-2026-11-21: V2 integrated on `main` at `ccbd4c1` after Grok and Claude final PASS reviews. Owner's Legion `main blog` check PASS with clean/synchronized state and log-save SAFE; `main website_seo` also PASS. GitHub Pages [run 44935871438](https://github.com/RichBayer/tensaengineering.dev/actions/runs/44935871438) succeeded; owner verified both `/scripts/session_check.py` and `/scripts/session_check.html` return HTTP 404. Blog feature branch was not reconciled and no Blog HTML was created.
+- 2026-11-21: V2 integrated at `ccbd4c1`; Grok and Claude final PASS, owner Legion main Blog/SEO checks PASS, Pages run [44935871438](https://github.com/RichBayer/tensaengineering.dev/actions/runs/44935871438) succeeded; checker URLs returned 404. Historical evidence only, not today's local-state certification.
+- 2026-12-01 phone-only: recovered approved Article #1 from Blog strategy (roughly lines 1219–1340); targeted ChatGPT policy revision staged as `01-why-ai-coding-uses-up-your-usage-limit.md` in [Drive /ChatGPT/TENSA Blog Drafts](https://drive.google.com/drive/folders/1OCgcxAYUYwPNu687r4kBc4Ntw96USB8l). Upload/listing confirmed; full content reconciliation and source freshness pending. Original strategy remains unchanged. Drive test file moved to Trash.
+- Editorial research saved on Blog branch: `docs/planning/blog_editorial_research.md`, commit `929d37af`, 38 lines, exact readback PASS. Historical keyword evidence recovered from strategy; editorial examples are qualitative, not measured causal results.
+- Article #2, Claude Code Memory: Why It Still Forgets Your Project: `docs/planning/blog_article_02_claude_code_memory.md`, commit `7273ad61`, 112 lines, exact readback PASS; includes source packet and 855-word proposed public copy. Owner heard draft aloud and said it reads well; will reread personally tonight. Not final approval.
+- Owner authorized phone-only drafting and separately authorized this single main-log save without Legion SAFE check. No public changes or Blog merge authorized.
 
 ## Decisions in force
-- Approved October 11 article: `/blog/ai-coding/why-ai-coding-uses-up-your-usage-limit.html`; do not choose a historical candidate title or restart finished reader research.
-- Source packet: usage mechanics first; continuity/repeated work is qualified secondary reporting. No unsupported savings numbers or assumptions about plan/chat usage.
-- The three Blog-specific files (`blog_strategy.md`, `blog_reader_experience.md`, `blog_engagement_strategy.md`) are authoritative on `feature/blog-public-foundation`; shared `seo_topic_map.md`, `content_style_guide.md` and `page_inventory.md` are newer on `main` until reconciled.
-- The **approved Article #1 draft text** is already written: Blog-branch `docs/planning/blog_strategy.md`, under `Source Packet: Article #1` → `Approved draft text, 2026-10-11` (about lines 1219–1340). The document exceeds connector whole-file limits; read that section in chunks or locally, do not regenerate from scratch. Delete the draft block **only after** the published article HTML exists and approval allows source-file editing.
-- No unmeasured usage/cost-saving claims or teaser for a planned comparison; confirm ChatGPT plan-limit and Grok Usage account wording on publication day.
-- Avoid: overwriting divergent branch work, unverified provider claims, publishing empty categories, early nav/sitemap additions, or launching RSS/comments/newsletter/affiliates.
+- Article #1 approved route: `/blog/ai-coding/why-ai-coding-uses-up-your-usage-limit.html`. Preserve approved October 11 text except ChatGPT-related corrections; do not regenerate from scratch. Oversized strategy must be edited locally; delete its draft block only after approved published HTML exists.
+- Usage mechanics first; qualify repeated-work reports; no unmeasured savings or teaser. Reverify ChatGPT and Grok account wording and provider documentation on publication day.
+- Blog answers immediate reader question with useful takeaway; deeper workflows link to existing Knowledge Base rather than duplicate it. Length follows reader need, not arbitrary SEO target. Use actual canonical context guide route `/knowledge-base/ai-operations/context-engineering-ai-project-continuity.html`.
+- Blog-specific strategy, reader experience and engagement docs authoritative on Blog branch; shared SEO, style, inventory and other current standards authoritative on main until reconciled. Editorial supplement and Article #2 source packet are additional evidence, not new operating rules.
+- Avoid overwriting divergent work, unsupported claims, empty categories, early navigation/sitemap additions, RSS/comments/newsletter/affiliates.
 
 ## Next
-State: V2 logs now live on `main` at `ccbd4c1`; Blog implementation remains on `feature/blog-public-foundation`, divergent and unreconciled. Its current local working tree, ahead/behind and uncommitted files are **unverified**; last validated local state applies only to `main` before these log updates.
-After Rich supplies fresh local Blog-branch status: merge current `main` **into** `feature/blog-public-foundation` locally, preserve its approved Blog-specific research/draft, validate shared standards and do not rebase, force-push or merge unfinished Blog into `main`. Then reread the approved draft, recheck official source pages, four GitHub issues and provider/account wording; build Article #1, then category and Blog home, subject to Rich's editing and publication approval.
+Branch: `feature/blog-public-foundation`; last verified draft commit `7273ad61`. Current Legion branch, working tree, uncommitted files and ahead/behind are unverified for both branches. No current session checker or SAFE verdict obtained; owner exception covers phone-only drafting and this main log save, not publication or arbitrary future main edits.
+- Immediate next action: research candidate Article #3, Claude Pro vs Max: Do You Really Need to Upgrade? Historical Keyword Planner research in Blog strategy supports purchase intent; verify current Anthropic plans, pricing, limits, workload tradeoffs and sources before proposing/drafting. Candidate, not approved publication title. Distinguish documented facts from anecdote; do not assert universal plan value. Continue phone-only draft work within owner-approved scope; no HTML/publishing.
+- Tonight on Legion: obtain fresh local checks, reconcile remote commits without overwriting local work, merge current main into Blog branch locally (no rebase/force), verify Drive Article #1 against approved original and targeted correction, owner reread Article #2, reverify sources/links and approve article scope before formatting. Then build approved articles, category and home, preview and validate per operating rules; merge/publish only with separate owner approval.
 
 ## Read before working
-- `docs/planning/blog_strategy.md` — **read on Blog branch**, approved source packet.
-- `docs/planning/blog_reader_experience.md` — **Blog branch**, article and index patterns.
-- `docs/planning/blog_engagement_strategy.md` — **Blog branch**, CTA/disclosures.
-- `docs/planning/seo_topic_map.md` — read newer **main** version until merged, topic intent.
-- `docs/planning/content_style_guide.md` — read newer **main** version until merged, public voice and claims.
-- `docs/planning/content_source_map.md` — page-specific evidence and linked project claims.
-Follow to page inventory, indexing strategy, internal links, actual HTML and official sources when required.
+- `docs/planning/blog_strategy.md` — Blog branch; historical research and Article #1 approved source packet, read relevant ranges.
+- `docs/planning/blog_reader_experience.md` — Blog branch; article/index patterns.
+- `docs/planning/blog_engagement_strategy.md` — Blog branch; CTA/disclosures.
+- `docs/planning/blog_editorial_research.md` — Blog branch; editorial research and owner scope decision.
+- `docs/planning/blog_article_02_claude_code_memory.md` — Blog branch; draft and evidence, do not restart.
+- `docs/planning/content_source_map.md` — current main; follow to current style, SEO topic map, inventory, information architecture, linking standards, actual HTML and official sources as required.
 
 ## Closeout updates
-V2 main integration checks passed on 2026-11-21; B2–B5 remain OPEN. After actual Blog reconciliation and approved Article #1 publication, record corresponding commit, content and validation evidence. Keep Blog lane open until launch is complete.
+2026-12-01 handoff: B1 PASS; B2–B5 OPEN. Blog lane remains open; menu unchanged. Main log update is owner-authorized phone exception, not local SAFE certification. Fresh thread must verify recorded remote evidence; local reconciliation, final review, source checks, HTML validation and deployment remain pending. Main log-only commit may trigger Pages rebuild; no public content change or deployment verification claimed.
