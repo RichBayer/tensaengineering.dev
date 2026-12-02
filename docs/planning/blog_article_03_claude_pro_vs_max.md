@@ -46,7 +46,7 @@ Upgrading increases available usage. It does not guarantee better code, fewer mi
 
 Anthropic's subscription lineup has changed. If you have been reading older comparisons of Max 5x and Max 20x, check the current plans before making a decision.
 
-As of December 1, 2026, Anthropic lists the following US web subscription prices:
+As of December 2, 2026, Anthropic lists the following US web subscription prices:
 
 | Plan | Monthly price | Included usage relative to Pro |
 | --- | ---: | --- |
@@ -104,7 +104,7 @@ An upgrade is not the only option. Anthropic also offers optional usage credits,
 
 Set a spending limit if you enable this option. Do not assume that the subscription price caps all charges once additional billing is enabled.
 
-There is another important distinction: monthly API credits included with Max or Ultra are not the same as usage credits for Claude Code or the Claude apps. Direct API billing is also separate from subscription usage. Check which account Claude Code is authenticated with and review the [billing documentation](https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan) before enabling additional charges.
+There is another important distinction: the $100 in monthly API credits included with Max and $200 included with Ultra are not the same as usage credits for Claude Code or the Claude apps. Direct API billing is also separate from subscription usage. Check which account Claude Code is authenticated with. If `ANTHROPIC_API_KEY` is set in your environment, Claude Code can use API billing instead of your subscription. Review the [billing documentation](https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan) before enabling additional charges.
 
 ## How to decide
 
