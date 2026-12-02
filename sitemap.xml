@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://tensaengineering.dev/</loc>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://tensaengineering.dev/about.html</loc>
@@ -14,6 +15,7 @@
   </url>
   <url>
     <loc>https://tensaengineering.dev/projects/neurocore.html</loc>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://tensaengineering.dev/projects/argus-acli.html</loc>
@@ -22,10 +24,16 @@
     <loc>https://tensaengineering.dev/projects/argus-lab.html</loc>
   </url>
   <url>
+    <loc>https://tensaengineering.dev/projects/driveline.html</loc>
+    <lastmod>2026-11-21</lastmod>
+  </url>
+  <url>
     <loc>https://tensaengineering.dev/knowledge-base/</loc>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://tensaengineering.dev/glossary/</loc>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://tensaengineering.dev/story/</loc>
@@ -34,13 +42,27 @@
     <loc>https://tensaengineering.dev/knowledge-base/ai-operations/</loc>
   </url>
   <url>
-    <loc>https://tensaengineering.dev/knowledge-base/ai-operations/how-to-keep-ai-from-losing-project-context.html</loc>
+    <loc>https://tensaengineering.dev/knowledge-base/ai-operations/context-engineering-ai-project-continuity.html</loc>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://tensaengineering.dev/knowledge-base/persistent-ai-memory/</loc>
   </url>
   <url>
     <loc>https://tensaengineering.dev/knowledge-base/controlled-ai-systems/</loc>
+  </url>
+  <url>
+    <loc>https://tensaengineering.dev/knowledge-base/controlled-ai-systems/why-ai-coding-agents-need-enforced-boundaries.html</loc>
+  </url>
+  <url>
+    <loc>https://tensaengineering.dev/knowledge-base/controlled-ai-systems/why-passing-tests-is-not-software-acceptance.html</loc>
+  </url>
+  <url>
+    <loc>https://tensaengineering.dev/knowledge-base/controlled-ai-systems/recovering-from-failed-ai-coding-tasks.html</loc>
+  </url>
+  <url>
+    <loc>https://tensaengineering.dev/knowledge-base/controlled-ai-systems/from-coding-agents-to-supervised-engineering.html</loc>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://tensaengineering.dev/knowledge-base/local-first-ai/</loc>
@@ -56,5 +78,12 @@
   </url>
   <url>
     <loc>https://tensaengineering.dev/knowledge-base/neurocore-architecture/</loc>
+  </url>
+  <url>
+    <loc>https://tensaengineering.dev/knowledge-base/controlled-ai-systems/agent-operations-engineering-history.html</loc>
+  </url>
+  <url>
+    <loc>https://tensaengineering.dev/privacy.html</loc>
+    <lastmod>2026-11-29</lastmod>
   </url>
 </urlset>

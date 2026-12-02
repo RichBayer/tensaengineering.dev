@@ -47,12 +47,15 @@ Blog images, none of which exist yet:
 ## Deployment and exposure
 
 - GitHub Pages builds from `main` at the repository root, deploy from a branch. Verified 2026-10-10.
+- 2026-11-03: Driveline four-article release `7a849d3` deployed through successful GitHub Pages run 47; Rich confirmed the live articles and layout. Search-engine indexing was not verified.
 - Custom domain `tensaengineering.dev` through the `CNAME` file. DNS is at Cloudflare. HTTPS is enabled.
 - The Pages settings page showed "DNS Check in Progress" for the custom domain on 2026-10-10 while the site was live. Not investigated.
 - `_config.yml` excludes `docs/` and `README.md` from the published site (commit `b5fe6b3`, Pages build 38). Verified 2026-10-10: the internal doc addresses return 404.
 - The repository is public on GitHub, so every branch and every file under `docs/` is readable there.
 - Rich states the GitHub account is on the free plan; not checked in billing settings. As far as known, Pages from a private repository needs a paid plan; not tested.
 - Public contact address: `contact@tensaengineering.dev`, through Cloudflare Email Routing, configured and tested before the Contact page was published.
+
+- 2026-11-29: Google Analytics 4 deployed at `b4f4772`, GitHub Pages run #83 SUCCESS. Analytics requires explicit visitor consent and loads only on the official HTTPS domain. Privacy policy at `/privacy.html`; privacy settings available in all 26 content-page footers. Live event collection, consent withdrawal and cookie removal verified through owner browser testing. Detailed configuration and evidence are maintained in `docs/logs/website_seo.md`.
 
 ## Open decisions
 

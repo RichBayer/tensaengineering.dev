@@ -1,31 +1,16 @@
-# TENSA Website: Now
+# TENSA Website: Now — V2 menu
 
-Updated: 2026-10-10
+Updated: 2026-11-21. This file on `main` is the active-path menu; details and next actions belong only in the logs. Read `docs/ai-operations/operating_rules.md`; choose the lane Rich requests (ask only if unspecified).
 
-Two lanes. Ask Rich which one before reading anything else.
+1. **Website SEO** — improve industry vocabulary and non-branded discoverability without breaking published routes. Branch `main` for approved publication; log `docs/logs/website_seo.md`.
+2. **Blog** — create approved AI Coding Article #1 using existing research. Branch `feature/blog-public-foundation`; log `docs/logs/blog.md`. This branch has older shared docs and newer Blog-specific research; see the log for safe reconciliation.
+3. **Knowledge Base Articles** — choose and develop sourced articles from existing topic plans. Plan/review from `main`; log `docs/logs/knowledge_base.md`.
+4. **Local AI Model Recommender** — resume the static VRAM-to-model tool. Historical plan on `docs/linux-calculator-toolkit-plan`; log `docs/logs/model_recommender.md` on `main`.
 
-## Website lane
+**Closed (do not repeat):** Nov 21 website repository cleanup `876581a`, KB style consolidation `18a8ffe`, publication `5845e58` / Pages #55 and owner live-page confirmation. Archive preservation and branch retirement passed. Context Engineering and four Driveline KB articles are already published. Do not reopen validation, stashes or branch archaeology without a concrete defect.
 
-- Active: none.
-- Next up, not started: AI Operations category / article index conversion. Move the long-form content on `/knowledge-base/ai-operations/` into its own article page and leave the category page as an index.
-- Branch: `feature/kb-ai-operations-index`, cut from `main`. Not created yet.
-- Read for it, all in `docs/planning/`: `page_inventory.md`, `content_source_map.md`, `knowledge_base_article_template.md`, `internal_linking_strategy.md`.
+**Next actions:** See the selected lane's log on `main` (`website_seo`, `blog`, `knowledge_base`, or `model_recommender`). These logs own specific work, source locations, gates and approvals; the menu does not repeat them.
 
-## Blog lane
+**Parked, not active:** AI Operations category/index restructure (proposed `feature/kb-ai-operations-index`, not created). This may inform the Knowledge Base lane but does not authorize implementation. No reopening completed work at resume.
 
-- Branch: `feature/blog-public-foundation`. Do not start another Blog implementation branch.
-- Active: none.
-- Next step: build the article-specific source packet for the leading candidate, "Why does AI coding burn through my usage limit so fast?" Runner-up: "Why does my coding AI forget or repeat work?"
-- The candidate is a research question, not a locked title or slug. Those are decided after the source packet.
-- Do not restart the research from zero. It is recorded in `docs/planning/blog_strategy.md`.
-- Do not draft public HTML first. Order: source packet, then reader question, title, slug and Quick Answer, then outline, one proof article, validation, category page, Blog home.
-- The Blog stays on its branch until the proof article validates. No Blog navigation or sitemap entries until real pages exist and validate.
-- Read for it, from the Blog branch and not from `main`, whose copies are older: `blog_strategy.md`, `blog_reader_experience.md`, `blog_engagement_strategy.md`, `seo_topic_map.md`, all in `docs/planning/`.
-
-## Parked
-
-- Protected local stash: `stash@{0}: On content/knowledge-base-reading-experience: WIP knowledge-base-reading-experience before ai-ops guardrail update`. No stash action of any kind without Rich approving that exact action. It is local only; GitHub cannot see it.
-
-## To resume
-
-Read this note and ask which lane. Then read `docs/ai-operations/operating_rules.md` and only the docs that lane names above. Then ask Rich for `git status --short`, the current branch and `git stash list`. What the repo is: `README.md`.
+**How to work:** read only the chosen log and its `Read before working` paths, expanding into page-specific source documents as required by operating rules. The logs own detailed decisions, verification gates and next actions. `main` owns menu and logs; never use stale branch copies as authority. Check Rich's local state before remote edits. A GitHub connector commit must be followed by an approved local fast-forward/reconciliation.

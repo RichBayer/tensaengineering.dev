@@ -344,7 +344,7 @@ Readers may be asking:
 | Priority | Working Title | Intended Path | Notes |
 |---|---|---|---|
 | High | Documentation as Operational Memory | `/knowledge-base/ai-operations/documentation-as-operational-memory.html` | Strong bridge from story to method. |
-| High | How to Keep AI From Losing Project Context | `/knowledge-base/ai-operations/how-to-keep-ai-from-losing-project-context.html` | Practical and searchable. |
+| High | Context Engineering: How to Keep AI From Losing Project Context | `/knowledge-base/ai-operations/context-engineering-ai-project-continuity.html` | Practical and searchable. |
 | High | What Is a Resume Prompt? | `/knowledge-base/ai-operations/what-is-a-resume-prompt.html` | Useful for broader audience. |
 | Medium | Context Loading for Long AI-Assisted Projects | `/knowledge-base/ai-operations/context-loading-for-ai-projects.html` | Explains structured startup workflows. |
 | Medium | Anti-Drift Workflows for AI-Assisted Builds | `/knowledge-base/ai-operations/anti-drift-workflows.html` | Connects to TENSA internal discipline. |
@@ -1138,6 +1138,45 @@ The current site is small, and search discovery may take time.
 
 ---
 
+## TENSA Website Visibility Plan — 2026-11-03
+
+Goal: attract relevant technical readers, collaborators, and potential clients through original, evidence-based engineering content.
+
+Current baseline: 568 Google impressions and zero clicks from September 1 through November 1, 2026. Search queries are primarily branded. The homepage accounts for most impressions. The four new Driveline articles have not yet been confirmed indexed.
+
+### Days 1–30: Discovery
+
+- Check the four new Driveline article URLs using Google Search Console URL Inspection.
+- Investigate existing indexing exclusions and crawl issues before changing anything.
+- Establish a rolling 30-day search-performance baseline.
+- Identify relevant non-branded search queries and their associated pages.
+
+### Days 15–60: Distribution
+
+- Promote useful engineering lessons through the existing TENSA X publishing workflow.
+- Start with AI coding-agent boundaries and software acceptance.
+- Participate in appropriate technical communities when our documented experience helps answer a real question.
+- Link to full articles naturally; avoid promotional spam.
+
+### Days 30–90: Evidence-Led Growth
+
+- Improve pages that attract relevant search impressions.
+- Prioritize AI coding supervision, project continuity, Linux diagnostics, and controlled AI architecture.
+- Expand content only when reader questions and supporting engineering evidence justify it.
+
+### Weekly Measurement
+
+- Review Google impressions, clicks, queries, landing pages, and sitemap status through Windsor.ai.
+- Check GitHub Pages deployment and public availability independently.
+- Compare rolling 30-day performance, not isolated daily changes.
+- Evaluate privacy-conscious visitor analytics separately; Search Console does not measure X referrals or total traffic.
+
+Initial directional target: establish consistent non-branded visibility and work toward 10–25 organic clicks monthly. This is a goal, not a forecast.
+
+All production changes remain subject to existing website approval, validation, and closeout rules. No automatic publishing is authorized.
+
+---
+
 ## Update Triggers
 
 Update this document when:
@@ -1192,3 +1231,61 @@ TENSA Engineering should grow as a useful public knowledge system:
     Prove the work.
     Build trust.
     Convert attention into adoption.
+
+---
+
+## November 20, 2026 - Pre-Terminology SEO Baseline
+
+Source: Google Search Console via Windsor.ai.
+Measurement period: October 21-November 17, 2026 (28 days).
+Captured: November 20, 2026, before the terminology improvements.
+
+### Search performance
+
+- Google Search impressions: 298
+- Organic clicks: 0
+- Click-through rate: 0%
+- Average search position: 10.87
+- Homepage impressions: 134
+- Project-context guide impressions: 49
+- NeuroCore page impressions: 29
+- TENSA Driveline page impressions: 7
+- Glossary impressions: 9
+
+### Search queries
+
+Google disclosed 15 queries representing 112 impressions.
+Examples: tensa (34), tensa ai (25), source context ai
+accuracy (16), and neurocore (8).
+
+None of the disclosed queries contained context engineering,
+agent harness, harness engineering, spec-driven development,
+or vibe coding. The undisclosed queries remain unknown.
+
+Windsor.ai's branded-query classification did not reliably
+identify TENSA-related searches. Do not use it as an
+authoritative branded/non-branded split.
+
+### Sitemap
+
+- Submitted URLs: 24
+- Sitemap errors: 0
+- Sitemap warnings: 0
+- Last Google fetch: November 14, 2026
+- Indexed-page coverage: not independently verified
+
+### Approved SEO terminology work
+
+First approved title:
+Context Engineering: How to Keep AI From Losing Project Context
+
+Preserve the existing public URL, glossary anchors, TENSA
+branding, and current-versus-planned capability boundaries.
+Update related article wording and glossary entries together.
+
+Reference: TENSA Marketing Grok Bot discoverability audit,
+docs/planning/grok_bot_pilot_20261119.md.
+
+Compare later 28-day Search Console results with this baseline.
+Changes in visibility cannot automatically be attributed to
+wording changes alone.

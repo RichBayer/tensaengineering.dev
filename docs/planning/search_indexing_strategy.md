@@ -52,7 +52,7 @@ Current public pages:
     /about.html
     /contact.html
     /knowledge-base/ai-operations/
-    /knowledge-base/ai-operations/how-to-keep-ai-from-losing-project-context.html
+    /knowledge-base/ai-operations/context-engineering-ai-project-continuity.html
     /knowledge-base/persistent-ai-memory/
     /knowledge-base/controlled-ai-systems/
     /knowledge-base/local-first-ai/
@@ -67,8 +67,8 @@ Current search-indexing status:
     sitemap.xml exists locally
     robots.txt exists locally
     canonical URLs are present on current public HTML pages
-    Open Graph metadata is present on current public HTML pages
-    Twitter large-image card metadata is present on current public HTML pages
+    Open Graph metadata is verified for the four new Driveline article pages; overall site-wide completion remains unverified
+    Twitter large-image card metadata is verified for the four new Driveline article pages; overall site-wide completion remains unverified
     dedicated 1200 x 630 social preview image exists
     JSON-LD structured data is present where currently implemented
     Google Search Console verified
@@ -81,14 +81,14 @@ Current search-indexing status:
     /contact.html is included in sitemap.xml locally
     the eight foundation Knowledge Base article URLs are included in sitemap.xml locally
     the project-context continuity guide URL is included in sitemap.xml locally
-    sitemap.xml currently contains 19 canonical public URLs
+    sitemap.xml contains 24 canonical public URLs at release `7a849d3` (2026-11-03)
 
-Latest local link validation:
+Driveline publication link validation (2026-11-03):
 
-    Public HTML files checked: 19
-    Internal links checked: 579
-    External/skipped links: 21
-    Result: all checked internal links and anchors resolved successfully
+    Public HTML routes in sitemap: 24
+    Local references checked: 806
+    External/skipped references: 26
+    Result: no broken links or anchors; nine separate NeuroCore metadata findings in site-wide SEO audit (outside Driveline release)
 
 ---
 
@@ -148,7 +148,7 @@ The current sitemap should include only the current 19 real public pages:
     https://tensaengineering.dev/glossary/
     https://tensaengineering.dev/story/
     https://tensaengineering.dev/knowledge-base/ai-operations/
-    https://tensaengineering.dev/knowledge-base/ai-operations/how-to-keep-ai-from-losing-project-context.html
+    https://tensaengineering.dev/knowledge-base/ai-operations/context-engineering-ai-project-continuity.html
     https://tensaengineering.dev/knowledge-base/persistent-ai-memory/
     https://tensaengineering.dev/knowledge-base/controlled-ai-systems/
     https://tensaengineering.dev/knowledge-base/local-first-ai/
@@ -194,7 +194,7 @@ Standalone HTML pages should use their actual paths:
     https://tensaengineering.dev/projects/neurocore.html
     https://tensaengineering.dev/projects/argus-acli.html
     https://tensaengineering.dev/projects/argus-lab.html
-    https://tensaengineering.dev/knowledge-base/ai-operations/how-to-keep-ai-from-losing-project-context.html
+    https://tensaengineering.dev/knowledge-base/ai-operations/context-engineering-ai-project-continuity.html
 
 Avoid duplicate sitemap entries such as:
 
@@ -248,7 +248,7 @@ Current root-level `sitemap.xml` should use this structure:
         <loc>https://tensaengineering.dev/knowledge-base/ai-operations/</loc>
       </url>
       <url>
-        <loc>https://tensaengineering.dev/knowledge-base/ai-operations/how-to-keep-ai-from-losing-project-context.html</loc>
+        <loc>https://tensaengineering.dev/knowledge-base/ai-operations/context-engineering-ai-project-continuity.html</loc>
       </url>
       <url>
         <loc>https://tensaengineering.dev/knowledge-base/persistent-ai-memory/</loc>
@@ -338,7 +338,7 @@ Google Search Console setup steps:
        https://tensaengineering.dev/contact.html
        https://tensaengineering.dev/knowledge-base/
        https://tensaengineering.dev/knowledge-base/ai-operations/
-       https://tensaengineering.dev/knowledge-base/ai-operations/how-to-keep-ai-from-losing-project-context.html
+       https://tensaengineering.dev/knowledge-base/ai-operations/context-engineering-ai-project-continuity.html
        https://tensaengineering.dev/knowledge-base/neurocore-architecture/
        https://tensaengineering.dev/story/
        https://tensaengineering.dev/glossary/
@@ -696,7 +696,7 @@ The verification should confirm the intended change actually landed and that old
 
 Examples:
 
-    grep -n "how-to-keep-ai-from-losing-project-context.html\|Internal links checked: 579\|19 canonical public URLs\|URL-only" docs/planning/search_indexing_strategy.md
+    grep -n "context-engineering-ai-project-continuity.html\|Internal links checked: 579\|19 canonical public URLs\|URL-only" docs/planning/search_indexing_strategy.md
     grep -n "https://tensaengineering.dev/knowledge-base/neurocore-architecture/" sitemap.xml
 
 This rule exists to catch:
@@ -711,18 +711,18 @@ This rule exists to catch:
 
 ## Current Recommended Next Steps
 
-The next step for each lane is in `docs/ai-operations/tensa_website_resume_prompt.md`. This document does not track it.
+The V2 menu at `docs/ai-operations/tensa_website_resume_prompt.md` identifies the active lane; its detailed next step is in `docs/logs/website_seo.md` or `docs/logs/blog.md` on `main`. This document owns indexing facts only.
 
 Open live checks:
 
 1. Confirm these URLs load on the live site:
 
        https://tensaengineering.dev/knowledge-base/ai-operations/
-       https://tensaengineering.dev/knowledge-base/ai-operations/how-to-keep-ai-from-losing-project-context.html
+       https://tensaengineering.dev/knowledge-base/ai-operations/context-engineering-ai-project-continuity.html
        https://tensaengineering.dev/sitemap.xml
        https://tensaengineering.dev/robots.txt
 
-2. Confirm the live sitemap remains URL-only, contains 19 canonical public URLs, and includes the project-context continuity guide.
+2. Confirm the live sitemap remains URL-only, contains 24 canonical public URLs, and includes the four Driveline engineering articles and project-context continuity guide.
 
 3. Inspect the project-context article in Google Search Console if appropriate. Resubmit or refresh the sitemap only if the normal sitemap fetch does not discover it.
 
@@ -766,14 +766,28 @@ After the current public-page closeout deploys, confirm:
 
 - `https://tensaengineering.dev/knowledge-base/` is reachable
 - all eight foundation Knowledge Base article URLs are reachable
-- `https://tensaengineering.dev/knowledge-base/ai-operations/how-to-keep-ai-from-losing-project-context.html` is reachable
+- `https://tensaengineering.dev/knowledge-base/ai-operations/context-engineering-ai-project-continuity.html` is reachable
 - `https://tensaengineering.dev/about.html` is reachable
 - `https://tensaengineering.dev/contact.html` is reachable
 - `https://tensaengineering.dev/glossary/` is reachable
 - `https://tensaengineering.dev/story/` is reachable
 - the live sitemap is URL-only
-- the live sitemap contains 19 canonical public URLs
-- the live sitemap includes Contact, About, Glossary, Story, all eight foundation Knowledge Base articles, and the focused project-context continuity guide
+- the live sitemap contains 24 canonical public URLs for release `7a849d3`
+- the live sitemap includes Contact, About, Glossary, Story, all eight foundation Knowledge Base articles, the focused project-context guide, and four Driveline engineering articles
+
+---
+
+## Verified Search Console connection — 2026-11-03
+
+- Google Search Console property: `sc-domain:tensaengineering.dev`.
+- Windsor.ai connected to ChatGPT with read-only permissions.
+- Google sitemap submission and download confirmed November 4, 2026 UTC.
+- Sitemap: 24 URLs, zero reported errors, zero warnings.
+- Search Analytics, September 1 through November 1, 2026: 568 impressions, zero clicks, average position approximately 12.1.
+- These are Google organic search metrics, not total website visits.
+- Individual indexing of the four new Driveline articles is not yet confirmed.
+- Windsor.ai provides search reporting, not URL Inspection or indexing-request authority.
+- No credentials, tokens, or private access information belong in this repository.
 
 ---
 
