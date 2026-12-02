@@ -211,7 +211,7 @@ TENSA Driveline's broader managed-agent orchestration and integrated engineering
 
 ## Harness engineering beyond software development
 
-Another example comes from the development of [NeuroCore](https://tensaengineering.dev/projects/), TENSA's local-first AI platform.
+Another example comes from the development of [NeuroCore](https://tensaengineering.dev/projects/neurocore.html), TENSA's local-first AI platform.
 
 The original vision behind NeuroCore was to develop persistent AI capable of understanding a user's projects, computers, and environment over time.
 
