@@ -50,7 +50,7 @@ When you give Claude an instruction during a conversation, that information beco
 
 Anthropic provides mechanisms to carry useful information forward:
 
-- **CLAUDE.md:** instructions you maintain, such as coding conventions and test commands.
+- **CLAUDE.md:** instructions you maintain, such as coding conventions and test commands. Claude Code also supports `AGENTS.md` as an alternative in supported configurations (v2.1.277 and later).
 - **Auto memory:** notes Claude creates from experience, corrections and preferences.
 - **Saved sessions:** previous conversations you can reopen rather than starting a new one.
 
@@ -100,7 +100,7 @@ Claude Code's memory can be part of that approach. It does not have to carry the
 - [AI Operations](/knowledge-base/ai-operations/)
 - [Persistent AI Memory](/knowledge-base/persistent-ai-memory/)
 
-Technical source note: Claude Code documentation and linked issue reports reviewed December 1, 2026. Features can change with versions and configuration.
+Technical source note: Claude Code documentation and linked issue reports reviewed December 2, 2026. Features can change with versions and configuration.
 
 Running into a repeated AI coding failure? Send the pattern, not private code. It may become a future explanation article. [Contact TENSA Engineering](/contact.html).
 
