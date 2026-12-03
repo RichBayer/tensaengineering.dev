@@ -136,3 +136,69 @@
   font-size: 13px;
   line-height: 1.5;
 }
+
+/* Text-first index listings and article comparison tables. */
+.blog-page .blog-section h3 {
+  color: #f5f7fa;
+  font-size: 22px;
+  line-height: 1.35;
+  margin: 28px 0 12px;
+}
+.blog-page .blog-section ol {
+  padding-left: 1.4em;
+  margin: 0 0 18px;
+}
+.blog-page .blog-section blockquote {
+  margin: 24px 0;
+  padding-left: 20px;
+  border-left: 2px solid #39ff88;
+}
+.blog-page .blog-table-scroll {
+  overflow-x: auto;
+  margin: 20px 0;
+}
+.blog-page .blog-table {
+  width: 100%;
+  min-width: 360px;
+  border-collapse: collapse;
+  color: #c7d2df;
+  font-size: 16px;
+  line-height: 1.55;
+}
+.blog-page .blog-table th,
+.blog-page .blog-table td {
+  padding: 12px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid rgba(159, 176, 194, 0.3);
+}
+.blog-page .blog-table th {
+  color: #f5f7fa;
+}
+.blog-page .blog-breadcrumb a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.blog-page .blog-post-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.blog-page .blog-section .blog-post-list {
+  padding: 0;
+}
+.blog-page .blog-post-list li {
+  padding: 20px 0;
+  border-bottom: 1px solid rgba(159, 176, 194, 0.25);
+}
+.blog-page .blog-post-list h3 {
+  margin: 0 0 8px;
+}
+.blog-page .blog-post-list p {
+  margin: 0 0 8px;
+}
+.blog-page .blog-post-list .blog-post-time {
+  color: #9fb0c2;
+  font-size: 14px;
+}
