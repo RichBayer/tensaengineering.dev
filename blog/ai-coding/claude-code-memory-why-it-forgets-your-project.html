@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claude Code Memory: Why It Still Forgets Your Project | TENSA Engineering</title>
+  <meta name="description" content="Why Claude Code can forget project details despite CLAUDE.md and auto memory, what survives context compaction, and why current project evidence matters." />
+  <link rel="canonical" href="https://tensaengineering.dev/blog/ai-coding/claude-code-memory-why-it-forgets-your-project.html" />
+  <meta property="og:site_name" content="TENSA Engineering" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Claude Code Memory: Why It Still Forgets Your Project | TENSA Engineering" />
+  <meta property="og:description" content="Why Claude Code can forget project details despite CLAUDE.md and auto memory, what survives context compaction, and why current project evidence matters." />
+  <meta property="og:url" content="https://tensaengineering.dev/blog/ai-coding/claude-code-memory-why-it-forgets-your-project.html" />
+  <meta property="og:image" content="https://tensaengineering.dev/assets/images/social/tensa-og-image.png" />
+  <meta property="og:image:alt" content="TENSA Engineering logo on a dark technical background" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Claude Code Memory: Why It Still Forgets Your Project | TENSA Engineering" />
+  <meta name="twitter:description" content="Why Claude Code can forget project details despite CLAUDE.md and auto memory, what survives context compaction, and why current project evidence matters." />
+  <meta name="twitter:image" content="https://tensaengineering.dev/assets/images/social/tensa-og-image.png" />
+  <meta name="twitter:image:alt" content="TENSA Engineering logo on a dark technical background" />
+  <!-- Publication and modification dates will be added at approved launch. -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://tensaengineering.dev/blog/ai-coding/claude-code-memory-why-it-forgets-your-project.html#article",
+  "url": "https://tensaengineering.dev/blog/ai-coding/claude-code-memory-why-it-forgets-your-project.html",
+  "headline": "Claude Code Memory: Why It Still Forgets Your Project",
+  "description": "Why Claude Code can forget project details despite CLAUDE.md and auto memory, what survives context compaction, and why current project evidence matters.",
+  "author": {
+    "@type": "Person",
+    "name": "Richard Bayer"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "TENSA Engineering",
+    "@id": "https://tensaengineering.dev/#organization"
+  },
+  "image": "https://tensaengineering.dev/assets/images/social/tensa-og-image.png",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://tensaengineering.dev/blog/ai-coding/claude-code-memory-why-it-forgets-your-project.html"
+  },
+  "inLanguage": "en-US"
+}
+  </script>
+  <link rel="icon" href="../../favicon.ico" />
+  <link rel="icon" type="image/png" href="../../assets/images/branding/tensa/favicon-32x32.png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="../../assets/images/branding/tensa/apple-touch-icon.png" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <link rel="stylesheet" href="../../assets/css/blog.css" />
+  <script defer src="../../assets/js/analytics.js"></script>
+</head>
+<body class="blog-page">
+  <div class="site-bg"></div>
+  <header class="site-header">
+    <a
+      class="brand"
+      href="../../index.html"
+      aria-label="TENSA Engineering home"
+    >
+      <img
+        src="../../assets/images/branding/tensa/tensa-horizontal-header-transparent.png"
+        alt="TENSA Engineering"
+        class="brand-logo"
+      />
+    </a>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../../index.html">Home</a>
+      <a href="../../projects/">Projects</a>
+      <a href="../../knowledge-base/">Knowledge Base</a>
+      <a href="../../glossary/">Glossary</a>
+      <a href="../../story/">Story</a>
+      <a href="../../about.html">About</a>
+    </nav>
+  </header>
+  <main>
+    <article class="blog-article">
+      <header>
+        <p class="blog-breadcrumb">Blog / AI Coding</p>
+        <h1>Claude Code Memory: Why It Still Forgets Your Project</h1>
+        <p class="blog-summary">Claude Code can remember your preferences and instructions. That does not mean it knows what changed since your last session.</p>
+        <p class="blog-meta">Richard Bayer · TENSA Engineering · 4 min read</p>
+      </header>
+
+      <div class="blog-section blog-introduction">
+      <p>You spent yesterday explaining your project to Claude Code. You settled an architectural question, fixed a bug, and established what needed to happen next. Today you open another session, and Claude suggests something you already ruled out.</p>
+      <p>Claude Code has memory. So why are you explaining your project again?</p>
+      </div>
+
+      <section class="blog-section blog-quick-answer" aria-labelledby="quick-answer">
+      <h2 id="quick-answer">Quick answer</h2>
+      <p>Claude Code has several ways to preserve information between sessions, including instruction files, auto memory and saved conversations. But stored information is not necessarily loaded, current or followed. A coding assistant needs evidence of what has actually changed in your project, not just a recollection of earlier work.</p>
+      </section>
+
+      <section class="blog-section" aria-labelledby="what-claude-code-actually-remembers">
+      <h2 id="what-claude-code-actually-remembers">What Claude Code actually remembers</h2>
+      <p>When you give Claude an instruction during a conversation, that information becomes part of its working context. It can help Claude make decisions throughout that session. Start a new session, though, and the previous conversation is not automatically part of the new one.</p>
+      <p>Anthropic provides mechanisms to carry useful information forward:</p>
+      <ul>
+      <li><strong>CLAUDE.md:</strong> instructions you maintain, such as coding conventions and test commands. Claude Code also supports <code>AGENTS.md</code> as an alternative in supported configurations (v2.1.277 and later).</li>
+      <li><strong>Auto memory:</strong> notes Claude creates from experience, corrections and preferences.</li>
+      <li><strong>Saved sessions:</strong> previous conversations you can reopen rather than starting a new one.</li>
+      </ul>
+      <p>These mechanisms are useful, but they are not interchangeable. A project convention is different from a remembered lesson, and neither is a record of everything that happened yesterday.</p>
+      <p>Auto memory also has practical boundaries. When enabled, Claude Code initially loads only the first 200 lines or 25 KB of its memory index, whichever limit is reached first. More detailed memory files are accessed when needed. The memory is stored locally, rather than automatically synchronized between all machines and cloud environments. See Anthropic's <a href="https://code.claude.com/docs/en/memory">memory documentation</a>.</p>
+      </section>
+
+      <section class="blog-section" aria-labelledby="why-long-sessions-can-lose-detail">
+      <h2 id="why-long-sessions-can-lose-detail">Why long sessions can lose detail</h2>
+      <p>A context window is the amount of information a model can work with at a given point. As Claude Code reads files, runs commands and exchanges messages with you, that working context grows.</p>
+      <p>When the conversation becomes too large, Claude Code uses compaction to reduce its history to a summary and continue working. A summary can retain the main direction while leaving out a detail that becomes important later.</p>
+      <p>That does not mean compaction wipes out all memory. Anthropic documents that root project instructions and auto memory are restored, while some other material must be loaded again as needed. The original conversation and the information available to the model after compaction are not identical. Its <a href="https://code.claude.com/docs/en/context-window#what-survives-compaction">context-window guide</a> explains the distinctions.</p>
+      <p>Users have also reported problems beyond ordinary summarization. A <a href="https://github.com/anthropics/claude-code/issues/97722">September GitHub issue</a> describes outdated memory and instructions after switching sessions. A <a href="https://github.com/anthropics/claude-code/issues/106984">November report</a> describes an assistant proceeding from a compacted summary without explicitly rereading project memory as instructed. These are individual reports, not evidence of how often the behavior occurs or that every version is affected.</p>
+      </section>
+
+      <section class="blog-section" aria-labelledby="remembering-a-project-is-not-the-same-as-knowing-its-current-state">
+      <h2 id="remembering-a-project-is-not-the-same-as-knowing-its-current-state">Remembering a project is not the same as knowing its current state</h2>
+      <p>Imagine Claude remembers that your application's login bug was fixed yesterday. That memory may have been accurate when it was written.</p>
+      <p>But since then, you switched branches, another developer changed the authentication code, and the latest test run failed.</p>
+      <p>What should Claude trust: the remembered fix or the current evidence?</p>
+      <p>The memory is still useful. It tells Claude what happened before and where to look. It cannot establish whether the fix exists in the branch you are working on now, or whether it still passes its tests.</p>
+      <p>The same distinction applies to instructions. Anthropic describes instruction and memory files as context rather than enforced configuration. A stored rule may guide the assistant, but it is not a technical guarantee that a prohibited edit cannot occur.</p>
+      <p>This is why the solution is not simply to collect more memory.</p>
+      </section>
+
+      <section class="blog-section" aria-labelledby="give-claude-something-dependable-to-return-to">
+      <h2 id="give-claude-something-dependable-to-return-to">Give Claude something dependable to return to</h2>
+      <p>Keep useful conventions and lessons in Claude Code's built-in memory mechanisms. But preserve important project decisions, completed work, outstanding tasks and verification results in records you control.</p>
+      <p>When beginning a new task, make sure the assistant checks those records against the current files and branch before acting. A remembered statement that tests passed should be treated differently from the actual test results for the version you are working on.</p>
+      <p>You do not need to turn every conversation into a documentation project. The important step is deciding which information must survive the conversation and which evidence establishes that it is still true.</p>
+      <p>TENSA's <a href="../../knowledge-base/ai-operations/context-engineering-ai-project-continuity.html">Context Engineering: How to Keep AI From Losing Project Context</a> guide explains how to establish that continuity with version control, relevant context, verification and session handoffs. The method is not tied to one coding assistant.</p>
+      <p>Claude Code's memory can be part of that approach. It does not have to carry the entire responsibility for keeping your project on track.</p>
+      </section>
+
+      <section class="blog-section" aria-labelledby="related-reading">
+      <h2 id="related-reading">Related reading</h2>
+      <ul>
+      <li><a href="../../knowledge-base/ai-operations/context-engineering-ai-project-continuity.html">Context Engineering: How to Keep AI From Losing Project Context</a></li>
+      <li><a href="../../knowledge-base/ai-operations/">AI Operations</a></li>
+      <li><a href="../../knowledge-base/persistent-ai-memory/">Persistent AI Memory</a></li>
+      </ul>
+      <p>Technical source note: Claude Code documentation and linked issue reports reviewed December 2, 2026. Features can change with versions and configuration.</p>
+      <p>Running into a repeated AI coding failure? Send the pattern, not private code. It may become a future explanation article. <a href="../../contact.html">Contact TENSA Engineering</a>.</p>
+      </section>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <p>
+      © 2026 TENSA Engineering. Built for controlled AI systems, real
+      infrastructure, and operational continuity.
+    </p>
+
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="../../contact.html">Contact</a>
+      <a href="../../about.html">About</a>
+      <a href="../../projects/">Projects</a>
+      <a href="../../knowledge-base/">Knowledge Base</a>
+      <a href="../../glossary/">Glossary</a>
+
+      <a href="../../privacy.html">Privacy Policy</a>
+      <a href="../../privacy.html" data-analytics-settings>Privacy Settings</a>
+    </nav>
+  </footer>
+</body>
+</html>
