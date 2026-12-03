@@ -311,6 +311,25 @@ Do not add a public comment system during the first blog phase.
 
 The blog should use visuals deliberately.
 
+### Editorial art direction
+
+Keep the actual TENSA website identity, typography, dark navy/grid background, logo, header and footer. Build the real article first; assess imagery in the browser rather than designing a separate theme.
+
+Use editorial-quality technology photography with crisp detail, realistic materials, strong contrast, controlled lighting, and small bright focal highlights in darker scenes. Adapt the subject, composition and accent palette to each article: metallic gold, silver, cool monitor blues, white, green, warm tones or other relevant colors are all valid. Do not prescribe a fixed accent palette or force every image into the same lighting treatment. Technical realism and a clear focal subject matter more than any specific color.
+
+Separate editorial photography (visual interest and storytelling) from technical diagrams (explanation). Prefer precise SVG/vector diagrams when practical, with legible labels, meaningful colors and accurate relationships. Do not present generated editorial imagery as documentary evidence, actual TENSA equipment or measured results.
+
+Use imagery selectively to create magazine-style visual pacing. Preserve a readable text column; avoid decorative cards, unnecessary panels, composite photo/diagram posters, generic sci-fi imagery, invented branding, and visuals that overwhelm the text. Review desktop and mobile rendering, image accessibility and performance before release.
+
+### External design references
+
+- [GitHub Engineering](https://github.blog/engineering/) — reference for article-specific editorial art within a consistent brand.
+- [Smashing Magazine: Art Direction for the Web](https://shop.smashingmagazine.com/2019/03/art-direction-release/) — reference for applying editorial composition and typography to web content.
+- [IBM Design Language: Photography](https://www.ibm.com/design/language/photography/overview/) — reference for intentional photographic storytelling.
+- [Cloudflare: Workflow diagrams](https://blog.cloudflare.com/workflow-diagrams/) — reference for technical explanatory imagery.
+
+These references inform the design direction; they are not templates to copy or authorization to import third-party artwork.
+
 Good visual fits:
 
 - simple explanatory diagrams
