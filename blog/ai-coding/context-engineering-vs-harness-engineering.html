@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Context Engineering vs. Harness Engineering: What's the Difference? | TENSA Engineering</title>
+  <meta name="description" content="Learn the difference between context engineering and harness engineering, how AI agents use both, and practical examples from real AI systems development." />
+  <link rel="canonical" href="https://tensaengineering.dev/blog/ai-coding/context-engineering-vs-harness-engineering.html" />
+  <meta property="og:site_name" content="TENSA Engineering" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Context Engineering vs. Harness Engineering: What's the Difference? | TENSA Engineering" />
+  <meta property="og:description" content="Learn the difference between context engineering and harness engineering, how AI agents use both, and practical examples from real AI systems development." />
+  <meta property="og:url" content="https://tensaengineering.dev/blog/ai-coding/context-engineering-vs-harness-engineering.html" />
+  <meta property="og:image" content="https://tensaengineering.dev/assets/images/social/tensa-og-image.png" />
+  <meta property="og:image:alt" content="TENSA Engineering logo on a dark technical background" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Context Engineering vs. Harness Engineering: What's the Difference? | TENSA Engineering" />
+  <meta name="twitter:description" content="Learn the difference between context engineering and harness engineering, how AI agents use both, and practical examples from real AI systems development." />
+  <meta name="twitter:image" content="https://tensaengineering.dev/assets/images/social/tensa-og-image.png" />
+  <meta name="twitter:image:alt" content="TENSA Engineering logo on a dark technical background" />
+  <!-- Publication and modification dates will be added at approved launch. -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://tensaengineering.dev/blog/ai-coding/context-engineering-vs-harness-engineering.html#article",
+  "url": "https://tensaengineering.dev/blog/ai-coding/context-engineering-vs-harness-engineering.html",
+  "headline": "Context Engineering vs. Harness Engineering: What's the Difference?",
+  "description": "Learn the difference between context engineering and harness engineering, how AI agents use both, and practical examples from real AI systems development.",
+  "author": {
+    "@type": "Person",
+    "name": "Richard Bayer"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "TENSA Engineering",
+    "@id": "https://tensaengineering.dev/#organization"
+  },
+  "image": "https://tensaengineering.dev/assets/images/social/tensa-og-image.png",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://tensaengineering.dev/blog/ai-coding/context-engineering-vs-harness-engineering.html"
+  },
+  "inLanguage": "en-US"
+}
+  </script>
+  <link rel="icon" href="../../favicon.ico" />
+  <link rel="icon" type="image/png" href="../../assets/images/branding/tensa/favicon-32x32.png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="../../assets/images/branding/tensa/apple-touch-icon.png" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <link rel="stylesheet" href="../../assets/css/blog.css" />
+  <script defer src="../../assets/js/analytics.js"></script>
+</head>
+<body class="blog-page">
+  <div class="site-bg"></div>
+  <header class="site-header">
+    <a
+      class="brand"
+      href="../../index.html"
+      aria-label="TENSA Engineering home"
+    >
+      <img
+        src="../../assets/images/branding/tensa/tensa-horizontal-header-transparent.png"
+        alt="TENSA Engineering"
+        class="brand-logo"
+      />
+    </a>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../../index.html">Home</a>
+      <a href="../../projects/">Projects</a>
+      <a href="../../knowledge-base/">Knowledge Base</a>
+      <a href="../../glossary/">Glossary</a>
+      <a href="../../story/">Story</a>
+      <a href="../../about.html">About</a>
+    </nav>
+  </header>
+  <main>
+    <article class="blog-article">
+      <header>
+        <p class="blog-breadcrumb">Blog / AI Coding</p>
+        <h1>Context Engineering vs. Harness Engineering: What's the Difference?</h1>
+        <p class="blog-summary">Understanding the engineering behind AI agents, how these disciplines work together, and why the systems surrounding AI models matter.</p>
+        <p class="blog-meta">Richard Bayer · TENSA Engineering · 11 min read</p>
+      </header>
+
+      <div class="blog-section blog-introduction">
+      <p>As AI moves beyond answering questions and begins performing increasingly complex tasks, the conversation around AI development is changing.</p>
+      <p>Writing better prompts is still important, but developers are now discussing context engineering, harness engineering, agent orchestration, and other approaches to building more capable and reliable AI systems.</p>
+      <p>What do these terms actually mean? How are they related? And do you need to understand them if you are already building software or working with AI agents?</p>
+      <p>The differences become much easier to understand when you look at the problems each discipline is trying to solve.</p>
+      </div>
+
+      <section class="blog-section blog-quick-answer" aria-labelledby="quick-answer">
+      <h2 id="quick-answer">Quick answer</h2>
+      <p>Context engineering focuses on managing the information available to an AI model so it can understand its task, environment, and relevant history.</p>
+      <p>Harness engineering focuses on designing the software environment that enables AI models to use tools, perform tasks, receive feedback, manage execution, and operate within appropriate boundaries.</p>
+      <p>Context engineering is often part of harness engineering, but providing AI with the right information is not the same as establishing a reliable way for it to act on that information.</p>
+      </section>
+
+      <section class="blog-section" aria-labelledby="from-prompt-engineering-to-context-engineering">
+      <h2 id="from-prompt-engineering-to-context-engineering">From prompt engineering to context engineering</h2>
+      <p>When most people begin working with AI, they focus on writing better prompts.</p>
+      <p>They learn to describe their objectives clearly, provide examples, establish constraints, and explain what they expect the AI to produce.</p>
+      <p>This is prompt engineering, and it remains a valuable skill.</p>
+      <p>But imagine working on a software project with AI for six months.</p>
+      <p>Your project now contains thousands of lines of code, architectural decisions, documentation, completed features, unresolved problems, and plans for future development.</p>
+      <p>Some decisions have changed. Some documentation is outdated. You may have worked with several different AI models across dozens of conversations.</p>
+      <p>How do you give your AI the understanding it needs without explaining the entire project every time you begin a new task?</p>
+      <p>That is where context engineering becomes important.</p>
+      <p>An AI model's context window contains the information available to it during reasoning. Context engineering involves selecting, organizing, retrieving, and maintaining that information so the model receives what it needs when it needs it.</p>
+      <p>Depending on the application, that information might come from:</p>
+      <ul>
+      <li>System instructions and user prompts.</li>
+      <li>Project documentation and source code.</li>
+      <li>Conversation history and persistent memory.</li>
+      <li>Databases and external knowledge sources.</li>
+      <li>Tool results and real-time system information.</li>
+      <li>Previous decisions, corrections, and completed work.</li>
+      </ul>
+      <p>Techniques such as retrieval-augmented generation, commonly called RAG, can help AI retrieve relevant information from external sources.</p>
+      <p>But retrieving information is only part of the problem.</p>
+      <p>An outdated document might be highly relevant to your question while containing information that is no longer correct. A previous conversation might describe a feature that was planned but never implemented.</p>
+      <p>Effective context engineering must consider not only relevance, but also accuracy, freshness, source authority, and privacy.</p>
+      <p>The objective is not to fill the largest possible context window. It is to provide enough trustworthy information for the AI to perform its current task effectively.</p>
+      <p>Anthropic explores these challenges in its article <a href="https://www.anthropic.com/research/effective-context-engineering-for-ai-agents">Effective Context Engineering for AI Agents</a>.</p>
+      </section>
+
+      <section class="blog-section" aria-labelledby="what-is-harness-engineering">
+      <h2 id="what-is-harness-engineering">What is harness engineering?</h2>
+      <p>Now imagine your AI has everything it needs to understand your software project.</p>
+      <p>It understands the architecture, knows what you want to accomplish, and has access to the relevant source code.</p>
+      <p>You want it to implement a new feature.</p>
+      <p>How does it access your files? How does it modify them? How does it run commands and tests? What happens when something fails? How do you prevent it from making changes you did not authorize?</p>
+      <p>These questions concern the environment surrounding the AI model.</p>
+      <p>An AI harness is the software and supporting mechanisms that enable a model to interact with its environment and perform useful work.</p>
+      <p>A harness can provide tool calling, manage working state, coordinate execution, return feedback to the model, enforce permissions, and support recovery when something goes wrong.</p>
+      <p>Harness engineering is the practice of designing and improving that surrounding system.</p>
+      <p>If you have used an AI coding agent such as Claude Code or OpenAI Codex, you have already interacted with an agent harness.</p>
+      <p>The underlying language model provides the reasoning capabilities. The harness gives that model ways to inspect files, execute commands, modify code, and work through a task across multiple interactions.</p>
+      <p>More specialized harnesses can add sandboxing, automated validation, independent review, human approval, and multi-agent orchestration.</p>
+      <p>OpenAI discusses this approach in its article <a href="https://openai.com/index/harness-engineering/">Harness Engineering: Leveraging Codex in an Agent-First World</a>.</p>
+      <p>One of the most important things to understand is that a harness does not exist solely to restrict AI.</p>
+      <p>It also gives AI capabilities that a standalone language model would not otherwise possess.</p>
+      </section>
+
+      <section class="blog-section" aria-labelledby="context-engineering-and-harness-engineering-compared">
+      <h2 id="context-engineering-and-harness-engineering-compared">Context engineering and harness engineering compared</h2>
+      <div class="blog-table-scroll" role="region" aria-label="Comparison table" tabindex="0">
+      <table class="blog-table"><thead><tr><th scope="col">Context engineering</th><th scope="col">Harness engineering</th></tr></thead>
+      <tbody><tr><td>Manages what the AI knows.</td><td>Manages the environment in which AI works.</td></tr>
+      <tr><td>Retrieves relevant information.</td><td>Provides tools and execution capabilities.</td></tr>
+      <tr><td>Preserves project knowledge and memory.</td><td>Manages tasks and execution state.</td></tr>
+      <tr><td>Identifies current, trustworthy sources.</td><td>Establishes permissions and guardrails.</td></tr>
+      <tr><td>Supplies relevant evidence to the model.</td><td>Collects feedback, tool results, and validation evidence.</td></tr></tbody></table>
+      </div>
+      <p>These are not completely separate disciplines. Their responsibilities frequently overlap.</p>
+      <p>For example, when an AI coding agent runs an automated test, the harness executes the command and collects the result. Context engineering helps ensure that the relevant result becomes available to the model in a useful form.</p>
+      <p>The model can then reason about that information and determine what to propose or do next.</p>
+      <p>This creates a feedback loop: the AI receives information, reasons about it, interacts with its environment, receives new information, and continues working.</p>
+      <p>How that loop is designed can significantly influence the quality and reliability of the result.</p>
+      <p>A sophisticated harness working with incorrect context can efficiently perform the wrong task. A well-informed AI working without appropriate execution controls can make changes that were never intended.</p>
+      <p>Both problems need attention.</p>
+      </section>
+
+      <section class="blog-section" aria-labelledby="are-ai-harnesses-only-used-for-coding">
+      <h2 id="are-ai-harnesses-only-used-for-coding">Are AI harnesses only used for coding?</h2>
+      <p>Although much of the current discussion around harness engineering focuses on AI coding agents, the underlying concept applies to many other applications.</p>
+      <p>Consider an AI assistant investigating why a Linux server has become slow.</p>
+      <p>Through context engineering, the assistant might receive information about the server's purpose, configuration, recent maintenance, previous incidents, and relevant technical documentation.</p>
+      <p>Through its harness, it might gain access to approved diagnostic tools that collect processor usage, memory consumption, disk activity, network information, and service status.</p>
+      <p>The harness could restrict those tools to read-only operations, allowing the AI to assist with troubleshooting without giving it unrestricted authority to modify the server.</p>
+      <p>The same principles apply across other applications.</p>
+      <div class="blog-table-scroll" role="region" aria-label="Comparison table" tabindex="0">
+      <table class="blog-table"><thead><tr><th scope="col">Application</th><th scope="col">Potential harness capabilities</th></tr></thead>
+      <tbody><tr><td>Research</td><td>Web search, document retrieval, source verification, and citation generation.</td></tr>
+      <tr><td>Infrastructure diagnostics</td><td>System inspection, evidence collection, and controlled tool access.</td></tr>
+      <tr><td>Customer support</td><td>Account lookup, policy checks, permitted actions, and human escalation.</td></tr>
+      <tr><td>Business automation</td><td>Workflow execution, approval gates, and integration with external systems.</td></tr>
+      <tr><td>Software development</td><td>Code editing, testing, version control, and implementation review.</td></tr></tbody></table>
+      </div>
+      <p>Each application needs different tools, context, feedback mechanisms, and safeguards.</p>
+      <p>An AI harness does not have to write a single line of code.</p>
+      </section>
+
+      <section class="blog-section" aria-labelledby="how-these-disciplines-emerged-at-tensa-engineering">
+      <h2 id="how-these-disciplines-emerged-at-tensa-engineering">How these disciplines emerged at TENSA Engineering</h2>
+      <p>The development of TENSA Engineering did not begin with the intention of building an AI harness or a context-management system.</p>
+      <p>These engineering disciplines emerged from practical problems encountered while working with AI.</p>
+      <p>One of the earliest challenges was maintaining project continuity.</p>
+      <p>An AI assistant could develop a detailed understanding of a project during a conversation, only for important information, decisions, and history to become difficult to recover in a later session.</p>
+      <p>This led to the development of a repository-based context engineering methodology in which important project knowledge was preserved outside the model.</p>
+      <p>Over time, the approach evolved beyond documentation. It became necessary to establish which sources were authoritative, which information was relevant to the current task, and how the AI could verify that its understanding matched the current state of the project.</p>
+      <p>That methodology is explained in TENSA's <a href="../../knowledge-base/ai-operations/context-engineering-ai-project-continuity.html">Context Engineering: How to Keep AI From Losing Project Context</a> guide.</p>
+      <p>But preserving understanding revealed another challenge.</p>
+      <p>Even an AI with excellent project context could make unauthorized changes, overlook important requirements, or produce software that passed automated tests while containing significant defects.</p>
+      <p>The problem was no longer just what the AI understood. It was how its work was performed and evaluated.</p>
+      </section>
+
+      <section class="blog-section" aria-labelledby="engineering-a-harness-around-existing-coding-agents">
+      <h2 id="engineering-a-harness-around-existing-coding-agents">Engineering a harness around existing coding agents</h2>
+      <p><a href="../../projects/driveline.html">TENSA Driveline</a> is being developed to connect project discovery and planning with supervised AI-assisted software engineering.</p>
+      <p>Rather than replacing existing coding agents such as Claude Code or Codex, its supervised engineering workflow establishes another layer around their work.</p>
+      <p>The current manually supervised foundation includes approved task specifications, defined implementation boundaries, workspace verification, automated validation, independent technical review, and human acceptance.</p>
+      <p>During its development, controlled coding experiments produced implementations that passed automated tests but still contained defects identified during independent review.</p>
+      <p>These experiences demonstrated why a successful test run cannot automatically establish that software satisfies its original requirements.</p>
+      <p>They also illustrate an important aspect of harness engineering: harnesses can be layered.</p>
+      <p>You do not necessarily need to build a replacement for your existing AI coding agent. You can establish additional mechanisms around it to improve how work is assigned, executed, verified, and accepted.</p>
+      <p>TENSA Driveline's broader managed-agent orchestration and integrated engineering capabilities remain under development.</p>
+      </section>
+
+      <section class="blog-section" aria-labelledby="harness-engineering-beyond-software-development">
+      <h2 id="harness-engineering-beyond-software-development">Harness engineering beyond software development</h2>
+      <p>Another example comes from the development of <a href="../../projects/neurocore.html">NeuroCore</a>, TENSA's local-first AI platform.</p>
+      <p>The original vision behind NeuroCore was to develop persistent AI capable of understanding a user's projects, computers, and environment over time.</p>
+      <p>As that vision expanded toward interaction with real systems, it became necessary to engineer controlled tool access, structured evidence collection, execution boundaries, and request tracing.</p>
+      <p>These are responsibilities associated with a general-purpose AI harness.</p>
+      <p>NeuroCore's first practical application is Argus ACLI, a Linux diagnostics tool under development that uses read-only system inspection and structured diagnostic findings.</p>
+      <p>The broader objective is to give AI meaningful ways to interact with real environments while maintaining appropriate control over what information it accesses and what actions it can perform.</p>
+      <p>This illustrates another reason harness engineering matters.</p>
+      <p>The objective is not always to make an AI agent more autonomous. Sometimes the objective is to make its capabilities more useful without granting it unnecessary authority.</p>
+      </section>
+
+      <section class="blog-section" aria-labelledby="a-look-at-the-future-of-context-management">
+      <h2 id="a-look-at-the-future-of-context-management">A look at the future of context management</h2>
+      <p>As AI systems become more capable, they will need increasingly dependable ways to manage information across tasks, sessions, and models.</p>
+      <p>TENSA is exploring this problem through an ongoing development effort called NeuroCore Continuum.</p>
+      <p>Continuum is being developed to help manage and assemble trustworthy, task-relevant context outside individual AI conversations.</p>
+      <p>Its direction extends beyond storing chat history or retrieving documents. It addresses questions about which information should be trusted, whether it remains current, how previous corrections are preserved, and what information is appropriate to share.</p>
+      <p>The longer-term goal is to make continuity a capability of the surrounding AI system rather than something that depends entirely on the memory of a particular model.</p>
+      <p>Continuum remains under development and is not currently a publicly available product.</p>
+      </section>
+
+      <section class="blog-section" aria-labelledby="do-you-need-to-build-your-own-ai-harness">
+      <h2 id="do-you-need-to-build-your-own-ai-harness">Do you need to build your own AI harness?</h2>
+      <p>Not necessarily.</p>
+      <p>Many existing AI tools already provide capable harnesses, and you may be able to improve your workflow significantly by engineering the environment around the tools you currently use.</p>
+      <p>Start by identifying where your AI-assisted work breaks down.</p>
+      <p>If your AI repeatedly forgets project decisions, loses track of completed work, or struggles to find relevant information, context engineering may be a useful starting point.</p>
+      <p>If it makes unrelated code changes, repeatedly attempts unsuccessful repairs, or claims success without adequate verification, improvements to the agent harness and surrounding workflow may be more appropriate.</p>
+      <p>You can even ask your AI to help identify these weaknesses and propose solutions.</p>
+      <p>Have it examine how project information is currently stored and retrieved. Ask it to evaluate how tasks are assigned, how changes are tracked, how results are verified, and where human approval is necessary.</p>
+      <p>Start with the problems you are actually experiencing.</p>
+      <p>One lesson from TENSA's own development experience is that a better harness is not necessarily a more complicated harness.</p>
+      <p>Every additional mechanism introduces something else to build, operate, and maintain. The goal is to improve the reliability and usefulness of the work, not to create the most elaborate AI architecture possible.</p>
+      </section>
+
+      <section class="blog-section" aria-labelledby="intelligence-is-only-part-of-the-system">
+      <h2 id="intelligence-is-only-part-of-the-system">Intelligence is only part of the system</h2>
+      <p>As language models improve, they will become more capable of reasoning, planning, and solving complicated problems.</p>
+      <p>But intelligence alone does not establish which information should be trusted, what tools should be available, what actions are authorized, or whether a completed task actually satisfies its requirements.</p>
+      <p>Those responsibilities increasingly belong to the systems engineered around AI models.</p>
+      <p>Context engineering helps establish trustworthy understanding.</p>
+      <p>Harness engineering provides the environment through which that understanding becomes useful action.</p>
+      <p>Together, they offer a way to build AI systems that are more capable, more dependable, and better suited to participating in real-world work.</p>
+      </section>
+
+      <section class="blog-section" aria-labelledby="further-reading">
+      <h2 id="further-reading">Further reading</h2>
+      <ul>
+      <li><a href="../../knowledge-base/ai-operations/context-engineering-ai-project-continuity.html">Context Engineering: How to Keep AI From Losing Project Context</a></li>
+      <li><a href="../../projects/driveline.html">TENSA Driveline: AI-Assisted Software Engineering</a></li>
+      <li><a href="../../knowledge-base/controlled-ai-systems/why-ai-coding-agents-need-enforced-boundaries.html">Why AI Coding Agents Need Enforced Boundaries</a></li>
+      <li><a href="../../knowledge-base/controlled-ai-systems/why-passing-tests-is-not-software-acceptance.html">Why Passing Tests Isn't Software Acceptance</a></li>
+      </ul>
+      <p>Are you experimenting with context engineering, AI agent harnesses, or multi-agent workflows? Have a question, correction, or engineering experience worth exploring?</p>
+      <p><a href="../../contact.html">Contact TENSA Engineering</a>.</p>
+      </section>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <p>
+      © 2026 TENSA Engineering. Built for controlled AI systems, real
+      infrastructure, and operational continuity.
+    </p>
+
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="../../contact.html">Contact</a>
+      <a href="../../about.html">About</a>
+      <a href="../../projects/">Projects</a>
+      <a href="../../knowledge-base/">Knowledge Base</a>
+      <a href="../../glossary/">Glossary</a>
+
+      <a href="../../privacy.html">Privacy Policy</a>
+      <a href="../../privacy.html" data-analytics-settings>Privacy Settings</a>
+    </nav>
+  </footer>
+</body>
+</html>
