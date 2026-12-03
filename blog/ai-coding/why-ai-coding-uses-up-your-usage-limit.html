@@ -84,6 +84,13 @@
         <p class="blog-meta">Richard Bayer · TENSA Engineering · 9 min read</p>
       </header>
 
+      <figure class="blog-editorial-image">
+        <img src="../../assets/images/blog/ai-coding/ai-coding-usage-workstation.webp"
+          alt="Illustrated coding workstation with a Claude Code terminal, TENSA coffee mug, and handwritten AI coding checklist."
+          width="1671" height="941" decoding="async" />
+        <figcaption>AI-generated editorial illustration; terminal display is illustrative.</figcaption>
+      </figure>
+
       <section class="blog-section blog-quick-answer" aria-labelledby="quick-answer">
         <h2 id="quick-answer">Quick answer</h2>
         <p>Usage limits count the work behind each request, not only the code you type. Long conversations, large context, tool use, higher effort, and Claude Code sessions left idle past the cache lifetime all add up. Anthropic and OpenAI both publish ways to cut it, including turning off tools you aren't using, matching the model to the job, and keeping instruction files short.</p>
@@ -104,7 +111,12 @@
       <section class="blog-section" aria-labelledby="what-is-actually-happening">
         <h2 id="what-is-actually-happening">What is actually happening</h2>
         <p>The whole conversation goes with every request. Anthropic's Claude Code documentation says it plainly: Claude Code &quot;sends your full conversation with every request.&quot; Each time the assistant runs a tool, such as reading a file, running a command or searching the code, it sends another request carrying those results. So the conversation does not cost once. It gets re-sent turn after turn, and it grows as you work.</p>
-        <!-- Explanatory diagram deferred until browser layout review. -->
+        <figure class="blog-technical-diagram">
+          <img src="../../assets/images/blog/ai-coding/context-accumulation.svg"
+            alt="Stacked bars show context per request growing across twelve requests as earlier messages and tool results accumulate. Instructions and new messages stay constant in this example. A green line traces the total context per request."
+            width="820" height="500" loading="lazy" decoding="async" />
+          <figcaption>Illustrative example of retained conversation history and tool results increasing context per request. Actual context growth and usage depend on the tool, caching, compaction and workload; values are not measured token counts.</figcaption>
+        </figure>
         <p>Caching makes the repeat cheaper, but not free. Re-sent history is read from a cache at a lower rate. Anthropic notes that this means &quot;a one-line question in a session that has been open all day still draws usage for the whole conversation.&quot; The cache also expires. In Claude Code, your first message after a break longer than the cache lifetime &quot;misses the cache and reprocesses your full context.&quot; That idle-gap behavior is documented for Claude Code. Do not assume every tool works the same way.</p>
         <p>Tools, effort and model choice all add to it. Anthropic's help center describes tools and connectors as &quot;token-intensive&quot; and says &quot;higher effort uses more tokens.&quot; In Claude Code, extended thinking is on by default, and its default budget can be tens of thousands of tokens per request depending on the model. OpenAI says the same about Codex: &quot;Every MCP server adds more context to your messages and uses more of your limit.&quot; Bigger models, more reasoning and more tools each mean more work per request.</p>
         <p>Compacting a big conversation is itself a big request. When a conversation gets long, the assistant can summarize it to free up space. Anthropic's Claude Code docs point out that compacting &quot;reads the conversation it summarizes, so compacting a large context is itself a large request.&quot; Starting fresh with /clear, by contrast, &quot;costs nothing.&quot;</p>

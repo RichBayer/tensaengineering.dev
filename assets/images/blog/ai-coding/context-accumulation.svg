@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="500" viewBox="0 0 820 500" role="img" aria-labelledby="title desc">
+<title id="title">Context growth over a chat session</title>
+<desc id="desc">Illustrative stacked bars for twelve successive requests with constant instructions and new messages, and accumulated earlier messages and tool results. A green line follows the top of every bar, representing total context per request. Values are hypothetical, not measurements or usage costs.</desc>
+<rect width="820" height="500" fill="#0b1a2c"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="28" y="35" fill="#f5f7fa" font-size="27" font-weight="700">Context growth over a chat session</text>
+<text x="28" y="60" fill="#a9bbcd" font-size="15">Example with retained history and occasional tool results</text>
+<path d="M87 344.0H790" stroke="#73879e" stroke-opacity=".35" stroke-width="1"/>
+<text x="75" y="349.0" fill="#a9bbcd" text-anchor="end" font-size="15">0</text>
+<path d="M87 294.0H790" stroke="#73879e" stroke-opacity=".35" stroke-width="1"/>
+<text x="75" y="299.0" fill="#a9bbcd" text-anchor="end" font-size="15">20</text>
+<path d="M87 244.0H790" stroke="#73879e" stroke-opacity=".35" stroke-width="1"/>
+<text x="75" y="249.0" fill="#a9bbcd" text-anchor="end" font-size="15">40</text>
+<path d="M87 194.0H790" stroke="#73879e" stroke-opacity=".35" stroke-width="1"/>
+<text x="75" y="199.0" fill="#a9bbcd" text-anchor="end" font-size="15">60</text>
+<path d="M87 144.0H790" stroke="#73879e" stroke-opacity=".35" stroke-width="1"/>
+<text x="75" y="149.0" fill="#a9bbcd" text-anchor="end" font-size="15">80</text>
+<path d="M87 94.0H790" stroke="#73879e" stroke-opacity=".35" stroke-width="1"/>
+<text x="75" y="99.0" fill="#a9bbcd" text-anchor="end" font-size="15">100</text>
+<path d="M87 94V344H790" fill="none" stroke="#9fb0c2" stroke-width="1.5"/>
+<text transform="translate(24 219.0) rotate(-90)" text-anchor="middle" fill="#d7e1ec" font-size="15">Context per request (relative units)</text>
+<rect x="98.29" y="324.00" width="36" height="20.00" fill="#234d86"/>
+<rect x="98.29" y="314.00" width="36" height="10.00" fill="#78c934"/>
+<text x="116.29" y="366" fill="#d7e1ec" text-anchor="middle" font-size="15">1</text>
+<rect x="156.88" y="324.00" width="36" height="20.00" fill="#234d86"/>
+<rect x="156.88" y="314.00" width="36" height="10.00" fill="#2869c5"/>
+<rect x="156.88" y="304.00" width="36" height="10.00" fill="#78c934"/>
+<text x="174.88" y="366" fill="#d7e1ec" text-anchor="middle" font-size="15">2</text>
+<rect x="215.46" y="324.00" width="36" height="20.00" fill="#234d86"/>
+<rect x="215.46" y="304.00" width="36" height="20.00" fill="#2869c5"/>
+<rect x="215.46" y="291.50" width="36" height="12.50" fill="#168d89"/>
+<rect x="215.46" y="281.50" width="36" height="10.00" fill="#78c934"/>
+<text x="233.46" y="366" fill="#d7e1ec" text-anchor="middle" font-size="15">3</text>
+<rect x="274.04" y="324.00" width="36" height="20.00" fill="#234d86"/>
+<rect x="274.04" y="294.00" width="36" height="30.00" fill="#2869c5"/>
+<rect x="274.04" y="281.50" width="36" height="12.50" fill="#168d89"/>
+<rect x="274.04" y="271.50" width="36" height="10.00" fill="#78c934"/>
+<text x="292.04" y="366" fill="#d7e1ec" text-anchor="middle" font-size="15">4</text>
+<rect x="332.62" y="324.00" width="36" height="20.00" fill="#234d86"/>
+<rect x="332.62" y="284.00" width="36" height="40.00" fill="#2869c5"/>
+<rect x="332.62" y="259.00" width="36" height="25.00" fill="#168d89"/>
+<rect x="332.62" y="249.00" width="36" height="10.00" fill="#78c934"/>
+<text x="350.62" y="366" fill="#d7e1ec" text-anchor="middle" font-size="15">5</text>
+<rect x="391.21" y="324.00" width="36" height="20.00" fill="#234d86"/>
+<rect x="391.21" y="274.00" width="36" height="50.00" fill="#2869c5"/>
+<rect x="391.21" y="249.00" width="36" height="25.00" fill="#168d89"/>
+<rect x="391.21" y="239.00" width="36" height="10.00" fill="#78c934"/>
+<text x="409.21" y="366" fill="#d7e1ec" text-anchor="middle" font-size="15">6</text>
+<rect x="449.79" y="324.00" width="36" height="20.00" fill="#234d86"/>
+<rect x="449.79" y="264.00" width="36" height="60.00" fill="#2869c5"/>
+<rect x="449.79" y="219.00" width="36" height="45.00" fill="#168d89"/>
+<rect x="449.79" y="209.00" width="36" height="10.00" fill="#78c934"/>
+<text x="467.79" y="366" fill="#d7e1ec" text-anchor="middle" font-size="15">7</text>
+<rect x="508.38" y="324.00" width="36" height="20.00" fill="#234d86"/>
+<rect x="508.38" y="254.00" width="36" height="70.00" fill="#2869c5"/>
+<rect x="508.38" y="209.00" width="36" height="45.00" fill="#168d89"/>
+<rect x="508.38" y="199.00" width="36" height="10.00" fill="#78c934"/>
+<text x="526.38" y="366" fill="#d7e1ec" text-anchor="middle" font-size="15">8</text>
+<rect x="566.96" y="324.00" width="36" height="20.00" fill="#234d86"/>
+<rect x="566.96" y="244.00" width="36" height="80.00" fill="#2869c5"/>
+<rect x="566.96" y="189.00" width="36" height="55.00" fill="#168d89"/>
+<rect x="566.96" y="179.00" width="36" height="10.00" fill="#78c934"/>
+<text x="584.96" y="366" fill="#d7e1ec" text-anchor="middle" font-size="15">9</text>
+<rect x="625.54" y="324.00" width="36" height="20.00" fill="#234d86"/>
+<rect x="625.54" y="234.00" width="36" height="90.00" fill="#2869c5"/>
+<rect x="625.54" y="154.00" width="36" height="80.00" fill="#168d89"/>
+<rect x="625.54" y="144.00" width="36" height="10.00" fill="#78c934"/>
+<text x="643.54" y="366" fill="#d7e1ec" text-anchor="middle" font-size="15">10</text>
+<rect x="684.12" y="324.00" width="36" height="20.00" fill="#234d86"/>
+<rect x="684.12" y="224.00" width="36" height="100.00" fill="#2869c5"/>
+<rect x="684.12" y="144.00" width="36" height="80.00" fill="#168d89"/>
+<rect x="684.12" y="134.00" width="36" height="10.00" fill="#78c934"/>
+<text x="702.12" y="366" fill="#d7e1ec" text-anchor="middle" font-size="15">11</text>
+<rect x="742.71" y="324.00" width="36" height="20.00" fill="#234d86"/>
+<rect x="742.71" y="214.00" width="36" height="110.00" fill="#2869c5"/>
+<rect x="742.71" y="109.00" width="36" height="105.00" fill="#168d89"/>
+<rect x="742.71" y="99.00" width="36" height="10.00" fill="#78c934"/>
+<text x="760.71" y="366" fill="#d7e1ec" text-anchor="middle" font-size="15">12</text>
+<polyline points="116.29,314.00 174.88,304.00 233.46,281.50 292.04,271.50 350.62,249.00 409.21,239.00 467.79,209.00 526.38,199.00 584.96,179.00 643.54,144.00 702.12,134.00 760.71,99.00" stroke="#39ff88" stroke-width="2.8" fill="none" stroke-linejoin="round"/>
+<circle cx="116.29" cy="314.00" r="3.7" fill="#0b1a2c" stroke="#39ff88" stroke-width="2"/>
+<circle cx="174.88" cy="304.00" r="3.7" fill="#0b1a2c" stroke="#39ff88" stroke-width="2"/>
+<circle cx="233.46" cy="281.50" r="3.7" fill="#0b1a2c" stroke="#39ff88" stroke-width="2"/>
+<circle cx="292.04" cy="271.50" r="3.7" fill="#0b1a2c" stroke="#39ff88" stroke-width="2"/>
+<circle cx="350.62" cy="249.00" r="3.7" fill="#0b1a2c" stroke="#39ff88" stroke-width="2"/>
+<circle cx="409.21" cy="239.00" r="3.7" fill="#0b1a2c" stroke="#39ff88" stroke-width="2"/>
+<circle cx="467.79" cy="209.00" r="3.7" fill="#0b1a2c" stroke="#39ff88" stroke-width="2"/>
+<circle cx="526.38" cy="199.00" r="3.7" fill="#0b1a2c" stroke="#39ff88" stroke-width="2"/>
+<circle cx="584.96" cy="179.00" r="3.7" fill="#0b1a2c" stroke="#39ff88" stroke-width="2"/>
+<circle cx="643.54" cy="144.00" r="3.7" fill="#0b1a2c" stroke="#39ff88" stroke-width="2"/>
+<circle cx="702.12" cy="134.00" r="3.7" fill="#0b1a2c" stroke="#39ff88" stroke-width="2"/>
+<circle cx="760.71" cy="99.00" r="3.7" fill="#0b1a2c" stroke="#39ff88" stroke-width="2"/>
+<text x="438.5" y="392" text-anchor="middle" font-size="16" fill="#d7e1ec">Successive request number</text>
+<rect x="40" y="407" width="20" height="15" fill="#234d86"/>
+<text x="68" y="420" font-size="15" fill="#d7e1ec">Instructions</text>
+<rect x="220" y="407" width="20" height="15" fill="#2869c5"/>
+<text x="248" y="420" font-size="15" fill="#d7e1ec">Earlier messages</text>
+<rect x="427" y="407" width="20" height="15" fill="#168d89"/>
+<text x="455" y="420" font-size="15" fill="#d7e1ec">Tool results</text>
+<rect x="602" y="407" width="20" height="15" fill="#78c934"/>
+<text x="630" y="420" font-size="15" fill="#d7e1ec">New message</text>
+<path d="M40 449H64" stroke="#39ff88" stroke-width="2.8"/>
+<circle cx="52" cy="449" r="3.7" fill="#0b1a2c" stroke="#39ff88" stroke-width="2"/>
+<text x="72" y="454" fill="#d7e1ec" font-size="15">Total context sent per request</text>
+<text x="28" y="482" fill="#9fb0c2" font-size="14">Illustrative values only; not measured tokens or billed usage.</text>
+</g></svg>

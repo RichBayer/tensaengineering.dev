@@ -100,3 +100,39 @@
     margin-bottom: 30px;
   }
 }
+
+/* Editorial image: aligned with the article text column. */
+.blog-page .blog-article .blog-editorial-image {
+  margin: 0 0 36px;
+}
+
+.blog-page .blog-editorial-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.blog-page .blog-editorial-image figcaption {
+  margin-top: 8px;
+  color: #9fb0c2;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Technical figures: responsive, unframed and aligned to the article. */
+.blog-page .blog-technical-diagram {
+  margin: 30px 0 30px;
+}
+
+.blog-page .blog-technical-diagram img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.blog-page .blog-technical-diagram figcaption {
+  margin-top: 8px;
+  color: #9fb0c2;
+  font-size: 13px;
+  line-height: 1.5;
+}
