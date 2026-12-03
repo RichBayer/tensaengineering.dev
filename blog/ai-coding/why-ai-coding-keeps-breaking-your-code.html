@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Why Does AI Keep Breaking Your Code? | TENSA Engineering</title>
+  <meta name="description" content="Learn why AI coding assistants introduce regressions and how to use AI to prepare safer changes, tests, and independent review before coding." />
+  <link rel="canonical" href="https://tensaengineering.dev/blog/ai-coding/why-ai-coding-keeps-breaking-your-code.html" />
+  <meta property="og:site_name" content="TENSA Engineering" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Why Does AI Keep Breaking Your Code? | TENSA Engineering" />
+  <meta property="og:description" content="Learn why AI coding assistants introduce regressions and how to use AI to prepare safer changes, tests, and independent review before coding." />
+  <meta property="og:url" content="https://tensaengineering.dev/blog/ai-coding/why-ai-coding-keeps-breaking-your-code.html" />
+  <meta property="og:image" content="https://tensaengineering.dev/assets/images/social/tensa-og-image.png" />
+  <meta property="og:image:alt" content="TENSA Engineering logo on a dark technical background" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Why Does AI Keep Breaking Your Code? | TENSA Engineering" />
+  <meta name="twitter:description" content="Learn why AI coding assistants introduce regressions and how to use AI to prepare safer changes, tests, and independent review before coding." />
+  <meta name="twitter:image" content="https://tensaengineering.dev/assets/images/social/tensa-og-image.png" />
+  <meta name="twitter:image:alt" content="TENSA Engineering logo on a dark technical background" />
+  <!-- Publication and modification dates will be added at approved launch. -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://tensaengineering.dev/blog/ai-coding/why-ai-coding-keeps-breaking-your-code.html#article",
+  "url": "https://tensaengineering.dev/blog/ai-coding/why-ai-coding-keeps-breaking-your-code.html",
+  "headline": "Why Does AI Keep Breaking Your Code?",
+  "description": "Learn why AI coding assistants introduce regressions and how to use AI to prepare safer changes, tests, and independent review before coding.",
+  "author": {
+    "@type": "Person",
+    "name": "Richard Bayer"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "TENSA Engineering",
+    "@id": "https://tensaengineering.dev/#organization"
+  },
+  "image": "https://tensaengineering.dev/assets/images/social/tensa-og-image.png",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://tensaengineering.dev/blog/ai-coding/why-ai-coding-keeps-breaking-your-code.html"
+  },
+  "inLanguage": "en-US"
+}
+  </script>
+  <link rel="icon" href="../../favicon.ico" />
+  <link rel="icon" type="image/png" href="../../assets/images/branding/tensa/favicon-32x32.png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="../../assets/images/branding/tensa/apple-touch-icon.png" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <link rel="stylesheet" href="../../assets/css/blog.css" />
+  <script defer src="../../assets/js/analytics.js"></script>
+</head>
+<body class="blog-page">
+  <div class="site-bg"></div>
+  <header class="site-header">
+    <a
+      class="brand"
+      href="../../index.html"
+      aria-label="TENSA Engineering home"
+    >
+      <img
+        src="../../assets/images/branding/tensa/tensa-horizontal-header-transparent.png"
+        alt="TENSA Engineering"
+        class="brand-logo"
+      />
+    </a>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../../index.html">Home</a>
+      <a href="../../projects/">Projects</a>
+      <a href="../../knowledge-base/">Knowledge Base</a>
+      <a href="../../glossary/">Glossary</a>
+      <a href="../../story/">Story</a>
+      <a href="../../about.html">About</a>
+    </nav>
+  </header>
+  <main>
+    <article class="blog-article">
+      <header>
+        <p class="blog-breadcrumb">Blog / AI Coding</p>
+        <h1>Why Does AI Keep Breaking Your Code?</h1>
+        <p class="blog-summary">Why fixing one problem can create another, and how to get AI-assisted development under control.</p>
+        <p class="blog-meta">Richard Bayer · TENSA Engineering · 9 min read</p>
+      </header>
+
+      <div class="blog-section blog-introduction">
+      <p>You ask your AI coding assistant to fix a bug. It changes the code, runs some tests, and tells you the problem is resolved.</p>
+      <p>Then you discover something else stopped working.</p>
+      <p>You ask it to fix that. It makes another set of changes. Before long, you are troubleshooting problems that did not exist when you started.</p>
+      <p>What was supposed to save you an hour has consumed your entire afternoon.</p>
+      </div>
+
+      <section class="blog-section blog-quick-answer" aria-labelledby="quick-answer">
+      <h2 id="quick-answer">Quick answer</h2>
+      <p>AI coding assistants can introduce new bugs when they work from incomplete project context, misunderstand requirements, make changes beyond the intended scope, or rely on inadequate verification. Better models can help, but so can limiting what the assistant changes, protecting existing functionality, and independently verifying the results before accepting them.</p>
+      </section>
+
+      <section class="blog-section" aria-labelledby="why-fixing-one-thing-can-break-another">
+      <h2 id="why-fixing-one-thing-can-break-another">Why fixing one thing can break another</h2>
+      <p>Software is rarely a collection of completely independent functions. Different parts of an application share data, dependencies, configuration, and assumptions about how other parts behave.</p>
+      <p>Changing one of those assumptions can affect functionality somewhere else.</p>
+      <p>Imagine asking an AI coding assistant to fix a login problem. It discovers that a shared authentication function is rejecting certain requests, so it changes the function.</p>
+      <p>Login starts working again. Unfortunately, the same function is used to determine whether a user can access administrative features.</p>
+      <p>The original problem is gone, but the change has introduced a new one.</p>
+      <p>This is called a regression: previously working functionality has been broken by a change.</p>
+      <p>Regressions existed long before AI-assisted development. What changes with AI coding agents is how quickly a substantial number of changes can be made before someone examines their consequences.</p>
+      </section>
+
+      <section class="blog-section" aria-labelledby="your-request-is-not-necessarily-a-boundary">
+      <h2 id="your-request-is-not-necessarily-a-boundary">Your request is not necessarily a boundary</h2>
+      <p>When you ask an AI to fix a particular problem, you probably expect it to change only what is necessary.</p>
+      <p>But what does necessary mean?</p>
+      <p>A coding assistant might decide that fixing a function requires restructuring a class, replacing a dependency, modifying a configuration file, or changing how another component works.</p>
+      <p>Some of those decisions might be technically reasonable. That does not mean you wanted them made.</p>
+      <p>Developers have reported this exact frustration. One <a href="https://github.com/anthropics/claude-code/issues/69898">Claude Code issue</a> describes existing application features disappearing during unrelated development work.</p>
+      <p>Individual reports cannot establish how frequently this happens, but they illustrate why the distinction between a requested outcome and authorized changes matters.</p>
+      <p>A coding assistant should be able to identify additional problems without automatically granting itself permission to fix them.</p>
+      </section>
+
+      <section class="blog-section" aria-labelledby="why-ai-can-tell-you-everything-works-when-it-doesn-t">
+      <h2 id="why-ai-can-tell-you-everything-works-when-it-doesn-t">Why AI can tell you everything works when it doesn't</h2>
+      <p>One of the most misleading moments in AI-assisted development is when the assistant reports that all tests passed.</p>
+      <p>That sounds like confirmation that the software works. What it actually means, assuming the tests were executed successfully, is that the software passed the checks that were performed.</p>
+      <p>Those are different things.</p>
+      <p>A test might confirm that a user can log in without checking whether that user can improperly access administrative features.</p>
+      <p>Both the implementation and its tests might also have been written by the same AI using the same incorrect assumption.</p>
+      <p>During the development of TENSA Engineering's Driveline system, coding experiments produced candidates that passed automated tests but still contained defects identified during independent technical review.</p>
+      <p>The lesson was not that automated testing was ineffective. It was that passing tests could not, by themselves, establish that the original engineering requirements had been satisfied.</p>
+      <p>Tests provide evidence. They do not automatically establish that software is ready to accept.</p>
+      </section>
+
+      <section class="blog-section" aria-labelledby="the-endless-repair-loop">
+      <h2 id="the-endless-repair-loop">The endless repair loop</h2>
+      <p>When an AI introduces a new problem, the natural reaction is to ask it to fix that problem too.</p>
+      <p>There is nothing inherently wrong with allowing a coding assistant to correct its work. The danger comes when each repair becomes another open-ended assignment.</p>
+      <p>The assistant is now working on a version of the software that already contains unsuccessful changes. If it does not understand which changes caused the failure, another repair may simply add complexity.</p>
+      <p>Instead of identifying the original mistake, you can end up building around it.</p>
+      <p>When repeated repairs are not producing reliable progress, stop changing the code. Ask your AI to examine what changed, compare it with the last known working version, and explain the likely cause without making further modifications.</p>
+      <p>Sometimes returning to a clean starting point is more productive than continuing to repair a flawed implementation. Make sure any work you want to preserve is protected before restoring an earlier version.</p>
+      </section>
+
+      <section class="blog-section" aria-labelledby="how-to-stop-ai-from-breaking-your-code">
+      <h2 id="how-to-stop-ai-from-breaking-your-code">How to stop AI from breaking your code</h2>
+      <p>You might be reading this because you are building something with AI and do not have a traditional software development background.</p>
+      <p>You may not know how to write automated tests, manage Git branches, identify software dependencies, or review hundreds of lines of code.</p>
+      <p>The good news is that you can use AI to help you do those things too.</p>
+      <p>Instead of immediately asking your AI to implement a feature or fix a bug, ask it to help prepare the work. Establish how the changes will be controlled and verified before giving it permission to start coding.</p>
+      <p>Here are six steps your AI can help you establish.</p>
+      <h3>1. Protect what already works</h3>
+      <p>Ask your AI to inspect your project and determine whether you have a reliable way to recover your current code.</p>
+      <p>If you are unfamiliar with Git, ask it to explain how version control works, help you set it up, and show you how to preserve your work before making changes.</p>
+      <p>Have it identify existing tests and propose a way to check which features currently work. If tests do not exist, ask it to help you plan some before implementing new functionality.</p>
+      <p>You want a known starting point so you can distinguish new problems from existing ones.</p>
+      <h3>2. Let AI help define the task</h3>
+      <p>You do not need to know the technical details of every feature you want to build.</p>
+      <p>Explain what you want your software to do in plain English. Then ask your AI to investigate the project, identify the affected components, and turn your request into a clear implementation plan.</p>
+      <p>Have it explain what will change, what must continue working, and how you will know whether the task was successful.</p>
+      <p>Review that explanation before allowing implementation.</p>
+      <h3>3. Establish boundaries before coding begins</h3>
+      <p>Ask your AI to identify which files it expects to modify and why those changes are necessary.</p>
+      <p>Tell it that anything outside the approved scope requires your permission. Ask it to explain whether your coding tool supports permissions or other technical restrictions that can help enforce those boundaries.</p>
+      <p>You do not need to understand every file in your project. You do need to understand why the AI believes a change is necessary.</p>
+      <h3>4. Have AI prepare a change-review process</h3>
+      <p>Before implementation, ask your AI how it will track and report every file it changes, creates, or deletes.</p>
+      <p>After implementation, have it compare those changes against the original plan and explain the differences in plain English.</p>
+      <p>If it modified something unrelated to your request, require an explanation before accepting the work.</p>
+      <p>A summary is useful, but it should be supported by the actual recorded changes.</p>
+      <h3>5. Have AI prepare the tests before making changes</h3>
+      <p>Ask your AI to determine how it will verify that the requested feature works and that existing functionality has not been broken.</p>
+      <p>Have it explain what the tests cover, what they do not cover, and whether anything needs to be checked manually.</p>
+      <p>Establish these expectations before implementation so the definition of success does not quietly change when the AI encounters a problem.</p>
+      <p>After coding is finished, require actual test results rather than a statement that everything works.</p>
+      <h3>6. Have another AI review the work</h3>
+      <p>You can use a separate AI conversation, or even a different AI provider, to review the implementation.</p>
+      <p>Ask your original assistant to prepare a review package containing the original requirements, approved scope, actual code changes, test results, and any known limitations.</p>
+      <p>Give the reviewing AI access to the relevant code and evidence. Tell it to look for problems rather than make changes.</p>
+      <p>A fresh reviewer may identify incorrect assumptions or overlooked problems that the original coding session missed.</p>
+      <p>Independent AI review is not a guarantee of correctness, but it provides another opportunity to catch mistakes before accepting the work.</p>
+      </section>
+
+      <section class="blog-section" aria-labelledby="a-prompt-you-can-use-before-your-next-coding-task">
+      <h2 id="a-prompt-you-can-use-before-your-next-coding-task">A prompt you can use before your next coding task</h2>
+      <p>You do not need to memorize these six steps. You can begin by giving your coding assistant the following instructions alongside your feature request or bug description.</p>
+      <blockquote>
+      <p>Before making any code changes, inspect my current project and help me prepare a controlled implementation plan.</p>
+      <ol>
+      <li>Determine how we can preserve the current working version and recover it if something goes wrong.</li>
+      <li>Identify the requirements, affected components, and existing functionality that must be protected.</li>
+      <li>Propose which files need to change and establish boundaries for the work.</li>
+      <li>Explain how you will track, compare, and report all changes.</li>
+      <li>Prepare a verification plan that checks both the requested functionality and potential regressions.</li>
+      <li>Prepare a plan for an independent, read-only review of the completed work.</li>
+      </ol>
+      <p>Explain everything in plain English. If tools, tests, documentation, or safeguards are missing, help me understand how to establish them.</p>
+      <p>Do not modify files, install anything, run commands that change system state, or begin implementation without my approval. Ask before taking actions you cannot perform safely.</p>
+      <p>Present the plan for my review and explain any remaining risks or uncertainties.</p>
+      </blockquote>
+      <p>This prompt is a starting point, not a technical enforcement mechanism. Your coding assistant will need the appropriate access and tools to carry out the approved work, and you should use permission controls where available.</p>
+      <p>You can also ask your AI to help preserve the approved workflow in your project's documentation so you do not have to establish it from scratch every time you begin a new coding session.</p>
+      <p>Anthropic's <a href="https://code.claude.com/docs/en/best-practices">Claude Code best practices</a> also emphasize giving coding assistants clear ways to verify their work.</p>
+      <p>These practices do not eliminate bugs. They make it easier to detect problems before they become part of your project.</p>
+      </section>
+
+      <section class="blog-section" aria-labelledby="you-should-control-the-development-process">
+      <h2 id="you-should-control-the-development-process">You should control the development process</h2>
+      <p>AI coding assistants are valuable because they can investigate problems, write software, and work through complicated technical tasks.</p>
+      <p>You do not need to take those capabilities away.</p>
+      <p>You can also use that same intelligence to help you establish a more reliable way of building software.</p>
+      <p>The important distinction is between what the AI is capable of doing and what it has permission to do, and between what it claims to have accomplished and what can actually be verified.</p>
+      <p>That distinction becomes increasingly important as your project grows.</p>
+      <p>You do not have to know everything about software engineering to begin improving your development process. AI can help you understand the practices, establish the tools, and build the workflow as your project develops.</p>
+      <p>The goal is not to get an AI that never makes mistakes. It is to establish a development process where mistakes can be detected, contained, and corrected without sacrificing the software that already works.</p>
+      </section>
+
+      <section class="blog-section" aria-labelledby="related-reading">
+      <h2 id="related-reading">Related reading</h2>
+      <ul>
+      <li><a href="../../knowledge-base/controlled-ai-systems/why-ai-coding-agents-need-enforced-boundaries.html">Why AI Coding Agents Need Enforced Boundaries</a></li>
+      <li><a href="../../knowledge-base/controlled-ai-systems/why-passing-tests-is-not-software-acceptance.html">Why Passing Tests Isn't Software Acceptance</a></li>
+      <li><a href="../../knowledge-base/ai-operations/context-engineering-ai-project-continuity.html">Context Engineering: How to Keep AI From Losing Project Context</a></li>
+      </ul>
+      <p>Running into a repeated AI coding failure? Send the pattern, not private code. It may become a future explanation article.</p>
+      <p><a href="../../contact.html">Contact TENSA Engineering</a>.</p>
+      </section>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <p>
+      © 2026 TENSA Engineering. Built for controlled AI systems, real
+      infrastructure, and operational continuity.
+    </p>
+
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="../../contact.html">Contact</a>
+      <a href="../../about.html">About</a>
+      <a href="../../projects/">Projects</a>
+      <a href="../../knowledge-base/">Knowledge Base</a>
+      <a href="../../glossary/">Glossary</a>
+
+      <a href="../../privacy.html">Privacy Policy</a>
+      <a href="../../privacy.html" data-analytics-settings>Privacy Settings</a>
+    </nav>
+  </footer>
+</body>
+</html>
