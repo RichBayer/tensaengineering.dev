@@ -85,6 +85,14 @@ Definitions:
 | `/knowledge-base/neurocore-architecture/index.html` | NeuroCore Architecture | Knowledge Base article | Live | Explains NeuroCore as the governed platform behind TENSA's AI systems, including runtime, control path, tool boundary, context layer, evidence layer, model explanation layer, and product foundation. | NeuroCore architecture/source docs, current public project pages, website state, content style guide, and source-grounded current-vs-future implementation details. | Linked from Knowledge Base index, Troubleshooting Training next link, and article-path navigation. Header links to `/projects/`, `/knowledge-base/`, `/glossary/`, and `/story/`. | Maintain as article 8 of 8. Keep implemented, planned, and future-direction claims clearly separated. |
 | `/story/index.html` | The Day the AI Forgot Everything | Story page / public origin page | Live | Tells the origin story behind NeuroCore and TENSA Engineering: the AI continuity failure, documentation becoming project memory, local AI changing the direction, real systems requiring control, and the bridge to Argus ACLI, Argus Lab, and AI Operations. | NeuroCore origin story source material, AI Operations methodology split source material, current project pages, content style guide, and website information architecture. | Linked from all current public headers. Homepage story preview links to `/story/`. Story page links to NeuroCore, Argus ACLI, Argus Lab, Projects, Knowledge Base, and Glossary. | Keep human and readable. Do not turn into a technical architecture manual; move definitions into Knowledge Base later. |
 
+| `/blog/index.html` | TENSA Engineering Blog | Public section index | Needs review | Route readers to featured and recent articles and available categories. | Blog strategy, reader experience, engagement and site standards. | Blog navigation pending site-wide integration; links to AI Coding and all five articles. | Local preview, release validation and approval pending. |
+| `/blog/ai-coding/index.html` | AI Coding | Blog category index | Needs review | Route readers to practical AI-assisted development articles. | Blog strategy, reader experience, engagement and article source packets. | Blog home and article breadcrumbs. | Local preview, release validation and approval pending. |
+| `/blog/ai-coding/why-ai-coding-uses-up-your-usage-limit.html` | Why AI Coding Uses Up Your Usage Limit So Fast | Blog article | Needs review | Explain usage consumption and practical workflow improvements. | Article #1 approved draft and source packet. | Blog home and AI Coding category. | Local preview, release validation and approval pending. |
+| `/blog/ai-coding/claude-code-memory-why-it-forgets-your-project.html` | Claude Code Memory: Why It Still Forgets Your Project | Blog article | Needs review | Explain memory, compaction and current project evidence. | Article #2 approved draft and source packet. | Blog home and AI Coding category. | Local preview, release validation and approval pending. |
+| `/blog/ai-coding/claude-pro-vs-max-worth-upgrading.html` | Claude Pro vs Max: Do You Really Need to Upgrade? | Blog article | Needs review | Explain subscription capacity, billing and workflow tradeoffs. | Article #3 approved draft and source packet. | Blog home and AI Coding category. | Local preview, release validation and approval pending. |
+| `/blog/ai-coding/why-ai-coding-keeps-breaking-your-code.html` | Why Does AI Keep Breaking Your Code? | Blog article | Needs review | Explain regressions and safer development practices. | Article #4 approved draft and source packet. | Blog home and AI Coding category. | Local preview, release validation and approval pending. |
+| `/blog/ai-coding/context-engineering-vs-harness-engineering.html` | Context Engineering vs. Harness Engineering: What's the Difference? | Blog article | Needs review | Explain the two disciplines with TENSA examples. | Article #5 approved draft and source packet. | Blog home and AI Coding category. | Local preview, release validation and approval pending. |
+
 ---
 
 ## Internal Planning / Continuity Docs
@@ -134,8 +142,6 @@ A future metadata pass should verify all public pages as the site continues to e
 
 | Planned Path | Page Type | Purpose | Dependency | Status |
 |---|---|---|---|---|
-| `/blog/index.html` | Public section index | Future TENSA Engineering Blog hub for timely practical posts, AI coding workflow lessons, homelab planning, tool/model explanations, local AI infrastructure notes, build lessons, buying-guide topics, category routing, and future RSS discovery. | Blog strategy, Blog reader experience, Blog engagement strategy, content style guide, content source map, internal linking strategy, and active `feature/blog-public-foundation` branch after the research and source gates are satisfied. | Planned |
-| `/blog/ai-coding/index.html` | Blog category index | Future category for AI-assisted coding frustrations, context loss, workflow discipline, prompt/process failures, repo guardrails, and practical builder lessons. | Blog planning docs, AI Operations sources, relevant Knowledge Base articles, and current tool documentation where factual claims are made. | Planned |
 | `/blog/homelab/index.html` | Blog category index | Future category for workload-first homelab planning, Linux lab setup, networking, training environments, troubleshooting practice, and practical infrastructure decisions. | Blog planning docs, hardware/source review where factual claims are made, and Argus Lab source docs if Argus Lab is referenced. | Planned |
 | `/blog/tools-and-models/index.html` | Blog category index | Future category for practical tool/model comparisons, tradeoffs, provider changes, workflow fit, AI coding tool confusion, and model-selection lessons. | Blog planning docs, official provider documentation, release notes, changelogs, dated public source review, and content source map rules. | Planned |
 | `/blog/local-ai/index.html` | Blog category index | Future category for local AI, GPU/VRAM constraints, local-first trust boundaries, private infrastructure, local model tradeoffs, and real-system awareness. | Blog planning docs, local AI/runtime/hardware source review, NeuroCore source docs if referenced, and current hardware facts where used. | Planned |
@@ -146,16 +152,10 @@ A future metadata pass should verify all public pages as the site continues to e
 
 Current Blog status:
 
-    Planned only.
-    Structure-only scaffold directories exist under `blog/`.
-    Structure-only image asset directories exist under `assets/images/blog/`.
-    No public Blog HTML pages exist yet.
-    No public Blog articles exist yet.
-    No Blog URLs are in `sitemap.xml`.
-    No Blog links exist in public navigation.
-    No RSS feed or newsletter signup exists yet.
-
-Do not add Blog routes to sitemap.xml, public navigation, or known-navigation state until real public Blog HTML pages exist and are ready to be indexed.
+    Seven HTML pages implemented on feature/blog-public-foundation, not deployed.
+    Blog internal navigation and 33-URL release-candidate sitemap prepared.
+    Site-wide navigation, local validation, release dates and publication approval pending.
+    Other categories, RSS, newsletter, comments and additional imagery deferred.
 
 ---
 
@@ -292,29 +292,9 @@ This rule exists to catch:
 
 Current active website direction:
 
-    Blog research-to-draft handoff on feature/blog-public-foundation
+    Text-first Blog launch on feature/blog-public-foundation.
 
-No new public Blog page should be created yet.
-
-Required next Blog action:
-
-    Build the article-specific source packet for the current leading AI Coding candidate.
-
-Use that packet to decide whether the research gate is satisfied enough to formally select Article #1.
-
-After formal selection:
-
-- decide the exact reader question, public title, slug, Quick Answer, and scope
-- build the article outline
-- draft and validate one AI Coding proof article
-- build the AI Coding category page and Blog home around the validated proof article
-- add Blog navigation and sitemap entries only after real public Blog pages exist and validate
-
-Do not start another Blog implementation branch.
-
-The active Blog branch is:
-
-    feature/blog-public-foundation
+Complete local reconciliation, site-wide navigation, link/asset and browser checks, actual publication dates, final review and separate publication approval. Prior editorial/source reviews accepted by owner; no repeat research required. Do not start another implementation branch.
 
 Separate non-Blog work remains available later:
 
