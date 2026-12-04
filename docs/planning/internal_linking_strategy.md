@@ -83,7 +83,7 @@ Current header navigation should use:
 | Glossary | `/glossary/` | Active | Public reference page for ecosystem terms and inline tooltip destinations. |
 | Story | `/story/` | Active | Full public origin story page. |
 | About | `/about.html` | Active | Concise public organizational identity page. |
-| Blog | `/blog/` | Launch candidate | Added to new Blog headers; existing public headers will be updated locally before release. |
+| Blog | `/blog/` | Launch candidate | Implemented across all 33 release-candidate pages; publication pending. |
 
 Contact is intentionally not part of primary header navigation.
 
@@ -147,7 +147,7 @@ Use these preferred destinations when topics appear in public pages.
 | Troubleshooting training | `/knowledge-base/troubleshooting-training/` | Same, plus deeper future subtopics if needed | Article 7 in the current recommended Knowledge Base path. |
 | Real Linux failure scenarios | `/knowledge-base/troubleshooting-training/` or `/projects/argus-lab.html` | Future real-failure-scenarios article if needed | Use Argus Lab for platform/lab role; use Troubleshooting Training for skill-development concept. |
 | Build history | No public link yet | `/build-notes/` | Build Notes not created yet. Public build summaries should avoid exposing private implementation details. |
-| Blog | `/blog/` on Blog branch | `/blog/` | Implemented launch candidate; site-wide navigation and release validation pending. |
+| Blog | `/blog/` on Blog branch | `/blog/` | Implemented launch candidate; site-wide navigation and static validation complete. Final release approval pending. |
 | AI Coding Blog | `/blog/ai-coding/` on Blog branch | `/blog/ai-coding/` | Implemented category with five articles, linked from Blog home and article breadcrumbs. |
 | Homelab Blog | No public link yet | `/blog/homelab/` | Planned category. Do not link publicly until the category page exists. |
 | Tools and Models Blog | No public link yet | `/blog/tools-and-models/` | Planned category. Do not link publicly until the category page exists. |
@@ -271,7 +271,7 @@ These are intentional temporary or future targets.
 | Footer Contact link | `/contact.html` | `/contact.html` |
 | Public technical artifacts | No public link yet | Possibly `/resources/` after enough useful public material exists |
 | Build history | No public link yet | Possibly `/build-notes/` after public-friendly build summaries are ready |
-| Blog navigation | New Blog headers and breadcrumbs on implementation branch | `/blog/` site-wide after local validation and release approval |
+| Blog navigation | Blog navigation implemented across all 33 release-candidate pages | `/blog/` site-wide after local validation and release approval |
 
 ---
 
@@ -566,7 +566,7 @@ When these pages are created, update links across the site.
 | `/glossary/index.html` | Completed. Header navigation now points to `/glossary/`. Inline glossary tooltip links now target glossary entries from Knowledge Base articles. Keep glossary additions deliberate and compact. |
 | `/resources/index.html` | Header nav if Resources becomes primary, footer/artifacts sections, Knowledge Base index, project pages where useful |
 | `/build-notes/index.html` | Knowledge Base index, NeuroCore page, Story page where useful |
-| `/blog/index.html` | Implemented Blog home; internal article links and candidate sitemap complete. Site-wide header navigation pending local edit. |
+| `/blog/index.html` | Implemented Blog home; internal article links and candidate sitemap complete. Site-wide header navigation implemented and statically validated. |
 | `/blog/ai-coding/index.html` | Implemented category; linked from Blog home and all five article breadcrumbs. |
 | `/blog/homelab/index.html` | Blog index and relevant Argus Lab / homelab posts only after the page exists |
 | `/blog/tools-and-models/index.html` | Blog index and relevant tool/model posts only after the page exists |
@@ -675,7 +675,7 @@ Current notable link state:
 - Story links to NeuroCore, Argus ACLI, Argus Lab, Projects, Knowledge Base, and Glossary.
 - Glossary is linked from primary navigation and supports inline Knowledge Base tooltip terms.
 - About provides concise organizational identity.
-- Blog is planned/scaffold-only and is not linked from current public navigation or sitemap.xml.
+- Blog release candidate contains seven new pages, site-wide primary navigation and a 33-URL sitemap. December 3, 2026 local static validation checked all 33 pages and 1,276 internal references with zero errors. Publication and live verification remain pending.
 
 ---
 
