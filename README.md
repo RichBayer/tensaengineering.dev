@@ -1,6 +1,6 @@
 # TENSA Engineering Website
 
-The public website for TENSA Engineering, at https://tensaengineering.dev. It is a static site: plain HTML, one stylesheet and a small script for glossary tooltips. GitHub Pages builds it from `main` at the repository root. Cloudflare handles DNS.
+The public website for TENSA Engineering, at https://tensaengineering.dev. It is a static site: plain HTML, shared and Blog stylesheets, and small scripts for glossary tooltips and optional analytics. GitHub Pages builds it from `main` at the repository root. Cloudflare handles DNS.
 
 TENSA Engineering is the public home for NeuroCore, Argus ACLI and Argus Lab. The site explains those systems and teaches the ideas behind them, and it is the only long-term public website for the ecosystem.
 
@@ -16,7 +16,7 @@ What keeps the site on course. The full version is owned by `docs/planning/websi
 ## What is here
 
 - Public pages: `index.html`, `about.html`, `contact.html`, `projects/`, `knowledge-base/`, `glossary/` and `story/`, with `styles.css` and `assets/`.
-- `blog/`: empty placeholder folders. The Blog is not public yet.
+- `blog/`: published Blog homepage, AI Coding category and five initial articles (December 3, 2026).
 - `docs/`: internal planning and process docs. Not published.
 - `_config.yml`: keeps `docs/` and this README off the published site.
 - `sitemap.xml`, `robots.txt`, `CNAME` and `favicon.ico`.
