@@ -85,13 +85,13 @@ Definitions:
 | `/knowledge-base/neurocore-architecture/index.html` | NeuroCore Architecture | Knowledge Base article | Live | Explains NeuroCore as the governed platform behind TENSA's AI systems, including runtime, control path, tool boundary, context layer, evidence layer, model explanation layer, and product foundation. | NeuroCore architecture/source docs, current public project pages, website state, content style guide, and source-grounded current-vs-future implementation details. | Linked from Knowledge Base index, Troubleshooting Training next link, and article-path navigation. Header links to `/projects/`, `/knowledge-base/`, `/glossary/`, and `/story/`. | Maintain as article 8 of 8. Keep implemented, planned, and future-direction claims clearly separated. |
 | `/story/index.html` | The Day the AI Forgot Everything | Story page / public origin page | Live | Tells the origin story behind NeuroCore and TENSA Engineering: the AI continuity failure, documentation becoming project memory, local AI changing the direction, real systems requiring control, and the bridge to Argus ACLI, Argus Lab, and AI Operations. | NeuroCore origin story source material, AI Operations methodology split source material, current project pages, content style guide, and website information architecture. | Linked from all current public headers. Homepage story preview links to `/story/`. Story page links to NeuroCore, Argus ACLI, Argus Lab, Projects, Knowledge Base, and Glossary. | Keep human and readable. Do not turn into a technical architecture manual; move definitions into Knowledge Base later. |
 
-| `/blog/index.html` | TENSA Engineering Blog | Public section index | Ready to publish | Route readers to featured and recent articles and available categories. | Blog strategy, reader experience, engagement and site standards. | Blog navigation implemented across all 33 release-candidate pages; links to AI Coding and all five articles. | Local static validation passed; owner visual feedback positive. Final release approval and live verification pending. |
-| `/blog/ai-coding/index.html` | AI Coding | Blog category index | Ready to publish | Route readers to practical AI-assisted development articles. | Blog strategy, reader experience, engagement and article source packets. | Blog home and article breadcrumbs. | Local static validation passed; owner visual feedback positive. Final release approval and live verification pending. |
-| `/blog/ai-coding/why-ai-coding-uses-up-your-usage-limit.html` | Why AI Coding Uses Up Your Usage Limit So Fast | Blog article | Ready to publish | Explain usage consumption and practical workflow improvements. | Article #1 approved draft and source packet. | Blog home and AI Coding category. | Local static validation passed; owner visual feedback positive. Final release approval and live verification pending. |
-| `/blog/ai-coding/claude-code-memory-why-it-forgets-your-project.html` | Claude Code Memory: Why It Still Forgets Your Project | Blog article | Ready to publish | Explain memory, compaction and current project evidence. | Article #2 approved draft and source packet. | Blog home and AI Coding category. | Local static validation passed; owner visual feedback positive. Final release approval and live verification pending. |
-| `/blog/ai-coding/claude-pro-vs-max-worth-upgrading.html` | Claude Pro vs Max: Do You Really Need to Upgrade? | Blog article | Ready to publish | Explain subscription capacity, billing and workflow tradeoffs. | Article #3 approved draft and source packet. | Blog home and AI Coding category. | Local static validation passed; owner visual feedback positive. Final release approval and live verification pending. |
-| `/blog/ai-coding/why-ai-coding-keeps-breaking-your-code.html` | Why Does AI Keep Breaking Your Code? | Blog article | Ready to publish | Explain regressions and safer development practices. | Article #4 approved draft and source packet. | Blog home and AI Coding category. | Local static validation passed; owner visual feedback positive. Final release approval and live verification pending. |
-| `/blog/ai-coding/context-engineering-vs-harness-engineering.html` | Context Engineering vs. Harness Engineering: What's the Difference? | Blog article | Ready to publish | Explain the two disciplines with TENSA examples. | Article #5 approved draft and source packet. | Blog home and AI Coding category. | Local static validation passed; owner visual feedback positive. Final release approval and live verification pending. |
+| `/blog/index.html` | TENSA Engineering Blog | Public section index | Live | Route readers to featured and recent articles and available categories. | Blog strategy, reader experience, engagement and site standards. | Blog navigation implemented across all 33 public pages; links to AI Coding and all five articles. | Published December 3, 2026 at e4adbd5; owner confirmed live pages. Indexing requested; indexing not confirmed. |
+| `/blog/ai-coding/index.html` | AI Coding | Blog category index | Live | Route readers to practical AI-assisted development articles. | Blog strategy, reader experience, engagement and article source packets. | Blog home and article breadcrumbs. | Published December 3, 2026 at e4adbd5; owner confirmed live pages. Indexing requested; indexing not confirmed. |
+| `/blog/ai-coding/why-ai-coding-uses-up-your-usage-limit.html` | Why AI Coding Uses Up Your Usage Limit So Fast | Blog article | Live | Explain usage consumption and practical workflow improvements. | Article #1 approved draft and source packet. | Blog home and AI Coding category. | Published December 3, 2026 at e4adbd5; owner confirmed live pages. Indexing requested; indexing not confirmed. |
+| `/blog/ai-coding/claude-code-memory-why-it-forgets-your-project.html` | Claude Code Memory: Why It Still Forgets Your Project | Blog article | Live | Explain memory, compaction and current project evidence. | Article #2 approved draft and source packet. | Blog home and AI Coding category. | Published December 3, 2026 at e4adbd5; owner confirmed live pages. Indexing requested; indexing not confirmed. |
+| `/blog/ai-coding/claude-pro-vs-max-worth-upgrading.html` | Claude Pro vs Max: Do You Really Need to Upgrade? | Blog article | Live | Explain subscription capacity, billing and workflow tradeoffs. | Article #3 approved draft and source packet. | Blog home and AI Coding category. | Published December 3, 2026 at e4adbd5; owner confirmed live pages. Indexing requested; indexing not confirmed. |
+| `/blog/ai-coding/why-ai-coding-keeps-breaking-your-code.html` | Why Does AI Keep Breaking Your Code? | Blog article | Live | Explain regressions and safer development practices. | Article #4 approved draft and source packet. | Blog home and AI Coding category. | Published December 3, 2026 at e4adbd5; owner confirmed live pages. Indexing requested; indexing not confirmed. |
+| `/blog/ai-coding/context-engineering-vs-harness-engineering.html` | Context Engineering vs. Harness Engineering: What's the Difference? | Blog article | Live | Explain the two disciplines with TENSA examples. | Article #5 approved draft and source packet. | Blog home and AI Coding category. | Published December 3, 2026 at e4adbd5; owner confirmed live pages. Indexing requested; indexing not confirmed. |
 
 ---
 
@@ -152,9 +152,9 @@ A future metadata pass should verify all public pages as the site continues to e
 
 Current Blog status:
 
-    Seven HTML pages implemented on feature/blog-public-foundation, not deployed.
-    Site-wide Blog navigation and 33-URL release-candidate sitemap validated locally; 1,276 internal references checked with zero errors.
-    Release dates prepared; final release approval and production verification pending.
+    Seven Blog pages published on main at e4adbd5, Pages #95 successful; owner confirmed live pages.
+    Site-wide Blog navigation and 33-URL sitemap validated locally; 1,276 internal references checked with zero errors.
+    December 3, 2026 sitemap submitted and seven individual indexing requests completed by owner; actual indexing and production analytics consent verification pending.
     Other categories, RSS, newsletter, comments and additional imagery deferred.
 
 ---
@@ -195,6 +195,7 @@ Current primary navigation should point to:
     Glossary → /glossary/
     Story → /story/
     About → /about.html
+    Blog → /blog/
 
 Public GitHub navigation has been removed from current public pages.
 
@@ -292,9 +293,9 @@ This rule exists to catch:
 
 Current active website direction:
 
-    Text-first Blog launch on feature/blog-public-foundation.
+    Post-launch hierarchical navigation and editorial homepage planning.
 
-Complete local reconciliation, site-wide navigation, link/asset and browser checks, actual publication dates, final review and separate publication approval. Prior editorial/source reviews accepted by owner; no repeat research required. Do not start another implementation branch.
+Initial text-first Blog launch complete. Plan the next scoped website improvement from main; obtain owner approval before creating an implementation branch or editing public pages.
 
 Separate non-Blog work remains available later:
 
