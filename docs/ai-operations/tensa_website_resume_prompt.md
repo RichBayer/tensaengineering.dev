@@ -1,13 +1,13 @@
 # TENSA Website: Now — V2 menu
 
-Updated: 2026-11-21. This file on `main` is the active-path menu; details and next actions belong only in the logs. Read `docs/ai-operations/operating_rules.md`; choose the lane Rich requests (ask only if unspecified).
+Updated: 2026-12-03. This file on `main` is the active-path menu; details and next actions belong only in the logs. Read `docs/ai-operations/operating_rules.md`; choose the lane Rich requests (ask only if unspecified).
 
 1. **Website SEO** — improve industry vocabulary and non-branded discoverability without breaking published routes. Branch `main` for approved publication; log `docs/logs/website_seo.md`.
-2. **Blog** — create approved AI Coding Article #1 using existing research. Branch `feature/blog-public-foundation`; log `docs/logs/blog.md`. This branch has older shared docs and newer Blog-specific research; see the log for safe reconciliation.
+2. **Blog** — post-launch hierarchical navigation and editorial homepage planning. Plan from `main`; log `docs/logs/blog.md`. Initial Blog release complete; new implementation branch requires owner approval.
 3. **Knowledge Base Articles** — choose and develop sourced articles from existing topic plans. Plan/review from `main`; log `docs/logs/knowledge_base.md`.
 4. **Local AI Model Recommender** — resume the static VRAM-to-model tool. Historical plan on `docs/linux-calculator-toolkit-plan`; log `docs/logs/model_recommender.md` on `main`.
 
-**Closed (do not repeat):** Nov 21 website repository cleanup `876581a`, KB style consolidation `18a8ffe`, publication `5845e58` / Pages #55 and owner live-page confirmation. Archive preservation and branch retirement passed. Context Engineering and four Driveline KB articles are already published. Do not reopen validation, stashes or branch archaeology without a concrete defect.
+**Closed (do not repeat):** December 3 initial Blog launch `e4adbd5`, Pages #95 and owner live-page confirmation; sitemap and seven indexing requests submitted.  Nov 21 website repository cleanup `876581a`, KB style consolidation `18a8ffe`, publication `5845e58` / Pages #55 and owner live-page confirmation. Archive preservation and branch retirement passed. Context Engineering and four Driveline KB articles are already published. Do not reopen validation, stashes or branch archaeology without a concrete defect.
 
 **Next actions:** See the selected lane's log on `main` (`website_seo`, `blog`, `knowledge_base`, or `model_recommender`). These logs own specific work, source locations, gates and approvals; the menu does not repeat them.
 
