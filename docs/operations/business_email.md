@@ -40,4 +40,10 @@ DKIM CNAMEs are DNS-only. Preserve website A/WWW records and ownership verificat
 - Check webmail, spam, Sent, then hPanel Email Logs > Delivery (inbound/outbound); provider acceptance is distinct from recipient inbox delivery.
 - Check actual DNS and Hostinger domain status before editing records; inspect recipient authentication headers for SPF, DKIM and DMARC alignment.
 - Preserve/export DNS before changes. Coordinate MX cutovers with mailbox readiness; do not restore forwarding or delete records without approval.
-- Account security: verify 2FA and recovery outside the business mailbox; store credentials securely outside Git. Review obsolete Cloudflare DKIM and strengthen DMARC after authentication and sender inventory verification. See docs/logs/business_email.md for open work.
+- Account security: verify 2FA and recovery outside the business mailbox; store credentials securely outside Git. Review obsolete Cloudflare DKIM and strengthen DMARC after authentication and sender inventory verification.
+
+## Remaining housekeeping (not a separate active lane)
+- Confirm the first scheduled morning and afternoon monitoring runs; report connector failures rather than claiming an empty inbox.
+- Verify actual recipient authentication headers and account 2FA/recovery. Confirm the complete authorized sender inventory before proposing staged DMARC enforcement.
+- Review obsolete Cloudflare DKIM selector and personal Gmail connector retirement; obtain owner approval before changes.
+- Installation and interactive delivery are complete; these checks remain open. No live changes authorized. Owner chose a single permanent record instead of a separate V2 lane on 2026-12-05.
