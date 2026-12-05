@@ -1,6 +1,6 @@
 # TENSA Website: Now — V2 menu
 
-Updated: 2026-12-03. This file on `main` is the active-path menu; details and next actions belong only in the logs. Read `docs/ai-operations/operating_rules.md`; choose the lane Rich requests (ask only if unspecified).
+Updated: 2026-12-05. This file on `main` is the active-path menu; details and next actions belong only in the logs. Read `docs/ai-operations/operating_rules.md`; choose the lane Rich requests (ask only if unspecified).
 
 1. **Website SEO** — improve industry vocabulary and non-branded discoverability without breaking published routes. Branch `main` for approved publication; log `docs/logs/website_seo.md`.
 2. **Blog** — post-launch hierarchical navigation and editorial homepage planning. Plan from `main`; log `docs/logs/blog.md`. Initial Blog release complete; new implementation branch requires owner approval.
@@ -14,4 +14,4 @@ Updated: 2026-12-03. This file on `main` is the active-path menu; details and ne
 
 **Parked, not active:** AI Operations category/index restructure (proposed `feature/kb-ai-operations-index`, not created). This may inform the Knowledge Base lane but does not authorize implementation. No reopening completed work at resume.
 
-**How to work:** read only the chosen log and its `Read before working` paths, expanding into page-specific source documents as required by operating rules. The logs own detailed decisions, verification gates and next actions. `main` owns menu and logs; never use stale branch copies as authority. Check Rich's local state before remote edits. A GitHub connector commit must be followed by an approved local fast-forward/reconciliation.
+**How to work:** read only the chosen log and its `Read before working` paths, expanding into page-specific source documents as required by operating rules. The logs own detailed decisions, verification gates and next actions. `main` owns menu and logs; never use stale branch copies as authority. Remote-only documentation edits require owner approval and current GitHub content, not local-state verification. Reconcile known conflicting local work and fast-forward locally when next needed.
