@@ -33,6 +33,7 @@ Read `docs/ai-operations/tensa_website_resume_prompt.md`. It names five lanes: W
 - Branding, deployment facts and open decisions: `docs/website_state.md`
 - What each top-level directory is for: `docs/infrastructure/tensa_repository_map.txt`
 - V2 evidence, decisions and next steps: the five lane logs in `docs/logs/` (active menu controls which lane to load)
+- Business email configuration and operational checks: `docs/operations/business_email.md`
 - Local state / continuity check: `scripts/session_check.py`, used as instructed by the operating rules
 - The Claude prose-polish pass: `docs/ai-operations/claude/claude_website_polish_resume_prompt.md`, loaded only for a polish pass
 
