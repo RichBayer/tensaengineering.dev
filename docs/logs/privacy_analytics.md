@@ -18,6 +18,8 @@ Measure aggregate website usage without collecting personal profiles or interrup
 - December 3 Windsor read-only GA4 query November 27–December 3 returned one active user, one session and four views, all November 29; likely owner test traffic, not proven independent readership. Search Console is independent of GA4 consent; search data ended December 1.
 - Owner requested separate resumable lane for privacy-preserving usage measurement. No provider configuration, public HTML, scripts or consent changes requested.
 
+- December 5: Windsor free plan paused reads with two accounts. Owner deselected Search Console in Windsor only; GA4 property 566139907 restored and verified for Nov 28–Dec 4 (1 user, 1 session, 4 views; same totals Nov 5–Dec 4). Independent readership unproven. Monday 08:00 ET report updated to GA4 only; scheduled execution unverified. GSC history remains intact.
+
 ## Decisions in force
 - Prioritize aggregate page usage, popular articles, referral sources and traffic trends; no individual profiles, advertising, remarketing, fingerprinting or unnecessary personal information.
 - Desired experience: no automatic consent popup; keep footer Privacy Settings accessible. Do not auto-enable existing GA4 or equate absence of cookies with lawful or anonymous processing.
@@ -26,7 +28,7 @@ Measure aggregate website usage without collecting personal profiles or interrup
 - Keep GA4 and Search Console historical evidence; do not delete property/history or alter existing consent until approved migration. No public changes or live configuration actions authorized.
 
 ## Next
-- Pull main fast-forward only and run session checker with main privacy_analytics before work; last verified local HEAD 6957279 before lane setup. No implementation branch created.
+- Local main last verified clean/synchronized at 8358820 on Dec 5 before documentation edits; fast-forward when local work is needed. Remote documentation does not require a local check. No implementation branch created.
 - Inspect actual analytics.js, privacy policy, footer settings and existing SEO log. Review current Cloudflare documentation and available account features; compare aggregate metrics, cost, reporting/API access, data minimization, consent requirements and limitations. Confirm whether existing Windsor weekly report can use replacement data; preserve Search Console.
 - Propose recommendation, privacy policy and settings behavior, handling existing accepted/declined preferences, duplicate measurement prevention, rollback, local/production network and storage tests, and reporting transition. Obtain owner approval before implementation or configuration changes.
 - Keep separate from Blog navigation redesign; coordinate shared footer changes only after approval.
@@ -40,4 +42,4 @@ Measure aggregate website usage without collecting personal profiles or interrup
 - `index.html`
 
 ## Closeout updates
-December 3: owner opened planning lane; existing analytics and public site unchanged. Local reconciliation and new-lane checker remain pending. No vendor choice or legal conclusion established.
+December 3: owner opened planning lane; existing analytics and public site unchanged. Dec 5 owner session checker for this lane PASS; later documentation commits require local fast-forward when needed. No vendor choice or legal conclusion established.
