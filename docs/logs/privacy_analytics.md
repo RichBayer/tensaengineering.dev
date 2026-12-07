@@ -7,10 +7,10 @@ Measure aggregate website usage without collecting personal profiles or interrup
 | Gate | Status | Evidence and limits |
 | --- | --- | --- |
 | A1: owner objective recorded | PASS | December 3 owner requested aggregate usage rather than personal information, no automatic popup, footer Privacy Settings retained |
-| A2: alternatives and privacy requirements researched | OPEN | Cloudflare manual RUM selected; privacy requirements and reporting access still to verify |
-| A3: architecture, migration and validation plan approved | OPEN | Dec 7 owner approved migration direction; detailed privacy behavior remains unresolved |
-| A4: implementation and local validation | OPEN | Existing production behavior unchanged |
-| A5: publication, live checks and reporting validation | OPEN | Separate owner approval required |
+| A2: alternatives and privacy requirements researched | OPEN | Initial review complete; conservative US-only exemption deployed; Australia/NZ priority follow-up; no blanket legal compliance claim |
+| A3: architecture, migration and validation plan approved | PASS | Owner approved regional consent migration and publication Dec 7; US exempt, others/unknown require consent |
+| A4: implementation and validation | PASS | Seven simulated JS cases passed per session; actual local checkout not verified |
+| A5: publication, live checks and reporting validation | OPEN | PR #1 merged aad67c6; live browser and site-specific GraphQL count verified; first scheduled report pending |
 
 ## Last session
 - December 3: Blog published at e4adbd5; closeout main 6957279. Owner pasted final Legion main blog checker PASS, clean 0/0, both SAFE verdicts before this lane setup.
@@ -22,6 +22,9 @@ Measure aggregate website usage without collecting personal profiles or interrup
 
 - Dec 7: owner confirmed GitHub Pages DNS-only records, enabled Cloudflare Web Analytics manual installation and supplied public beacon snippet. DNS dashboard showed 30.6k queries over 30 days, not visits. Weekly GA4 report for Nov 30–Dec 6 returned no rows; prior week 1 user, 1 session, 4 views. Owner approved proceeding. Reviewed shared analytics.js, privacy.html and other required sources; no public files changed.
 
+- Dec 7: PR #1 merged to main at aad67c60f6cd65db9ffc65618498c3769b813a4d. Prior session reported seven simulated consent cases passed and live US browser showed no popup, active Cloudflare beacon, footer Privacy Settings, no GA4. International browser checks not performed.
+- Dec 7 closeout: Cloudflare manual RUM site configuration matched tensaengineering.dev; GraphQL siteTag-filtered query returned count 1 for requestHost tensaengineering.dev (00:00–21:35 UTC Dec 7). Not proof of independent readership. Weekly TENSA Weekly Analytics task updated successfully from GA4 to Cloudflare, schedule unchanged Monday 08:00 ET; first new run due Dec 14.
+
 ## Decisions in force
 - Prioritize aggregate page usage, popular articles, referral sources and traffic trends; no individual profiles, advertising, remarketing, fingerprinting or unnecessary personal information.
 - Desired experience: no automatic consent popup; keep footer Privacy Settings accessible. Do not auto-enable existing GA4 or equate absence of cookies with lawful or anonymous processing.
@@ -30,10 +33,10 @@ Measure aggregate website usage without collecting personal profiles or interrup
 - Keep GA4 and Search Console historical evidence; do not delete property/history or alter existing consent until approved migration. Owner approved Cloudflare migration Dec 7; retain historical GA4 data and validate replacement before switching reporting.
 
 ## Next
-- Local main last verified clean/synchronized at 8358820 on Dec 5 before documentation edits; fast-forward when local work is needed. Remote documentation does not require a local check. No implementation branch created.
-- Shared analytics.js currently manages GA4, popup and footer controls. Candidate migration scope: shared JS and privacy.html; audit public page coverage. Verify vendor privacy terms, consent requirements and GraphQL read-only access. Preserve Search Console; do not query through Windsor.
-- Finalize privacy behavior (never silently override declined preferences), remove automatic popup where lawful, preserve footer settings, prevent duplicate measurement, test network/storage and rollback, review privacy disclosure. Owner approved migration direction; review specific changes and validate before publication. Verify controlled live visits and reporting access before switching automation.
-- Keep separate from Blog navigation redesign; coordinate shared footer changes only after approval.
+- Branch main; remote merge aad67c6 verified before this documentation save. Local main last verified clean/synchronized at 8358820 Dec 5; current local state/uncommitted files unknown. Pull before local edits.
+- Check first scheduled Cloudflare report Dec 14; verify supported page/referral/visit metrics, report missing data honestly and distinguish page loads from unique users. Preserve GA4 and GSC history; no cross-provider trend equivalence.
+- International privacy review: Australia/NZ priority, then Canada (Quebec), Japan, Singapore and others; retain US-only exemption and fail-closed behavior until further approved evidence. Review US applicable requirements too. No new permission or DNS changes authorized.
+- Owner visual check and real international browser validation remain optional follow-up evidence; do not claim universal compliance.
 
 ## Read before working
 - `docs/logs/website_seo.md`
@@ -44,4 +47,4 @@ Measure aggregate website usage without collecting personal profiles or interrup
 - `index.html`
 
 ## Closeout updates
-December 3: owner opened planning lane; existing analytics and public site unchanged. Dec 5 owner session checker for this lane PASS; later documentation commits require local fast-forward when needed. Dec 7 Cloudflare selected; implementation, privacy conclusion, live collection and API access remain open.
+December 3: owner opened planning lane; existing analytics and public site unchanged. Dec 5 owner session checker for this lane PASS; later documentation commits require local fast-forward when needed. Dec 7 migration published; live collection and site-specific API confirmed; weekly report reconfigured; first scheduled run and broader privacy review remain open.
