@@ -1,171 +1,129 @@
 (() => {
   "use strict";
 
-  const measurementId = "G-LP1GHWY4C5";
   const consentKey = "tensa.analytics.consent.v1";
-  const consentDuration = 180 * 24 * 60 * 60 * 1000;
+  const preferenceKey = "tensa.cloudflare.preference.v1";
+  const production = location.protocol === "https:" &&
+    location.hostname === "tensaengineering.dev";
 
-  let analyticsLoaded = false;
+  const regionEndpoint = "https://tensa-privacy.tensaengineering.workers.dev/";
 
-  function readConsent() {
+  async function consentRequired() {
     try {
-      const saved = JSON.parse(localStorage.getItem(consentKey));
-      if (saved && saved.expires > Date.now()) {
-        if (["accepted", "declined"].includes(saved.choice)) {
-          return saved.choice;
-        }
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 3000);
+      try {
+        const response = await fetch(regionEndpoint, { signal: controller.signal, credentials: "omit", cache: "no-store", referrerPolicy: "no-referrer" });
+        if (!response.ok) return true;
+        const result = await response.json();
+        return result.consentRequired !== false;
+      } finally {
+        clearTimeout(timeout);
       }
+    } catch (_) {
+      return true;
+    }
+  }
+
+  function readPreference() {
+    try {
+      const current = localStorage.getItem(preferenceKey);
+      if (current === "accepted" || current === "declined") return current;
+      const previous = JSON.parse(localStorage.getItem(consentKey));
+      // Do not silently override an earlier refusal.
+      if (previous && previous.choice === "declined") return "declined";
     } catch (_) {}
     return null;
   }
 
-  function saveConsent(choice) {
-    try {
-      localStorage.setItem(consentKey, JSON.stringify({
-        choice,
-        expires: Date.now() + consentDuration
-      }));
-    } catch (_) {}
-  }
-
-  function enableAnalytics() {
-    if (location.protocol !== "https:" ||
-        location.hostname !== "tensaengineering.dev") {
-      return;
-    }
-
-    if (analyticsLoaded) {
-      window["ga-disable-" + measurementId] = false;
-      window.gtag("consent", "update", {
-        analytics_storage: "granted"
-      });
-      return;
-    }
-    analyticsLoaded = true;
-
-    window["ga-disable-" + measurementId] = false;
-    window.dataLayer = window.dataLayer || [];
-
-    window.gtag = function () {
-      window.dataLayer.push(arguments);
-    };
-
-    window.gtag("consent", "default", {
-      analytics_storage: "granted",
-      ad_storage: "denied",
-      ad_user_data: "denied",
-      ad_personalization: "denied"
-    });
-
-    window.gtag("js", new Date());
-
-    window.gtag("config", measurementId, {
-      cookie_expires: 15552000,
-      cookie_update: false,
-      allow_google_signals: false,
-      allow_ad_personalization_signals: false,
-      page_location: location.origin + location.pathname
-    });
-
-    const script = document.createElement("script");
-    script.async = true;
-    script.src =
-      "https://www.googletagmanager.com/gtag/js?id=" +
-      measurementId;
-    document.head.appendChild(script);
-  }
-
-  function disableAnalytics() {
-    window["ga-disable-" + measurementId] = true;
-
+  function clearGoogleCookies() {
+    if (!production) return;
     document.cookie.split(";").forEach(cookie => {
       const name = cookie.split("=")[0].trim();
       if (name === "_ga" || name.startsWith("_ga_")) {
-        const expired = name + "=; Max-Age=0; path=/";
+        const expired = name + "=; Max-Age=0; path=/; Secure";
         document.cookie = expired;
         document.cookie = expired + "; domain=" + location.hostname;
       }
     });
   }
 
-  function showConsentNotice() {
-    if (document.getElementById("analytics-consent")) return;
+  function loadAnalytics() {
+    if (!production || readPreference() === "declined" ||
+        document.getElementById("tensa-cloudflare-beacon")) return;
+    const script = document.createElement("script");
+    script.id = "tensa-cloudflare-beacon";
+    script.type = "module";
+    script.src = "https://static.cloudflareinsights.com/beacon.min.js";
+    script.setAttribute("data-cf-beacon", JSON.stringify({
+      token: "e0014424cf504dd1b2b0b1647c06e23f"
+    }));
+    document.head.appendChild(script);
+  }
 
+  function showSettings() {
+    if (document.getElementById("analytics-consent")) return;
     const notice = document.createElement("section");
     notice.id = "analytics-consent";
     notice.className = "analytics-consent";
     notice.setAttribute("aria-label", "Analytics preferences");
-
     notice.innerHTML = `
-      <h2>Help me improve TENSA Engineering</h2>
-      <p>I use optional Google Analytics to understand which
-      articles and topics visitors find useful, so I can create
-      better content for you.</p>
-      <p>Analytics measures page visits, reading engagement and
-      navigation. I do not collect your name, email address or
-      other directly identifying information through analytics,
-      and I do not use it for advertising.</p>
-      <p>Your choice will not affect your access to any content.</p>
+      <h2>Website analytics preferences</h2>
+      <p>I use Cloudflare Web Analytics to understand aggregate website
+      usage without analytics cookies. You can allow or decline measurement.</p>
+      <p>Your choice does not affect access to any content.</p>
       <div class="analytics-consent-actions">
-        <button type="button" data-choice="declined">
-          Decline analytics
-        </button>
-        <button type="button" data-choice="accepted">
-          Accept analytics
-        </button>
+        <button type="button" data-choice="declined">Decline analytics</button>
+        <button type="button" data-choice="accepted">Allow analytics</button>
+        <button type="button" data-close>Close</button>
       </div>
       <a href="/privacy.html">Learn more about privacy</a>
     `;
-
+    notice.querySelector("[data-close]").addEventListener("click", () => notice.remove());
     notice.querySelectorAll("[data-choice]").forEach(button => {
       button.addEventListener("click", () => {
-        const choice = button.dataset.choice;
-        saveConsent(choice);
-        notice.remove();
-
-        if (choice === "accepted") {
-          enableAnalytics();
-        } else {
-          disableAnalytics();
-          if (analyticsLoaded) location.reload();
+        try {
+          localStorage.setItem(preferenceKey, button.dataset.choice);
+          if (localStorage.getItem(preferenceKey) !== button.dataset.choice) throw Error();
+        } catch (_) {
+          notice.querySelector("p").textContent =
+            "Your browser could not save your preference. You can block the analytics script in your browser.";
+          return;
         }
+        location.reload();
       });
     });
-
     document.body.appendChild(notice);
   }
 
-  window.addEventListener("storage", event => {
-    if (event.key !== consentKey && event.key !== null) return;
+  function initialize() {
+    clearGoogleCookies();
+    startAnalytics();
+    document.querySelectorAll("[data-analytics-settings]").forEach(link => {
+      link.addEventListener("click", event => {
+        event.preventDefault();
+        showSettings();
+      });
+    });
+  }
 
-    if (readConsent() !== "accepted") {
-      disableAnalytics();
-      if (analyticsLoaded) location.reload();
-    } else {
-      const notice = document.getElementById("analytics-consent");
-      if (notice) notice.remove();
-      enableAnalytics();
+  async function startAnalytics() {
+    if (!production) return;
+    const preference = readPreference();
+    if (preference === "declined") return;
+    if (preference === "accepted") { loadAnalytics(); return; }
+    const required = await consentRequired();
+    const current = readPreference();
+    if (current === "declined") return;
+    if (current === "accepted" || !required) loadAnalytics();
+    else showSettings();
+  }
+
+  window.addEventListener("storage", event => {
+    if (event.key === preferenceKey || event.key === consentKey || event.key === null) {
+      location.reload();
     }
   });
-
-  function initialize() {
-    const choice = readConsent();
-
-    if (choice === "accepted") {
-      enableAnalytics();
-    } else {
-      disableAnalytics();
-      if (!choice) showConsentNotice();
-    }
-
-    document.querySelectorAll("[data-analytics-settings]")
-      .forEach(button => {
-        button.addEventListener("click", event => {
-          event.preventDefault();
-          showConsentNotice();
-        });
-      });
-  }
 
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", initialize);
