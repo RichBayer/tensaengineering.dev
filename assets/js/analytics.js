@@ -6,6 +6,25 @@
   const production = location.protocol === "https:" &&
     location.hostname === "tensaengineering.dev";
 
+  const regionEndpoint = "https://tensa-privacy.tensaengineering.workers.dev/";
+
+  async function consentRequired() {
+    try {
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 3000);
+      try {
+        const response = await fetch(regionEndpoint, { signal: controller.signal, credentials: "omit", cache: "no-store", referrerPolicy: "no-referrer" });
+        if (!response.ok) return true;
+        const result = await response.json();
+        return result.consentRequired !== false;
+      } finally {
+        clearTimeout(timeout);
+      }
+    } catch (_) {
+      return true;
+    }
+  }
+
   function readPreference() {
     try {
       const current = localStorage.getItem(preferenceKey);
@@ -51,7 +70,7 @@
     notice.innerHTML = `
       <h2>Website analytics preferences</h2>
       <p>I use Cloudflare Web Analytics to understand aggregate website
-      usage without analytics cookies. You can opt out of future measurement.</p>
+      usage without analytics cookies. You can allow or decline measurement.</p>
       <p>Your choice does not affect access to any content.</p>
       <div class="analytics-consent-actions">
         <button type="button" data-choice="declined">Decline analytics</button>
@@ -79,13 +98,25 @@
 
   function initialize() {
     clearGoogleCookies();
-    loadAnalytics();
+    startAnalytics();
     document.querySelectorAll("[data-analytics-settings]").forEach(link => {
       link.addEventListener("click", event => {
         event.preventDefault();
         showSettings();
       });
     });
+  }
+
+  async function startAnalytics() {
+    if (!production) return;
+    const preference = readPreference();
+    if (preference === "declined") return;
+    if (preference === "accepted") { loadAnalytics(); return; }
+    const required = await consentRequired();
+    const current = readPreference();
+    if (current === "declined") return;
+    if (current === "accepted" || !required) loadAnalytics();
+    else showSettings();
   }
 
   window.addEventListener("storage", event => {
