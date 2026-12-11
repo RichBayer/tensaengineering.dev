@@ -7,8 +7,8 @@ Planning docs own their subject. They do not set the workflow. Where a planning 
 ## Resuming
 
 1. Read the note, `docs/ai-operations/tensa_website_resume_prompt.md`.
-2. Read these rules, then choose the named lane from the five-path menu (ask only when unclear).
-3. Read the selected lane log on `main`: `docs/logs/website_seo.md`, `docs/logs/blog.md`, `docs/logs/knowledge_base.md`, `docs/logs/model_recommender.md`, or `docs/logs/privacy_analytics.md`, including its gates, next action and sources.
+2. Read these rules, then choose the named lane from the active-path menu (ask only when unclear).
+3. Read the selected lane log on `main`: `docs/logs/website_seo.md`, `docs/logs/blog.md`, `docs/logs/knowledge_base.md`, `docs/logs/model_recommender.md`, `docs/logs/privacy_analytics.md`, `docs/logs/continuity_product.md`, or `docs/logs/website_modernization.md`, including its gates, next action and sources.
 4. Read only the selected sources and page-specific documents actually required. For Blog, the three `blog_*` strategy/experience/engagement files are authoritative on `feature/blog-public-foundation` until reconciled; shared source, SEO, style, and inventory docs on `main` are newer. Do not let stale branch copies override them.
 5. Use current GitHub branch and file evidence for connector work; no mandatory local-state verification. Reconcile known conflicting local work before changing affected files.
 
@@ -21,7 +21,7 @@ Planning docs own their subject. They do not set the workflow. Where a planning 
 
 ## V2 continuity and content routing
 
-- `main` owns the 40-line menu and five 80-line V2 logs. The menu owns *open paths* only; logs own detailed next steps. Logs use seven headings: Purpose, Gates (PASS/OPEN/FAIL with evidence), Last session, Decisions in force, Next (branch, last verified local state, uncommitted files, precise next step/approval), Read before working (up to six starting paths), Closeout updates. Rewrite the active log as one bounded update; no endless checkpoints.
+- `main` owns the 40-line menu and 80-line V2 logs. The menu owns *open paths* only; logs own detailed next steps. Logs use seven headings: Purpose, Gates (PASS/OPEN/FAIL with evidence), Last session, Decisions in force, Next (branch, last verified local state, uncommitted files, precise next step/approval), Read before working (up to six starting paths), Closeout updates. Rewrite the active log as one bounded update; no endless checkpoints.
 - At resume, report done, next, and unverified; saved notes never authorize implementation or publishing. On `save(<lane>)` or `handoff(<lane>)`, update only that lane's `main` log with evidence, then check it. Change the menu only when a lane opens or closes, by Rich's approval. Fresh-thread closeout checks stated evidence against commits and validation; unverified items stay qualified.
 - The six initial read pointers are a starting point, **not a cap on necessary evidence**. Before public content work use the page inventory for status/URLs, content source map for source ownership, information architecture for page role, style guide for voice/claims, and the actual target HTML and existing page-specific CSS.
 - Focused Knowledge Base article: additionally use `docs/planning/knowledge_base_article_template.md` and reference article `knowledge-base/ai-operations/context-engineering-ai-project-continuity.html`; preserve article/category/index/related-reading routes and existing CSS classes.
