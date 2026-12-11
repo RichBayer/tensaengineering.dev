@@ -23,6 +23,8 @@ Develop a simple downloadable TENSA continuity product for beginner and intermed
 
 - Deferred AI Agent Supervisor concept (owner discussion December 11): owner recalls a preserved supervisor implementation from the Agent Operations council experiment; original council architecture was deemed too specialized for general reuse. Explore repurposing individual components rather than reviving the council architecture. Candidate standalone capabilities: agent monitoring, progress/status tracking, failure detection, operating-boundary enforcement and human escalation. May support the Agent Management Kit or become a standalone local software product. No capabilities or reuse feasibility independently verified yet. Future read-only audit, when selected by owner: locate preserved code and decision/history records, inventory actual tested capabilities and dependencies, assess coupling, licensing/exposure boundaries, portability and extraction cost, then compare customer problems and competing solutions before proposing a minimal product. Do not implement, extract code, modify Agent Operations, or reopen the council project now.
 
+- Deferred NeuroScout reuse concept (owner discussion December 11): owner recalls building the NeuroScout repository as a one-afternoon connector experiment and believes it may contain useful software for other people. No repository inspection or capability verification performed. When selected by owner, conduct a read-only review of actual code, documentation, history and test evidence; identify working standalone capabilities that solve specific user problems with minimal additional development. Assess dependencies, portability, privacy/security, licensing, packaging effort, customer demand and competing tools before proposing a product. Consider free website utilities, paid standalone software or reusable components for larger products. This is also a candidate for a later commercial reuse audit of existing repositories, alongside the deferred Agent Operations supervisor; no broad audit or extraction authorized now.
+
 ## Decisions in force
 - Planning only. No product files, public page, checkout, new expense, marketing assignment or launch authorized.
 - Product must be usable without knowing TENSA internals; generalize private implementation material and remove sensitive/project-specific data. Do not claim universal compatibility or perfect memory.
@@ -33,7 +35,7 @@ Develop a simple downloadable TENSA continuity product for beginner and intermed
 ## Next
 - Plan from main. Remote-only documentation update; local Legion state not checked. No known conflicting local files reported; reconcile locally before implementation.
 - Define first customer, concrete outcome, minimal file set and installation path for a novice; inspect relevant existing continuity methodology read-only when authorized. Propose a sample and fresh-session acceptance test using a non-sensitive example project.
-- Evaluate actual demand, competing alternatives (continuity first), price, distribution and delivery before recommending launch. Keep adjacent product concepts parked until the owner selects them; supervisor reuse audit explicitly deferred. Obtain owner approval before building or publishing. Coordinate product page needs with website modernization without blocking package design.
+- Evaluate actual demand, competing alternatives (continuity first), price, distribution and delivery before recommending launch. Keep adjacent product concepts parked until the owner selects them; supervisor and NeuroScout reuse audits explicitly deferred. Obtain owner approval before building or publishing. Coordinate product page needs with website modernization without blocking package design.
 
 ## Read before working
 - `knowledge-base/ai-operations/context-engineering-ai-project-continuity.html`
@@ -43,4 +45,4 @@ Develop a simple downloadable TENSA continuity product for beginner and intermed
 - `docs/logs/website_modernization.md`
 
 ## Closeout updates
-December 11: concept, adjacent product backlog (including deferred supervisor reuse), unverified competitor leads and early customer discovery proposal captured; implementation, customer validation, checkout, delivery and release remain open. No public changes.
+December 11: concept, adjacent product backlog (including deferred supervisor and NeuroScout reuse), unverified competitor leads and early customer discovery proposal captured; implementation, customer validation, checkout, delivery and release remain open. No public changes.
