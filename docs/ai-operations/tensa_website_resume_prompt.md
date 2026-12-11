@@ -1,16 +1,18 @@
 # TENSA Website: Now — V2 menu
 
-Updated: 2026-12-05. This file on `main` is the active-path menu; details and next actions belong only in the logs. Read `docs/ai-operations/operating_rules.md`; choose the lane Rich requests (ask only if unspecified).
+Updated: 2026-12-11. This file on `main` is the active-path menu; details and next actions belong only in the logs. Read `docs/ai-operations/operating_rules.md`; choose the lane Rich requests (ask only if unspecified).
 
 1. **Website SEO** — improve industry vocabulary and non-branded discoverability without breaking published routes. Branch `main` for approved publication; log `docs/logs/website_seo.md`.
-2. **Blog** — post-launch hierarchical navigation and editorial homepage planning. Plan from `main`; log `docs/logs/blog.md`. Initial Blog release complete; new implementation branch requires owner approval.
+2. **Blog** — published Blog maintenance and editorial planning; website-wide navigation now belongs to Website Modernization. Plan from `main`; log `docs/logs/blog.md`. Initial Blog release complete; new implementation branch requires owner approval.
 3. **Knowledge Base Articles** — choose and develop sourced articles from existing topic plans. Plan/review from `main`; log `docs/logs/knowledge_base.md`.
 4. **Local AI Model Recommender** — resume the static VRAM-to-model tool. Historical plan on `docs/linux-calculator-toolkit-plan`; log `docs/logs/model_recommender.md` on `main`.
 5. **Privacy-first Analytics** — research aggregate website usage measurement without an automatic consent popup; retain footer Privacy Settings. Plan from `main`; log `docs/logs/privacy_analytics.md`. No live changes authorized.
+6. **Continuity Product** — basic downloadable continuity package; planning only. Plan from `main`; log `docs/logs/continuity_product.md`.
+7. **Website Modernization** — Deloitte-inspired navigation, customer-centered homepage and product-page planning; plan from `main`; log `docs/logs/website_modernization.md`.
 
 **Closed (do not repeat):** December 3 initial Blog launch `e4adbd5`, Pages #95 and owner live-page confirmation; sitemap and seven indexing requests submitted.  Nov 21 website repository cleanup `876581a`, KB style consolidation `18a8ffe`, publication `5845e58` / Pages #55 and owner live-page confirmation. Archive preservation and branch retirement passed. Context Engineering and four Driveline KB articles are already published. Do not reopen validation, stashes or branch archaeology without a concrete defect.
 
-**Next actions:** See the selected lane's log on `main` (`website_seo`, `blog`, `knowledge_base`, `model_recommender`, or `privacy_analytics`). These logs own specific work, source locations, gates and approvals; the menu does not repeat them.
+**Next actions:** See the selected lane's log on `main` (`website_seo`, `blog`, `knowledge_base`, `model_recommender`, `privacy_analytics`, `continuity_product`, or `website_modernization`). These logs own specific work, source locations, gates and approvals; the menu does not repeat them.
 
 **Parked, not active:** AI Operations category/index restructure (proposed `feature/kb-ai-operations-index`, not created). This may inform the Knowledge Base lane but does not authorize implementation. No reopening completed work at resume.
 
