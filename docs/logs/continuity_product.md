@@ -21,6 +21,8 @@ Develop a simple downloadable TENSA continuity product for beginner and intermed
 - Competitor research leads from discussion (unverified names/claims, not evidence of availability or traction): ProjectMem and CarryContext (continuity); GitHub Spec Kit (planning); VibeFixKit (recovery); AgentKit Co (review, prior discussion mentioned $17, unverified). Verify identity, actual features, pricing, licensing, installation and adoption from primary sources before using any claim. Prioritize continuity competitors; defer other categories. Compare free/open-source and paid alternatives, including hands-on fresh-session tests when authorized.
 - Early customer discovery proposal: recruit 5–10 relevant volunteer testers via permitted community participation (Indie Hackers, Reddit, X); offer a free prototype with optional candid feedback, observe independent installation and resume success, then test willingness to pay. No outreach or agent changes authorized. Potential differentiators to test, not claims: simple installation, cross-provider portability, verified project state, repeatable validation and evidence-based recovery. Favor useful utilities plus tested procedures over prompt-only packs; keep diagnostics read-only by default.
 
+- Deferred AI Agent Supervisor concept (owner discussion December 11): owner recalls a preserved supervisor implementation from the Agent Operations council experiment; original council architecture was deemed too specialized for general reuse. Explore repurposing individual components rather than reviving the council architecture. Candidate standalone capabilities: agent monitoring, progress/status tracking, failure detection, operating-boundary enforcement and human escalation. May support the Agent Management Kit or become a standalone local software product. No capabilities or reuse feasibility independently verified yet. Future read-only audit, when selected by owner: locate preserved code and decision/history records, inventory actual tested capabilities and dependencies, assess coupling, licensing/exposure boundaries, portability and extraction cost, then compare customer problems and competing solutions before proposing a minimal product. Do not implement, extract code, modify Agent Operations, or reopen the council project now.
+
 ## Decisions in force
 - Planning only. No product files, public page, checkout, new expense, marketing assignment or launch authorized.
 - Product must be usable without knowing TENSA internals; generalize private implementation material and remove sensitive/project-specific data. Do not claim universal compatibility or perfect memory.
@@ -31,7 +33,7 @@ Develop a simple downloadable TENSA continuity product for beginner and intermed
 ## Next
 - Plan from main. Remote-only documentation update; local Legion state not checked. No known conflicting local files reported; reconcile locally before implementation.
 - Define first customer, concrete outcome, minimal file set and installation path for a novice; inspect relevant existing continuity methodology read-only when authorized. Propose a sample and fresh-session acceptance test using a non-sensitive example project.
-- Evaluate actual demand, competing alternatives (continuity first), price, distribution and delivery before recommending launch. Keep adjacent product concepts parked until the owner selects them. Obtain owner approval before building or publishing. Coordinate product page needs with website modernization without blocking package design.
+- Evaluate actual demand, competing alternatives (continuity first), price, distribution and delivery before recommending launch. Keep adjacent product concepts parked until the owner selects them; supervisor reuse audit explicitly deferred. Obtain owner approval before building or publishing. Coordinate product page needs with website modernization without blocking package design.
 
 ## Read before working
 - `knowledge-base/ai-operations/context-engineering-ai-project-continuity.html`
@@ -41,4 +43,4 @@ Develop a simple downloadable TENSA continuity product for beginner and intermed
 - `docs/logs/website_modernization.md`
 
 ## Closeout updates
-December 11: concept, adjacent product backlog, unverified competitor leads and early customer discovery proposal captured; implementation, customer validation, checkout, delivery and release remain open. No public changes.
+December 11: concept, adjacent product backlog (including deferred supervisor reuse), unverified competitor leads and early customer discovery proposal captured; implementation, customer validation, checkout, delivery and release remain open. No public changes.
