@@ -1,0 +1,40 @@
+# Continuity product — V2 work log
+
+## Purpose
+Develop a simple downloadable TENSA continuity product for beginner and intermediate AI-assisted builders. Teach the method freely; charge for implementation convenience, not access to essential knowledge.
+
+## Gates
+| Gate | Status | Evidence and limits |
+| --- | --- | --- |
+| C1: initial concept and planning scope | PASS | Owner approved documentation-only planning December 11, 2026 |
+| C2: customer need and package scope | OPEN | No demand or pricing validation yet |
+| C3: sanitized package and fresh-session tests | OPEN | No implementation authorized |
+| C4: purchase, delivery and launch readiness | OPEN | No payment system, release or spend approved |
+
+## Last session
+- December 11: owner recalled earlier plans for premade continuity templates and paid deeper implementation resources. Existing AI Operations and Persistent AI Memory public pages explicitly anticipate templates, workflow packs, resume prompts and context-loading structures. Existing Context Engineering guide remains educational.
+- Agreed direction: first commercial candidate is a basic, simple continuity package; separate product landing page and short screen-recorded demonstration; preserve free educational content. Website modernization is a separate workstream.
+- Candidate contents: generic project-state and handoff Markdown files, operating instructions, resume and closeout prompts, worked example and beginner installation guide. Free sample template is proposed. Avoid dependence on paid APIs, accounts or custom servers for the package itself.
+- Earlier brainstorming suggested roughly $10 basic, $25 advanced and $50 professional; these are unvalidated illustrative prices, not approved launch pricing. Focus on one initial package; defer tiers, generators and professional V2 derivatives.
+
+## Decisions in force
+- Planning only. No product files, public page, checkout, new expense, marketing assignment or launch authorized.
+- Product must be usable without knowing TENSA internals; generalize private implementation material and remove sensitive/project-specific data. Do not claim universal compatibility or perfect memory.
+- Public website repository is readable on GitHub; do not store paid deliverables or proprietary source there. Evaluate external digital delivery, licensing, refunds, tax and customer support before commercial release.
+- Demonstration should show a real fresh-session resume and limitations; no fabricated performance/savings claims. Keep the educational guide separate.
+- Department review remains deferred while owner completes prioritized marketing readings; do not change marketing agents.
+
+## Next
+- Plan from main. Remote-only documentation update; local Legion state not checked. No known conflicting local files reported; reconcile locally before implementation.
+- Define first customer, concrete outcome, minimal file set and installation path for a novice; inspect relevant existing continuity methodology read-only when authorized. Propose a sample and fresh-session acceptance test using a non-sensitive example project.
+- Evaluate actual demand, competing alternatives, price, distribution and delivery before recommending launch. Obtain owner approval before building or publishing. Coordinate product page needs with website modernization without blocking package design.
+
+## Read before working
+- `knowledge-base/ai-operations/context-engineering-ai-project-continuity.html`
+- `knowledge-base/ai-operations/index.html`
+- `knowledge-base/persistent-ai-memory/index.html`
+- `docs/planning/content_style_guide.md`
+- `docs/logs/website_modernization.md`
+
+## Closeout updates
+December 11: concept and boundaries captured; implementation, customer validation, checkout, delivery and release remain open. No public changes.
