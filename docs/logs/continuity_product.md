@@ -17,6 +17,10 @@ Develop a simple downloadable TENSA continuity product for beginner and intermed
 - Candidate contents: generic project-state and handoff Markdown files, operating instructions, resume and closeout prompts, worked example and beginner installation guide. Free sample template is proposed. Avoid dependence on paid APIs, accounts or custom servers for the package itself.
 - Earlier brainstorming suggested roughly $10 basic, $25 advanced and $50 professional; these are unvalidated illustrative prices, not approved launch pricing. Focus on one initial package; defer tiers, generators and professional V2 derivatives.
 
+- December 11 follow-up: owner requested preservation of adjacent product ideas and competitor leads, not implementation. Deferred candidates (illustrative one-time USD prices, not validated): code review kit ($20; independent review instructions, changed-file/test evidence utilities; Agent Operations); project planning kit ($30; requirements, architecture, stages and acceptance criteria; Argus Ventures); project rescue kit ($30; read-only diagnostics, evidence-first recovery, rollback guidance and controlled repairs; Agent Operations); agent management kit ($50–80; lightweight task tracking, handoffs and validation; Agent Operations); free local AI hardware/model calculator (existing model_recommender lane). Possible future planning/continuity/review/rescue bundle ~$70. No extraction audit yet; NeuroCore Continuum is a candidate continuity source, not a verified product-ready dependency.
+- Competitor research leads from discussion (unverified names/claims, not evidence of availability or traction): ProjectMem and CarryContext (continuity); GitHub Spec Kit (planning); VibeFixKit (recovery); AgentKit Co (review, prior discussion mentioned $17, unverified). Verify identity, actual features, pricing, licensing, installation and adoption from primary sources before using any claim. Prioritize continuity competitors; defer other categories. Compare free/open-source and paid alternatives, including hands-on fresh-session tests when authorized.
+- Early customer discovery proposal: recruit 5–10 relevant volunteer testers via permitted community participation (Indie Hackers, Reddit, X); offer a free prototype with optional candid feedback, observe independent installation and resume success, then test willingness to pay. No outreach or agent changes authorized. Potential differentiators to test, not claims: simple installation, cross-provider portability, verified project state, repeatable validation and evidence-based recovery. Favor useful utilities plus tested procedures over prompt-only packs; keep diagnostics read-only by default.
+
 ## Decisions in force
 - Planning only. No product files, public page, checkout, new expense, marketing assignment or launch authorized.
 - Product must be usable without knowing TENSA internals; generalize private implementation material and remove sensitive/project-specific data. Do not claim universal compatibility or perfect memory.
@@ -27,7 +31,7 @@ Develop a simple downloadable TENSA continuity product for beginner and intermed
 ## Next
 - Plan from main. Remote-only documentation update; local Legion state not checked. No known conflicting local files reported; reconcile locally before implementation.
 - Define first customer, concrete outcome, minimal file set and installation path for a novice; inspect relevant existing continuity methodology read-only when authorized. Propose a sample and fresh-session acceptance test using a non-sensitive example project.
-- Evaluate actual demand, competing alternatives, price, distribution and delivery before recommending launch. Obtain owner approval before building or publishing. Coordinate product page needs with website modernization without blocking package design.
+- Evaluate actual demand, competing alternatives (continuity first), price, distribution and delivery before recommending launch. Keep adjacent product concepts parked until the owner selects them. Obtain owner approval before building or publishing. Coordinate product page needs with website modernization without blocking package design.
 
 ## Read before working
 - `knowledge-base/ai-operations/context-engineering-ai-project-continuity.html`
@@ -37,4 +41,4 @@ Develop a simple downloadable TENSA continuity product for beginner and intermed
 - `docs/logs/website_modernization.md`
 
 ## Closeout updates
-December 11: concept and boundaries captured; implementation, customer validation, checkout, delivery and release remain open. No public changes.
+December 11: concept, adjacent product backlog, unverified competitor leads and early customer discovery proposal captured; implementation, customer validation, checkout, delivery and release remain open. No public changes.
