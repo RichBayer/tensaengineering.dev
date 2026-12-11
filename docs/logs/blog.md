@@ -1,7 +1,7 @@
 # Blog — V2 work log
 
 ## Purpose
-Maintain TENSA's practical published Blog and improve reader discovery through planned hierarchical navigation and an editorial homepage.
+Maintain TENSA's practical published Blog and editorial content; website-wide navigation and homepage planning now belong to the Website Modernization lane.
 
 ## Gates
 | Gate | Status | Evidence and limits |
@@ -11,7 +11,7 @@ Maintain TENSA's practical published Blog and improve reader discovery through p
 | B3: branch updated from main without losing approved Blog research | PASS | Local merge 8005c3e; final remote comparison 44 ahead, zero behind main; fast-forward publication |
 | B4: proof article drafted and reviewed | PASS | Five approved articles implemented; owner positive browser feedback; approved photo preserved |
 | B5: category/home, links/metadata and publication checked | PASS | Release e4adbd5; local static validation 33 pages, 1,276 internal references, zero errors; Pages #95 successful and owner confirmed live pages; sitemap and seven indexing requests submitted. Production consent and actual indexing unconfirmed. |
-| P1: post-launch navigation and homepage plan | OPEN | Owner direction recorded December 3; no implementation approved |
+| P1: post-launch navigation and homepage plan | OPEN | Owner direction recorded December 3; transferred to `docs/logs/website_modernization.md` December 11; no implementation approved |
 
 ## Last session
 - December 1–2 approved drafts #1–5 at 01b3a88, 6be698d, 0a4c077, 77815cbc, 37e4400. Article #1 policy revision also in [Drive](https://drive.google.com/drive/folders/1OCgcxAYUYwPNu687r4kBc4Ntw96USB8l). Preserve original strategy block until separately approved cleanup; limited Continuum preview accepted, not available product.
@@ -30,8 +30,8 @@ Maintain TENSA's practical published Blog and improve reader discovery through p
 
 ## Next
 - Reconcile Legion main with documentation-only closeout commits, run main blog session check; verify clean synchronized state. Initial release branch is historical; do not resume implementation there. Plan next work from main; no new branch created or authorized yet.
-- Next major task: plan website-wide responsive navigation and editorial homepage. Owner direction December 3: compact header with three-line menu at upper left, grouped site sections, expandable topics/categories and article links; retain article-list browsing but improve discovery as content grows. Homepage should offer useful reader-facing information, featured/recent content and topic discovery, not merely routing. Deloitte Insights is an information-architecture and interaction reference, not a template to copy. Owner screenshots showed compact header, expanded grouped menu/expandable rows, editorial title/summary/byline/date/hero hierarchy; do not infer unseen content.
-- Inspect actual desktop/mobile navigation, homepage, Blog and Knowledge Base together. Propose shared accessible maintainable navigation (keyboard, focus, expanded states, responsive behavior, progressive enhancement and direct links), editorial content hierarchy, scope, validation and migration approach. Present plan for owner review before new branch or implementation. Address repeated workstation photo as deferred visual improvement; preserve approved article photograph.
+- Historical December 3 direction (now owned by `docs/logs/website_modernization.md`): plan website-wide responsive navigation and editorial homepage. Owner direction December 3: compact header with three-line menu at upper left, grouped site sections, expandable topics/categories and article links; retain article-list browsing but improve discovery as content grows. Homepage should offer useful reader-facing information, featured/recent content and topic discovery, not merely routing. Deloitte Insights is an information-architecture and interaction reference, not a template to copy. Owner screenshots showed compact header, expanded grouped menu/expandable rows, editorial title/summary/byline/date/hero hierarchy; do not infer unseen content.
+- Transferred planning scope (do not execute from Blog lane): inspect actual desktop/mobile navigation, homepage, Blog and Knowledge Base together. Propose shared accessible maintainable navigation (keyboard, focus, expanded states, responsive behavior, progressive enhancement and direct links), editorial content hierarchy, scope, validation and migration approach. Present plan for owner review before new branch or implementation. Address repeated workstation photo as deferred visual improvement; preserve approved article photograph.
 - Follow-up checks: verify production analytics consent in clean browser session (no Google requests before/after decline, accepted requests when permitted, withdrawal/reload); record evidence. Check Search Console indexing status later; sitemap submission and seven requests already complete. Do not resubmit unnecessarily.
 - Deferred telemetry research: approved read-only extraction of aggregate counts/event types/order from Claude Code/Codex schemas; no raw prompts, reasoning, code, credentials or private details. Compare per-request context versus cumulative usage and document limitations before choosing visualizations.
 
@@ -45,4 +45,4 @@ Maintain TENSA's practical published Blog and improve reader discovery through p
 Expand to actual Blog/Knowledge Base pages, assets, content style/source rules and relevant scripts as required; do not crawl unrelated work.
 
 ## Closeout updates
-December 3: B1–B5 PASS for initial launch; P1 OPEN. Publication and owner live-page confirmation complete; production consent and actual indexing remain unverified. Documentation-only closeout approved; no public files changed in closeout, but main commits may trigger Pages rebuild. Next thread plans navigation/editorial homepage, not a repeat launch. Local reconciliation and checker required after these commits.
+December 3: B1–B5 PASS for initial launch; P1 OPEN. Publication and owner live-page confirmation complete; production consent and actual indexing remain unverified. Documentation-only closeout approved; no public files changed in closeout, but main commits may trigger Pages rebuild. Website-wide navigation/editorial homepage moved to the Website Modernization lane December 11; Blog-specific work remains here. Local reconciliation and checker required after these commits.
