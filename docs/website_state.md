@@ -9,7 +9,7 @@ Change it only when a branding choice, a deployment fact or an open decision cha
 Which logo goes where. Paths are under `assets/images/branding/`. Checked against the public HTML on 2026-10-10.
 
 - Page header, every public page: `tensa/tensa-horizontal-header-transparent.png`. This version drops the small subtitle line so it stays readable at navigation size.
-- Hero on TENSA pages, including the homepage, Projects, the Knowledge Base index and Story: `tensa/tensa-stacked-logo-transparent.png`.
+- Hero on Projects, the Knowledge Base index and Story: `tensa/tensa-stacked-logo-transparent.png`. The December 12 approved homepage redesign removes its redundant hero logo while retaining the header logo and original assets.
 - Hero on each project page: `neurocore/neurocore-stacked-transparent.png`, `argus-acli/argus-acli-system-intelligence-stacked-transparent.png`, `argus-lab/argus-lab-interactive-analysis-stacked-transparent.png`.
 - Project cards on the homepage and Projects page: the horizontal transparent version of those same three.
 - Knowledge Base articles and the Glossary carry TENSA site branding only.

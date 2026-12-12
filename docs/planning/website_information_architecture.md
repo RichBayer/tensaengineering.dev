@@ -417,19 +417,34 @@ The Blog should not become:
 
 ## Top-Level Navigation
 
-Recommended long-term navigation:
+The approved December 12 responsive header uses a compact hamburger menu and linked TENSA logo.
 
     Home
-    Projects
+    Products
+        All products
+        AI Project Continuity Kit
+    Engineering Projects
+        All projects
+        NeuroCore
+        Argus ACLI
+        Argus Lab
+        TENSA Driveline
     Knowledge Base
+        All topics
+        Eight foundation topics
+        Driveline Engineering
+        Glossary
     Blog
-    Glossary
-    Build Notes
-    Story
-    Resources
-    About
+        All articles
+        AI Coding
+    About TENSA
+        About us
+        Our story
+        Contact
 
-This should remain simple enough for a public website while still supporting future growth.
+Preserve relative paths, current-page indicators, keyboard operation,
+visible focus and existing article discovery links. The legacy continuity
+article redirect remains unchanged.
 
 ---
 
@@ -633,6 +648,9 @@ It can include origin context, but the deeper story belongs in the Story section
 ---
 
 ## Current / Near-Term Page Hierarchy
+
+December 12 additions: `/products/` and `/products/ai-project-continuity-kit/`. The Blog is already public; the older foundation tree below is historical. See the page inventory for current routes.
+
 
 The site has moved beyond the first serious version. This section preserves the original hierarchy concept while keeping the current direction grounded.
 
@@ -1166,6 +1184,17 @@ No immediate redirect should happen until TENSA contains enough replacement cont
 ---
 
 ## Homepage Strategy
+
+### Approved December 12 modernization
+
+The customer-centered homepage leads with Build better with AI, problem discovery, practical products, free learning, engineering projects, origin story, philosophy and mission. This supersedes the historical engineering-first section order and hero direction below.
+
+The Products catalog and AI Project Continuity Kit landing page
+are approved for publication as in-development informational pages.
+Both retain noindex and remain outside sitemap.xml.
+No purchase, price, download, finished demo or product availability
+is claimed. Product launch requires separate qualification and approval.
+
 
 The homepage should be simple, strong, and expandable.
 

@@ -73,19 +73,34 @@ Current active public sections:
 
 ## Current Primary Navigation Targets
 
-Current header navigation should use:
+The approved December 12 responsive header uses a compact hamburger menu and linked TENSA logo.
 
-| Label | Target | Status | Notes |
-|---|---|---|---|
-| Home | `/index.html` | Active | Use relative path appropriate to page depth. |
-| Projects | `/projects/` | Active | Main ecosystem project index. |
-| Knowledge Base | `/knowledge-base/` | Active | Main teaching layer index. |
-| Glossary | `/glossary/` | Active | Public reference page for ecosystem terms and inline tooltip destinations. |
-| Story | `/story/` | Active | Full public origin story page. |
-| About | `/about.html` | Active | Concise public organizational identity page. |
-| Blog | `/blog/` | Active | Published across all 33 public pages December 3, 2026. |
+    Home
+    Products
+        All products
+        AI Project Continuity Kit
+    Engineering Projects
+        All projects
+        NeuroCore
+        Argus ACLI
+        Argus Lab
+        TENSA Driveline
+    Knowledge Base
+        All topics
+        Eight foundation topics
+        Driveline Engineering
+        Glossary
+    Blog
+        All articles
+        AI Coding
+    About TENSA
+        About us
+        Our story
+        Contact
 
-Contact is intentionally not part of primary header navigation.
+Preserve relative paths, current-page indicators, keyboard operation,
+visible focus and existing article discovery links. The legacy continuity
+article redirect remains unchanged.
 
 ---
 
@@ -95,7 +110,7 @@ Current footer navigation should use:
 
 | Label | Target | Status | Notes |
 |---|---|---|---|
-| Contact | `/contact.html` | Active | Footer-only public contact route. Do not add to primary header navigation unless the site strategy changes. |
+| Contact | `/contact.html` | Active | Public contact route available through About TENSA and the footer. |
 | About | `/about.html` | Active | Concise public organizational identity page. |
 | Projects | `/projects/` | Active | Main ecosystem project index. |
 | Knowledge Base | `/knowledge-base/` | Active | Main teaching layer index. |
@@ -122,7 +137,7 @@ Use these preferred destinations when topics appear in public pages.
 | Knowledge Base | `/knowledge-base/` | Same | Main teaching layer index. |
 | Glossary / definitions | `/glossary/` | Same | Public reference page for compact ecosystem definitions and inline tooltip destinations. |
 | Origin story | `/story/` | Same, or future deeper story article if needed | Story index owns the full public origin narrative. Do not overload About with the full origin story. |
-| Contact / inquiries / site issues | `/contact.html` | Same unless a future support or resources flow is created | Contact page is a simple public route and should remain footer-only for now. |
+| Contact / inquiries / site issues | `/contact.html` | Same unless a future support or resources flow is created | Contact page is accessible through About TENSA and the footer. |
 | Public technical artifacts | No public link yet | `/resources/` | Future Resources page may organize selected documentation, examples, release materials, downloads, videos, and any future public repository or open-component links. |
 | AI Operations | `/knowledge-base/ai-operations/` | Same, plus focused AI Operations guides as they are published | Foundation article and category entry for AI Operations. Use it as the preferred discovery route for focused AI Operations content. |
 | AI project continuity / keeping AI context | `/knowledge-base/ai-operations/context-engineering-ai-project-continuity.html` | Same | Practical long-form guide for version control, source-of-truth documents, repository connectors, operating rules, verification, and closeout. |
@@ -625,6 +640,11 @@ This rule exists to catch:
 
 ## Current Verified Link Snapshot
 
+December 12 integrated release candidate `28d5372`: 36 HTML pages, 1,984 local references, 74 unique local HTTP requests, 27 external URLs returning HTTP 200, zero detected errors. Seven final owner browser checks passed. Full accessibility and cross-browser certification not performed.
+
+Product discovery: homepage and Products menu lead to the catalog and continuity landing page; the free methodology remains linked. Both product routes retain noindex pending commercial readiness.
+
+
 Latest Driveline publication validation (2026-11-03):
 
     Sitemap public HTML routes: 24, no duplicates
@@ -656,8 +676,8 @@ Historical public HTML snapshot (before Driveline release):
 
 Current notable link state:
 
-- Home, Projects, Knowledge Base, Glossary, Story, About, and Blog primary navigation exists across current public pages.
-- Contact is linked footer-only across current public pages and intentionally remains out of primary header navigation.
+- Modern grouped navigation is implemented across all 35 navigable release-candidate pages.
+- Contact is accessible through About TENSA and existing footer links.
 - Public GitHub navigation has been removed from current public pages.
 - Direct public links to private implementation repositories have been removed from current public pages.
 - Knowledge Base links point to the real `/knowledge-base/` page.

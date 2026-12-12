@@ -58,9 +58,11 @@ Definitions:
 
 | Path | Page Title | Type | Status | Purpose | Source Docs Required | Navigation Status | Next Action |
 |---|---|---|---|---|---|---|---|
-| `/index.html` | TENSA Engineering | Homepage | Live | Introduces TENSA Engineering as the umbrella engineering company and ecosystem owner, with core philosophy, project cards, knowledge-base direction, origin story preview, and future public-artifacts framing. | Website state, website information architecture, resume prompt, repository map. Project source docs only if factual project claims change. | Linked as Home from all current public pages. Header links to `/projects/`, `/knowledge-base/`, `/glossary/`, and `/story/`. | Keep concise as front door. Do not turn into full knowledge base. |
+| `/index.html` | TENSA Engineering | Homepage | Ready to publish | Customer-centered front door: Build better with AI, problem discovery, products, free learning, engineering projects, story and mission. | Website information architecture, website state and approved modernization evidence. | Modern grouped navigation and product discovery CTAs. | Verify integrated live release. |
+| `/products/index.html` | Products | Commercial catalog | Ready to publish | Discover TENSA products in development. | Continuity Product and Website Modernization records. | Products menu and homepage. | Retain noindex; verify live. |
+| `/products/ai-project-continuity-kit/index.html` | AI Project Continuity Kit | Commercial landing page | Ready to publish | Explain intended outcomes, proposed contents and in-development availability; link free methodology. | Continuity Product record and approved commercial evidence. | Homepage, catalog and Products menu. | No sales or availability claims until qualified. |
 | `/about.html` | About TENSA Engineering | Standalone public page | Live | Explains TENSA Engineering as the umbrella engineering company and public home for the ecosystem. Provides concise organizational identity without replacing the deeper Story page. | Website information architecture, website state, content style guide, and approved public mission/builder framing. | Linked from current public headers if About is part of primary navigation. Included in sitemap.xml. | Keep concise and professional. Do not turn it into the Story page or a full project explainer. |
-| `/contact.html` | Contact TENSA Engineering | Standalone public page | Live | Provides a simple public contact route for appropriate TENSA Engineering questions, site issues, and ecosystem inquiries after email routing was configured and tested. | Website state, content style guide, and confirmed email-routing setup. Project source docs only if factual project claims are expanded. | Linked footer-only across current public pages. Not included in primary header navigation. Included in sitemap.xml. | Keep simple. Do not expand into support portal, sales page, or public issue tracker until there is a clear need. |
+| `/contact.html` | Contact TENSA Engineering | Standalone public page | Live | Provides a simple public contact route for appropriate TENSA Engineering questions, site issues, and ecosystem inquiries after email routing was configured and tested. | Website state, content style guide, and confirmed email-routing setup. Project source docs only if factual project claims are expanded. | Linked through About TENSA and existing footer links. Included in sitemap.xml. | Keep simple. Do not expand into support portal, sales page, or public issue tracker until there is a clear need. |
 | `/privacy.html` | Privacy Policy | Standalone public page | Live | Explains optional analytics, data collection and visitor privacy choices. | Approved analytics configuration and Google Analytics privacy documentation. | Footer links across all content pages. | Published at b4f4772; Pages #83 SUCCESS. Maintain alignment with analytics configuration. |
 | `/projects/index.html` | Projects | Public index page | Live | Explains the ecosystem structure and routes visitors to NeuroCore, Argus ACLI, and Argus Lab. It also states the current public website / private implementation repository boundary. | Website state, website information architecture, resume prompt, repository map. Project source docs if descriptions are expanded. | Linked from homepage and all current public headers. Header links to `/knowledge-base/`, `/glossary/`, and `/story/`. | Keep as ecosystem router. Expand only if needed for clarity. |
 | `/projects/neurocore.html` | NeuroCore | Project detail page | Live | Public NeuroCore platform page explaining local-first governed AI runtime, continuity, current RAG/retrieval foundation, future memory direction, control plane architecture, Argus diagnostics flow, model explanation, and near-term Kernel-Up / Service Intelligence expansion. | NeuroCore vision, platform ecosystem, system architecture, system state, control plane, tool execution, security/policy docs, memory/context docs, service intelligence docs, and relevant build logs if factual claims change. | Linked from homepage project card, Projects page, Argus ACLI page, Argus Lab page, Story page, and footer / CTA links. Header links to `/knowledge-base/`, `/glossary/`, and `/story/`. | Preserve public-facing platform explanation. Move deeper architecture details into Knowledge Base or Build Notes later. |
@@ -187,67 +189,48 @@ Future Knowledge Base topics should be added deliberately after source requireme
 
 ## Navigation Rules
 
-Current primary navigation should point to:
+The approved December 12 responsive header uses a compact hamburger menu and linked TENSA logo.
 
-    Home → /index.html
-    Projects → /projects/
-    Knowledge Base → /knowledge-base/
-    Glossary → /glossary/
-    Story → /story/
-    About → /about.html
-    Blog → /blog/
+    Home
+    Products
+        All products
+        AI Project Continuity Kit
+    Engineering Projects
+        All projects
+        NeuroCore
+        Argus ACLI
+        Argus Lab
+        TENSA Driveline
+    Knowledge Base
+        All topics
+        Eight foundation topics
+        Driveline Engineering
+        Glossary
+    Blog
+        All articles
+        AI Coding
+    About TENSA
+        About us
+        Our story
+        Contact
 
-Public GitHub navigation has been removed from current public pages.
-
-Direct public links to private implementation repositories have been removed from current public pages.
-
-When `/resources/` is created:
-
-    Resources may become the home for public technical artifacts, selected documentation, release materials, examples, downloads, videos, and any future public repository or open-component links.
-
-Do not leave navigation pointing to old anchors once real top-level pages exist.
-
-Do not add public links to private implementation repositories.
+Preserve relative paths, current-page indicators, keyboard operation,
+visible focus and existing article discovery links. The legacy continuity
+article redirect remains unchanged.
 
 ---
 
 ## Current Known Navigation State
 
-Current pages with full header navigation:
+Integrated release candidate: 35 navigable HTML pages and one unchanged legacy redirect.
 
-    /privacy.html
-    /index.html
-    /about.html
-    /projects/index.html
-    /projects/neurocore.html
-    /projects/argus-acli.html
-    /projects/argus-lab.html
-    /knowledge-base/index.html
-    /glossary/index.html
-    /knowledge-base/ai-operations/index.html
-    /knowledge-base/ai-operations/context-engineering-ai-project-continuity.html
-    /knowledge-base/persistent-ai-memory/index.html
-    /knowledge-base/controlled-ai-systems/index.html
-    /knowledge-base/local-first-ai/index.html
-    /knowledge-base/safe-tool-interaction/index.html
-    /knowledge-base/linux-diagnostics/index.html
-    /knowledge-base/troubleshooting-training/index.html
-    /knowledge-base/neurocore-architecture/index.html
-    /story/index.html
+The Products catalog and AI Project Continuity Kit landing page
+are approved for publication as in-development informational pages.
+Both retain noindex and remain outside sitemap.xml.
+No purchase, price, download, finished demo or product availability
+is claimed. Product launch requires separate qualification and approval.
 
-Current Knowledge Base nav target:
-
-    /knowledge-base/
-
-Current Story nav target:
-
-    /story/
-
-Current public artifact / repository-link state:
-
-    Public GitHub navigation has been removed.
-    Direct public links to private implementation repositories have been removed.
-    Future public artifact links should be routed deliberately, likely through a future Resources page.
+No public links to private implementation repositories.
 
 ---
 

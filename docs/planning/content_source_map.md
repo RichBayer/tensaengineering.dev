@@ -424,6 +424,24 @@ Special notes:
 
 ---
 
+## Commercial Product Pages
+
+- `/products/` owns public product discovery.
+- `/products/ai-project-continuity-kit/` owns customer-facing product presentation.
+- Website Modernization owns layout, navigation and reusable page structure.
+- Continuity Product owns commercial positioning and verified release readiness.
+- Product engineering and qualification remain separate from website implementation.
+- The existing Context Engineering guide remains the free educational source.
+- Public claims must match verified capability and approved availability.
+
+The Products catalog and AI Project Continuity Kit landing page
+are approved for publication as in-development informational pages.
+Both retain noindex and remain outside sitemap.xml.
+No purchase, price, download, finished demo or product availability
+is claimed. Product launch requires separate qualification and approval.
+
+---
+
 ## Homepage
 
 Path:
