@@ -3439,3 +3439,50 @@ main.home-modern {
 .home-modern .project-logo-wrap .project-logo:not([src$="tensa-driveline-horizontal.png"]) {
   filter: brightness(1.25) drop-shadow(0 0 16px rgba(57, 255, 136, 0.14));
 }
+
+/* TENSA commercial pages — scoped to reusable product main elements. */
+main.commerce-page { width: calc(100% - 48px); max-width: 1180px; padding: 34px 0 64px; }
+.commerce-page .commerce-crumb { margin: 0 0 36px; color: #b9c8d8; font-size: 14px; line-height: 1.6; }
+.commerce-page .commerce-crumb a, .commerce-page .commerce-link { color: #39ff88; font-weight: 700; text-decoration: none; }
+.commerce-page .commerce-crumb a:hover, .commerce-page .commerce-link:hover { text-decoration: underline; }
+.commerce-page .commerce-hero { padding: 12px 0 36px; }
+.commerce-page .eyebrow { color: #39ff88; font-size: 12px; letter-spacing: .12em; margin: 0 0 12px; }
+.commerce-page h1 { max-width: 980px; font-size: clamp(38px, 5vw, 64px); line-height: 1.06; letter-spacing: -.045em; margin: 0 0 18px; }
+.commerce-page h2 { font-size: clamp(25px, 3vw, 36px); line-height: 1.15; letter-spacing: -.03em; margin: 0 0 14px; }
+.commerce-page h3 { font-size: 22px; line-height: 1.25; margin: 0 0 10px; letter-spacing: -.02em; }
+.commerce-page p, .commerce-page li { color: #c7d2df; font-size: 16px; line-height: 1.65; }
+.commerce-page p { margin: 0 0 14px; }
+.commerce-page .commerce-lead { max-width: 760px; font-size: clamp(18px, 2vw, 22px); }
+.commerce-page .commerce-status { display: block; font-size: 12px; font-weight: 700; letter-spacing: .07em; color: #b9c8d8; text-transform: uppercase; margin: 0 0 12px; }
+.commerce-page .commerce-section { padding: 32px 0; border-top: 1px solid #334354; }
+.commerce-page .commerce-card { background: #101e2e; border: 1px solid #344658; border-radius: 5px; overflow: hidden; }
+.commerce-page .commerce-catalog-card { display: grid; grid-template-columns: minmax(180px, .7fr) minmax(0, 1.3fr); }
+.commerce-page .commerce-mark { display: grid; place-items: center; min-height: 220px; padding: 30px; background: #112536; color: #39ff88; border-right: 1px solid #344658; }
+.commerce-page .commerce-mark svg { display: block; width: min(100%, 200px); height: auto; }
+.commerce-page .commerce-copy { padding: 28px; }
+.commerce-page .commerce-copy h2 { font-size: clamp(24px, 3vw, 32px); }
+.commerce-page .commerce-actions, .home-modern .home-product-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; }
+.commerce-page .button { border-radius: 5px; min-height: 48px; padding: 12px 20px; box-shadow: none; }
+.commerce-page .button:hover { transform: none; }
+.commerce-page .commerce-product-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: 20px; align-items: start; }
+.commerce-page .commerce-demo { min-height: 260px; display: grid; align-content: center; justify-items: center; text-align: center; padding: 30px; background: #112536; }
+.commerce-page .commerce-demo svg { width: 150px; max-width: 100%; color: #39ff88; margin: 0 0 16px; }
+.commerce-page .commerce-demo p { max-width: 420px; margin-bottom: 0; }
+.commerce-page .commerce-list { padding-left: 22px; margin: 14px 0 0; }
+.commerce-page .commerce-list li { padding: 3px 0; }
+.commerce-page .commerce-list li::marker { color: #39ff88; }
+.commerce-page .commerce-free { max-width: 800px; }
+.commerce-page a:focus-visible { outline: 2px solid #39ff88; outline-offset: 3px; }
+@media (max-width: 680px) {
+  main.commerce-page { width: calc(100% - 36px); padding: 24px 0 40px; }
+  .commerce-page .commerce-crumb { margin-bottom: 24px; }
+  .commerce-page .commerce-hero { padding: 6px 0 24px; }
+  .commerce-page .commerce-section { padding: 26px 0; }
+  .commerce-page .commerce-catalog-card, .commerce-page .commerce-product-grid { grid-template-columns: minmax(0, 1fr); }
+  .commerce-page .commerce-mark { min-height: 145px; padding: 18px; border-right: 0; border-bottom: 1px solid #344658; }
+  .commerce-page .commerce-mark svg { width: 130px; }
+  .commerce-page .commerce-copy, .commerce-page .commerce-demo { padding: 20px; }
+  .commerce-page .commerce-demo { min-height: 220px; }
+  .commerce-page .commerce-actions .button { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { .commerce-page .button { transition: none; } }
