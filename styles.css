@@ -3301,3 +3301,141 @@ html:has(> body > .site-header--modern) { scroll-padding-top: 100px; }
 
 /* TENSA navigation current location */
 .modern-nav-panel a[aria-current] { color: #39ff88; font-weight: 700; }
+
+/* TENSA homepage modernization — isolated to the homepage main element. */
+main.home-modern {
+  width: calc(100% - 48px);
+  max-width: 1180px;
+  padding: 0 0 64px;
+}
+.home-modern .home-hero {
+  padding: clamp(42px, 5.5vw, 78px) 0 44px;
+  border-bottom: 1px solid #334354;
+}
+.home-modern .home-hero h1 {
+  max-width: 1000px;
+  margin: 0 0 18px;
+  font-size: clamp(42px, 5.8vw, 76px);
+  line-height: 1.04;
+  letter-spacing: -0.045em;
+}
+.home-modern .home-lead {
+  max-width: 760px;
+  margin: 0 0 25px;
+  font-size: clamp(17px, 1.9vw, 22px);
+  line-height: 1.55;
+  color: #c7d2df;
+}
+.home-modern .button { border-radius: 5px; min-height: 48px; padding: 12px 20px; box-shadow: none; }
+.home-modern .button:hover { transform: none; }
+.home-modern .home-section { padding: 38px 0; border-bottom: 1px solid #334354; }
+.home-modern .home-section-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 16px; margin: 0 0 22px; }
+.home-modern .home-section h2,
+.home-modern .section-heading h2,
+.home-modern .story-card h2,
+.home-modern .intro-card h2,
+.home-modern .split-section h2,
+.home-modern .footer-card h2 {
+  margin: 0 0 12px;
+  font-size: clamp(26px, 3.2vw, 40px);
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+}
+.home-modern .home-section-head h2 { margin-bottom: 0; }
+.home-modern .eyebrow { margin: 0 0 10px; color: #39ff88; font-size: 12px; letter-spacing: .12em; }
+.home-modern .home-text-link, .home-modern .home-related a, .home-modern .home-card-action { color: #39ff88; font-weight: 700; }
+.home-modern .home-text-link { display: inline-block; text-decoration: none; padding: 4px 0; }
+.home-modern .home-text-link:hover { text-decoration: underline; }
+.home-modern .home-problem-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.home-modern .home-problem {
+  display: flex; flex-direction: column; align-items: flex-start;
+  color: #f5f7fa; text-decoration: none; padding: 22px 20px 20px;
+  background: #101e2e; border: 1px solid #344658; border-radius: 5px;
+  transition: border-color .16s ease, background .16s ease;
+}
+.home-modern .home-problem:hover { background: #172a3a; border-color: #39ff88; }
+.home-modern .home-icon { width: 32px; height: 32px; color: #39ff88; margin: 0 0 18px; }
+.home-modern .home-problem h3, .home-modern .home-product h3 { font-size: 21px; line-height: 1.2; margin: 0 0 10px; letter-spacing: -.02em; }
+.home-modern .home-problem p, .home-modern .home-product p, .home-modern .home-editorial-grid p { color: #c7d2df; line-height: 1.55; font-size: 16px; margin: 0 0 15px; }
+.home-modern .home-card-action { display: block; font-size: 14px; line-height: 1.4; margin-top: auto; }
+.home-modern .home-related { font-size: 14px; line-height: 1.8; color: #c7d2df; margin: 17px 0 0; }
+.home-modern .home-product { display: grid; grid-template-columns: minmax(130px, 240px) 1fr; align-items: stretch; border: 1px solid #344658; border-radius: 5px; overflow: hidden; background: #101e2e; }
+.home-modern .home-product-mark { display: grid; place-items: center; padding: 22px; min-height: 170px; color: #39ff88; background: #112536; border-right: 1px solid #344658; }
+.home-modern .home-product-mark svg { display: block; width: min(100%, 160px); height: auto; }
+.home-modern .home-product-copy { padding: 24px 28px; }
+.home-modern .home-product h3 { font-size: clamp(23px, 2.7vw, 32px); }
+.home-modern .home-status { display: inline-block; color: #c7d2df; font-size: 12px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; margin-bottom: 10px; }
+.home-modern .home-editorial-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 28px; }
+.home-modern .home-feature-article { min-width: 0; border: 1px solid #344658; border-radius: 5px; overflow: hidden; background: #101e2e; }
+.home-modern .home-feature-image, .home-modern .home-feature-image img { display: block; width: 100%; height: auto; }
+.home-modern .home-editorial-grid .home-image-credit { font-size: 11px; margin: 8px 15px 0; color: #b9c8d8; }
+.home-modern .home-feature-copy { padding: 15px 20px 20px; }
+.home-modern .home-editorial-grid .eyebrow { font-size: 11px; color: #39ff88; margin: 0 0 9px; }
+.home-modern .home-editorial-grid h3 { font-size: 22px; line-height: 1.25; margin: 0 0 9px; letter-spacing: -.02em; }
+.home-modern .home-editorial-grid h3 a { color: #f5f7fa; text-decoration: none; }
+.home-modern .home-editorial-grid h3 a:hover { color: #39ff88; text-decoration: underline; }
+.home-modern .home-article-list article { padding: 17px 0; border-bottom: 1px solid #344658; }
+.home-modern .home-article-list article:first-child { padding-top: 0; }
+.home-modern .home-article-list article:last-child { padding-bottom: 0; border-bottom: 0; }
+.home-modern .home-editorial-grid p:last-child { margin-bottom: 0; }
+.home-modern .projects { padding: 38px 0; margin: 0; border-bottom: 1px solid #334354; }
+.home-modern .section-heading p { font-size: 16px; line-height: 1.6; margin: 0 0 12px; }
+.home-modern .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.home-modern .project-card { padding: 22px; border-radius: 5px; background: #101e2e; border: 1px solid #344658; box-shadow: none; }
+/* Homepage project logo sizing: match apparent wordmark scale, not canvas dimensions. */
+.home-modern .project-logo-wrap {
+  min-height: 116px; height: 116px; margin: 0 0 8px; padding: 0;
+  border: 0; border-radius: 0; background: none;
+  align-items: center; justify-content: flex-start;
+}
+.home-modern .project-logo-wrap .project-logo {
+  display: block; width: 100%; height: 116px; max-height: 116px;
+  max-width: 100%; object-fit: contain; object-position: left center;
+}
+.home-modern .project-logo-wrap .project-logo[src$="tensa-driveline-horizontal.png"] {
+  height: 96px; max-height: 96px;
+}
+.home-modern .home-mission-links { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+@media (max-width: 390px) {
+  .home-modern .project-logo-wrap { min-height: 100px; height: 100px; }
+  .home-modern .project-logo-wrap .project-logo { height: 100px; max-height: 100px; }
+  .home-modern .project-logo-wrap .project-logo[src$="tensa-driveline-horizontal.png"] { height: 83px; max-height: 83px; }
+}
+.home-modern .project-card p { font-size: 16px; line-height: 1.55; }
+.home-modern .story-card, .home-modern .intro-card, .home-modern .footer-card { padding: 28px 0; margin: 0; border: 0; border-bottom: 1px solid #334354; border-radius: 0; background: none; box-shadow: none; }
+.home-modern .story-card p, .home-modern .intro-card p, .home-modern .footer-card p, .home-modern .split-section p { font-size: 16px; line-height: 1.6; margin: 0 0 12px; }
+.home-modern .split-section { padding: 28px 0; margin: 0; gap: 24px; border-bottom: 1px solid #334354; }
+.home-modern .principles { margin: 24px 0 0; gap: 12px; }
+.home-modern .principles div { padding: 20px; background: #101e2e; border-radius: 5px; box-shadow: none; border: 1px solid #344658; }
+.home-modern .footer-card { border-bottom: 0; }
+.home-modern a:focus-visible { outline: 2px solid #39ff88; outline-offset: 3px; }
+.home-modern .home-problem:focus-visible { outline-offset: -3px; }
+@media (max-width: 950px) {
+  .home-modern .home-problem-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 680px) {
+  main.home-modern { width: calc(100% - 36px); padding-bottom: 40px; }
+  .home-modern .home-hero { padding: 38px 0 30px; }
+  .home-modern .home-section, .home-modern .projects { padding: 28px 0; }
+  .home-modern .home-section-head { gap: 8px; }
+  .home-modern .home-editorial-grid, .home-modern .project-grid, .home-modern .split-section, .home-modern .principles { grid-template-columns: 1fr; }
+  .home-modern .home-product { grid-template-columns: minmax(0, 1fr); }
+  .home-modern .home-product-mark { min-height: 120px; padding: 12px; border-right: 0; border-bottom: 1px solid #344658; }
+  .home-modern .home-product-mark svg { width: 115px; }
+  .home-modern .home-product-copy { padding: 20px; }
+}
+@media (max-width: 520px) {
+  .home-modern .home-problem-grid { grid-template-columns: 1fr; }
+  .home-modern .home-problem { padding: 18px; }
+  .home-modern .home-icon { margin-bottom: 10px; }
+  .home-modern .hero-actions { gap: 10px; }
+  .home-modern .hero-actions .button { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-modern .home-problem, .home-modern .button { transition: none; }
+}
+
+/* Homepage project logo brightness balance */
+.home-modern .project-logo-wrap .project-logo:not([src$="tensa-driveline-horizontal.png"]) {
+  filter: brightness(1.25) drop-shadow(0 0 16px rgba(57, 255, 136, 0.14));
+}
