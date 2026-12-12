@@ -1,14 +1,14 @@
 # Continuity product — V2 work log
 
 ## Purpose
-Develop a simple downloadable TENSA continuity product for beginner and intermediate AI-assisted builders. Teach the method freely; charge for implementation convenience, not access to essential knowledge.
+Own the commercial planning, customer-facing positioning, product presentation, delivery and publication of TENSA continuity products. Private implementation and qualification are owned by RichBayer/tensa-continuity; teach the method freely and sell functioning continuity, not project-specific assistance.
 
 ## Gates
 | Gate | Status | Evidence and limits |
 | --- | --- | --- |
 | C1: initial concept and planning scope | PASS | Owner approved documentation-only planning December 11, 2026 |
-| C2: customer need and package scope | OPEN | Round 1 all three CONDITIONAL PASS; revised plan reconciles findings; owner build-scope/private workspace decision and capability/baseline evidence pending; demand and pricing unvalidated |
-| C3: sanitized package and fresh-session tests | OPEN | No implementation authorized |
+| C2: customer need and package scope | OPEN | Owner approved bounded Starter build and narrowed scope; private workspace established; one core-loop test passed; demand/pricing and commercial fit not validated |
+| C3: sanitized package and fresh-session tests | OPEN | Private development authorized; 0.1.1 core loop passed in one environment; 0.1.2 refinement and qualification owned by tensa-continuity; no accepted release candidate yet |
 | C4: purchase, delivery and launch readiness | OPEN | No payment system, release or spend approved |
 
 ## Last session
@@ -49,9 +49,11 @@ Develop a simple downloadable TENSA continuity product for beginner and intermed
 
 - December 12: Grok, Claude and ChatGPT independent reviews of cdd14c2 all CONDITIONAL PASS; owner rejects reducing product to an instruction sheet. Reconciled plan (36383aa) retains professional ZIP, guided setup, fit/progression, three logical record roles, one primary browser/Drive qualification then manual fallback, future Git/provider expansion, comparative free-to-paid gate, provisional numeric targets and lightweight failure/recovery tests. Read-only 3D-printing case inspection confirms generic V2 installation/readback and organized research/handoff; first-to-last commits span 73m26s (owner estimates about 1.5h overall), not a measured performance benchmark or fresh-session/physical acceptance. Adapt onboarding to actual customer project, organize existing knowledge and relevant references, retain corrections and next action without exhaustive domain research or mandatory AAR forms. Library search found no dedicated case record; private raw evidence remains private. No product construction or commercial validation.
 
+- December 12 ownership transition: owner authorized Starter implementation, created private `RichBayer/tensa-continuity`, and approved distinct repository responsibilities. 0.1.1 source imported exactly; single Windows/Chrome/ChatGPT/connected Google Drive installation, decision retention, fresh resume and closeout passed with direct record inspection. Private handoff `7b13c13` (`docs/logs/starter.md`) owns actual test evidence, source and 0.1.2 work; do not duplicate or resume engineering here. No broad compatibility or commercial validation. Owner narrowed scope to functioning continuity, not project-specific help, backup training, artifact management or extensive free-to-paid benchmarking; supersedes earlier plan/QA scope. Starter includes AI-managed navigation and short practical teaching of continuity; professional guided setup remains essential.
+
 ## Decisions in force
 - Early product selection principle agreed December 11: solve one clearly defined problem, aim for days rather than months of initial development, minimal ongoing maintenance, and favor reusable local scripts/templates over new platforms. These are scope targets, not verified estimates; validate effort, dependencies, safety, customer demand and support burden before selection. Keep one first commercial product active (basic continuity); collecting ideas does not authorize development.
-- Planning only. No product files, public page, checkout, new expense, marketing assignment or launch authorized.
+- Website lane remains commercial planning only; product source and tests belong in private tensa-continuity. No public page change, checkout, new expense, marketing assignment or launch authorized by the private build approval. Earlier planning-only restriction superseded solely for approved private implementation.
 - Product must be usable without knowing TENSA internals; generalize private implementation material and remove sensitive/project-specific data. Do not claim universal compatibility or perfect memory.
 - Public website repository is readable on GitHub; do not store paid deliverables or proprietary source there. Evaluate external digital delivery, licensing, refunds, tax and customer support before commercial release.
 - Demonstration should show a real fresh-session resume and limitations; no fabricated performance/savings claims. Keep the educational guide separate.
@@ -59,7 +61,7 @@ Develop a simple downloadable TENSA continuity product for beginner and intermed
 
 ## Next
 - Plan from main. Remote-only documentation update; local Legion state not checked. No known conflicting local files reported; reconcile locally before implementation.
-- Present reconciled Starter scope in revised implementation plan for owner decision; select approved private build workspace and authorize bounded capability spike/free baseline and initial implementation separately. Verify actual ChatGPT desktop browser + Drive/Docs create/read/update/readback and fresh discovery, manual fallback and comparative baseline; no package construction yet or higher-tier tooling. Round 1 reviews complete; no new broad review cycle unless substantive changes require one.
+- Await private Starter candidate acceptance from `RichBayer/tensa-continuity` (read its live work log only when needed for commercial decisions). When owner selects this website lane, prepare commercial presentation/delivery based on actually qualified configurations: clear product-fit/progression, honest compatibility/pricing, existing free article link, receipt/email download → extract → open START-HERE.html (browser selection if prompted). Do not develop or test product source here; no publication, checkout or demo production until separately approved. Do not restart free-to-paid benchmark work or broad market research as an engineering gate.
 - Evaluate actual demand, competing alternatives (continuity first), price, distribution and delivery before recommending launch. Keep adjacent product concepts parked until the owner selects them; supervisor and NeuroScout reuse audits and NeuroCore-derived product investigation and AI Laser Workshop commercialization and beginner AI 3D Printing Guide commercialization and tailored AI production systems explicitly deferred. Obtain owner approval before building or publishing. Coordinate product page needs with website modernization without blocking package design.
 
 ## Read before working
@@ -71,4 +73,4 @@ Develop a simple downloadable TENSA continuity product for beginner and intermed
 - `docs/logs/website_modernization.md`
 
 ## Closeout updates
-December 12: four-tier direction, customer-fit selector, interchangeable storage/provider installation, professional skill-adaptive interaction, navigation-first usability, progressive migration, level-by-level demonstrations and outcome-based pricing approved for planning; retain December 11 adjacent backlog and discovery proposal above. Competition research, customer progression/free exercise, Round 1 reviews and internal 3D-printing adaptation lessons reconciled in revised plan; exact readback verified. C2 remains open pending owner scope and private workspace decision; C3/C4 unauthorized. No public page edits; local Legion state not checked. Modernization remains separate.
+December 12: four-tier direction, customer-fit selector, interchangeable storage/provider installation, professional skill-adaptive interaction, navigation-first usability, progressive migration, level-by-level demonstrations and outcome-based pricing approved for planning; retain December 11 adjacent backlog and discovery proposal above. Competition research, customer progression/free exercise, Round 1 reviews and internal 3D-printing adaptation lessons reconciled in revised plan; exact readback verified. Owner approved bounded private build and scope correction; private V2 handoff at 7b13c13. C2/C3 remain open for evidence/acceptance; C4 unauthorized. Website resumes commercial planning only; engineering resumes in tensa-continuity. No public page edits; local Legion state not checked. Modernization remains separate.
