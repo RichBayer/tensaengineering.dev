@@ -1,12 +1,12 @@
 # TENSA Website: Now — V2 menu
 
-Updated: 2026-12-11. This file on `main` is the active-path menu; details and next actions belong only in the logs. Read `docs/ai-operations/operating_rules.md`; choose the lane Rich requests (ask only if unspecified).
+Updated: 2026-12-12. This file on `main` is the active-path menu; details and next actions belong only in the logs. Read `docs/ai-operations/operating_rules.md`; choose the lane Rich requests (ask only if unspecified).
 
 1. **Website SEO** — improve industry vocabulary and non-branded discoverability without breaking published routes. Branch `main` for approved publication; log `docs/logs/website_seo.md`.
-2. **Blog** — published Blog maintenance and editorial planning; website-wide navigation now belongs to Website Modernization. Plan from `main`; log `docs/logs/blog.md`. Initial Blog release complete; new implementation branch requires owner approval.
+2. **Blog** — published Blog maintenance and editorial planning; website-wide navigation now belongs to Website Modernization. Plan from `main`; log `docs/logs/blog.md`. Initial Blog release complete and merged branch retired; new implementation branch requires owner approval.
 3. **Knowledge Base Articles** — choose and develop sourced articles from existing topic plans. Plan/review from `main`; log `docs/logs/knowledge_base.md`.
 4. **Local AI Model Recommender** — resume the static VRAM-to-model tool. Historical plan on `docs/linux-calculator-toolkit-plan`; log `docs/logs/model_recommender.md` on `main`.
-5. **Privacy-first Analytics** — research aggregate website usage measurement without an automatic consent popup; retain footer Privacy Settings. Plan from `main`; log `docs/logs/privacy_analytics.md`. No live changes authorized.
+5. **Privacy-first Analytics** — research aggregate website usage measurement without an automatic consent popup; retain footer Privacy Settings. Plan from `main`; log `docs/logs/privacy_analytics.md`. December 7 migration published; merged branch retired. No further live changes authorized.
 6. **Continuity Product** — basic downloadable continuity package; planning only. Plan from `main`; log `docs/logs/continuity_product.md`.
 7. **Website Modernization** — Deloitte-inspired navigation, customer-centered homepage and product-page planning; plan from `main`; log `docs/logs/website_modernization.md`.
 
