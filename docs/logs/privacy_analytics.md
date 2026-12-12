@@ -25,6 +25,8 @@ Measure aggregate website usage without collecting personal profiles or interrup
 - Dec 7: PR #1 merged to main at aad67c60f6cd65db9ffc65618498c3769b813a4d. Prior session reported seven simulated consent cases passed and live US browser showed no popup, active Cloudflare beacon, footer Privacy Settings, no GA4. International browser checks not performed.
 - Dec 7 closeout: Cloudflare manual RUM site configuration matched tensaengineering.dev; GraphQL siteTag-filtered query returned count 1 for requestHost tensaengineering.dev (00:00–21:35 UTC Dec 7). Not proof of independent readership. Weekly TENSA Weekly Analytics task updated successfully from GA4 to Cloudflare, schedule unchanged Monday 08:00 ET; first new run due Dec 14.
 
+- December 12: owner terminal confirmed deletion of merged remote `feature/cloudflare-web-analytics-20261207`; GitHub comparison showed zero unique commits and 18 behind main. Local main clean and synchronized at ab9b9b2 before documentation housekeeping.
+
 ## Decisions in force
 - Prioritize aggregate page usage, popular articles, referral sources and traffic trends; no individual profiles, advertising, remarketing, fingerprinting or unnecessary personal information.
 - Desired experience: no automatic consent popup; keep footer Privacy Settings accessible. Do not auto-enable existing GA4 or equate absence of cookies with lawful or anonymous processing.
@@ -33,7 +35,7 @@ Measure aggregate website usage without collecting personal profiles or interrup
 - Keep GA4 and Search Console historical evidence; do not delete property/history or alter existing consent until approved migration. Owner approved Cloudflare migration Dec 7; retain historical GA4 data and validate replacement before switching reporting.
 
 ## Next
-- Branch main; remote merge aad67c6 verified before this documentation save. Local main last verified clean/synchronized at 8358820 Dec 5; current local state/uncommitted files unknown. Pull before local edits.
+- Branch main; remote merge aad67c6 preserved and completed feature branch retired. Local main verified clean/synchronized at ab9b9b2 December 12 before documentation housekeeping. Pull subsequent documentation commits before local edits.
 - Check first scheduled Cloudflare report Dec 14; verify supported page/referral/visit metrics, report missing data honestly and distinguish page loads from unique users. Preserve GA4 and GSC history; no cross-provider trend equivalence.
 - International privacy review: Australia/NZ priority, then Canada (Quebec), Japan, Singapore and others; retain US-only exemption and fail-closed behavior until further approved evidence. Review US applicable requirements too. No new permission or DNS changes authorized.
 - Owner visual check and real international browser validation remain optional follow-up evidence; do not claim universal compliance.
@@ -47,4 +49,4 @@ Measure aggregate website usage without collecting personal profiles or interrup
 - `index.html`
 
 ## Closeout updates
-December 3: owner opened planning lane; existing analytics and public site unchanged. Dec 5 owner session checker for this lane PASS; later documentation commits require local fast-forward when needed. Dec 7 migration published; live collection and site-specific API confirmed; weekly report reconfigured; first scheduled run and broader privacy review remain open.
+December 3: owner opened planning lane; existing analytics and public site unchanged. Dec 5 owner session checker for this lane PASS; later documentation commits require local fast-forward when needed. Dec 7 migration published; live collection and site-specific API confirmed; weekly report reconfigured; first scheduled run and broader privacy review remain open. December 12: merged feature branch retired; no analytics configuration changes.
