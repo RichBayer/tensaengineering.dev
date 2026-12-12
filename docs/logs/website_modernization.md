@@ -9,7 +9,7 @@ Build a customer-centered, responsive TENSA website with organized navigation an
 | W1: direction and planning scope | PASS | December 11 direction approved; December 12 owner authorized local navigation, homepage and commercial prototypes |
 | W2: current-site audit and proposed information architecture | PASS | December 12 source audit of homepage, Blog, Knowledge Base and Projects; desktop/390px owner screenshots and customer-centered direction reviewed; not a complete desktop audit of every page |
 | W3: responsive prototype and owner review | PASS | December 12 all three local recovery commits and owner design acceptance; representative desktop/390px browser evidence; seven commercial checks owner-confirmed |
-| W4: regression validation and release | OPEN | Milestone static/HTTP tests passed; final integrated release, accessibility, product readiness, documentation/SEO reconciliation and publication approval outstanding |
+| W4: regression validation and release | PASS | Release 58e4452 pushed to main; integrated checks passed; owner confirmed live homepage, catalog and product page December 12. Full accessibility/cross-browser certification not performed. |
 
 ## Last session
 - December 3 Blog closeout established Deloitte Insights as interaction/IA reference, not branding to copy. December 12 source audit identified wrapping flat header, oversized technical hero, redundant logo and excess whitespace. Preserve useful existing content and routes.
@@ -29,10 +29,9 @@ Build a customer-centered, responsive TENSA website with organized navigation an
 - Marketing assignments unchanged; no outreach authorized. Public website repository is not a place for proprietary paid deliverables or private project material.
 
 ## Next
-- Context refresh, not closure: prioritize Continuity Product workstream from its main-owned log and resume instructions. Define target beginner/intermediate customer, outcome, minimal package/install path and fresh-session acceptance example; inspect existing continuity methodology read-only when authorized, validate demand/alternatives, and seek approval for package implementation. Do not repeat website design or parked-product research. Product implementation remains unapproved.
-- When returning to Website Modernization, verify local feature/website-modernization HEAD 9f22fb85fd901d34b9dfab38d5db688501075aa0 and clean status on Legion, fetch origin, use authoritative main log and local-only continuity check if required; never push merely to satisfy checker. Main log save advances origin/main; reconcile before release without losing local work. No need to switch branches or merge at every save.
-- Coordinate actual package contents, compatibility, tested outcomes, real demo/captions, approved pricing, checkout/delivery, licensing/refunds/tax/support and release readiness with Continuity Product. Replace in-development notices only when substantiated; no payment integration or expense without approval.
-- Before release: final integrated link/asset/anchor and responsive/keyboard/accessibility regression including external links, CSS background URLs/srcset, focus restoration, representative browser checks and privacy/analytics behavior as applicable. Existing checks are milestone evidence, not full release certification. Reconcile page inventory, source map, IA/link strategy, branding record (homepage hero logo retired) and sitemap/indexing only for changed owned facts; review metadata/schema and noindex removal when ready. Obtain explicit publication approval, then verify Pages/live evidence. Do not repeat initial Blog launch or indexing requests.
+- Main owns the published redesign. Release checkpoint 58e4452; owner terminal confirmed clean synchronized main before closeout.
+- Redesign milestone complete. Do not repeat implementation or release validation without a concrete defect.
+- Await owner selection of future website improvements. Commercial product readiness belongs to Continuity Product; engineering remains in its private repository. Retain in-development notices and noindex until commercial release is approved.
 
 ## Read before working
 - `docs/logs/continuity_product.md`
@@ -43,4 +42,4 @@ Build a customer-centered, responsive TENSA website with organized navigation an
 - `styles.css`
 
 ## Closeout updates
-December 11: lane established. December 12: navigation, homepage and commercial prototypes accepted and committed locally; clean Legion checkpoint 9f22fb8; local-only session check PASS. Owner requested fresh-thread handoff to prioritize first commercial package. W4 remains OPEN; main-owned log only updated, no feature files, other logs, menu or public content changed. Local commits evidenced by owner terminal output, not independently fetched from GitHub.
+December 12: redesign published at 58e4452. Integrated validation: 36 HTML pages, 1,984 local references, 74 unique HTTP requests, four stylesheets, 27 external URLs returning HTTP 200, zero errors. Seven final browser checks passed. Owner screenshots confirmed live homepage and both product pages. Pages workflow result not independently retrieved; live delivery confirmed by owner. Product pages remain noindex and in development; sitemap unchanged. All four gates PASS. Modernization milestone complete; lane retained for future owner-directed improvements. No product launch or other workstream changes.
