@@ -53,12 +53,72 @@
   <link rel="apple-touch-icon" href="../assets/images/branding/tensa/apple-touch-icon.png" />
   <link rel="stylesheet" href="../styles.css" />
   <script defer src="../assets/js/analytics.js"></script>
+  <script defer src="../assets/js/site-navigation.js"></script>
 </head>
 
 <body>
   <div class="site-bg"></div>
 
-  <header class="site-header">
+  <header class="site-header site-header--modern">
+    <details class="modern-menu" id="tensa-menu">
+      <summary class="modern-menu-toggle" aria-label="Site menu">
+        <svg class="menu-icon" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M3 6h18M3 12h18M3 18h18" />
+        </svg>
+        <svg class="close-icon" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="m6 6 12 12M18 6 6 18" />
+        </svg>
+        <span>Menu</span>
+      </summary>
+      <nav class="modern-nav-panel" aria-label="Primary navigation">
+        <a class="modern-nav-home" href="../index.html">Home</a>
+        <details class="modern-nav-group">
+          <summary>Products</summary>
+          <p class="modern-nav-note">Product catalog in development.</p>
+        </details>
+        <details class="modern-nav-group">
+          <summary>Engineering Projects</summary>
+          <ul>
+            <li><a href="../projects/">All projects</a></li>
+            <li><a href="../projects/neurocore.html">NeuroCore</a></li>
+            <li><a href="../projects/argus-acli.html">Argus ACLI</a></li>
+            <li><a href="../projects/argus-lab.html">Argus Lab</a></li>
+            <li><a href="../projects/driveline.html">TENSA Driveline</a></li>
+          </ul>
+        </details>
+        <details class="modern-nav-group">
+          <summary>Knowledge Base</summary>
+          <ul>
+            <li><a href="../knowledge-base/" aria-current="page">All topics</a></li>
+            <li><a href="../knowledge-base/ai-operations/">AI Operations</a></li>
+            <li><a href="../knowledge-base/persistent-ai-memory/">Persistent AI Memory</a></li>
+            <li><a href="../knowledge-base/controlled-ai-systems/">Controlled AI Systems</a></li>
+            <li><a href="../knowledge-base/local-first-ai/">Local-First AI</a></li>
+            <li><a href="../knowledge-base/safe-tool-interaction/">Safe Tool Interaction</a></li>
+            <li><a href="../knowledge-base/linux-diagnostics/">Linux Diagnostics</a></li>
+            <li><a href="../knowledge-base/troubleshooting-training/">Troubleshooting Training</a></li>
+            <li><a href="../knowledge-base/neurocore-architecture/">NeuroCore Architecture</a></li>
+            <li><a href="../knowledge-base/#driveline-engineering-series">Driveline Engineering</a></li>
+            <li><a href="../glossary/">Glossary</a></li>
+          </ul>
+        </details>
+        <details class="modern-nav-group">
+          <summary>Blog</summary>
+          <ul>
+            <li><a href="../blog/">All articles</a></li>
+            <li><a href="../blog/ai-coding/">AI Coding</a></li>
+          </ul>
+        </details>
+        <details class="modern-nav-group">
+          <summary>About TENSA</summary>
+          <ul>
+            <li><a href="../about.html">About us</a></li>
+            <li><a href="../story/">Our story</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+          </ul>
+        </details>
+      </nav>
+    </details>
     <a class="brand" href="../index.html" aria-label="TENSA Engineering home">
       <img
         src="../assets/images/branding/tensa/tensa-horizontal-header-transparent.png"
@@ -66,16 +126,6 @@
         class="brand-logo"
       />
     </a>
-
-    <nav class="site-nav" aria-label="Primary navigation">
-      <a href="../index.html">Home</a>
-      <a href="../projects/">Projects</a>
-      <a href="../knowledge-base/" class="active">Knowledge Base</a>
-      <a href="../glossary/">Glossary</a>
-      <a href="../story/">Story</a>
-      <a href="../about.html">About</a>
-      <a href="../blog/">Blog</a>
-    </nav>
   </header>
 
   <main>
