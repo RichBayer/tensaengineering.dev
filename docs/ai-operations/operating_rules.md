@@ -8,7 +8,7 @@ Planning docs own their subject. They do not set the workflow. Where a planning 
 
 1. Read the note, `docs/ai-operations/tensa_website_resume_prompt.md`.
 2. Read these rules, then choose the named lane from the active-path menu (ask only when unclear).
-3. Read the selected lane log on `main`: `docs/logs/website_seo.md`, `docs/logs/blog.md`, `docs/logs/knowledge_base.md`, `docs/logs/model_recommender.md`, `docs/logs/privacy_analytics.md`, `docs/logs/continuity_product.md`, or `docs/logs/website_modernization.md`, including its gates, next action and sources.
+3. Read the selected lane log on `main`: `docs/logs/website_seo.md`, `docs/logs/blog.md`, `docs/logs/knowledge_base.md`, `docs/logs/model_recommender.md`, `docs/logs/privacy_analytics.md`, `docs/logs/continuity_product.md`, `docs/logs/website_modernization.md`, or `docs/logs/website_assistant.md`, including its gates, next action and sources.
 4. Read only the selected sources and page-specific documents actually required. For Blog, the three `blog_*` strategy/experience/engagement files and shared source, SEO, style and inventory docs are authoritative on `main`. The initial release branch was merged and retired December 12.
 5. Use current GitHub branch and file evidence for connector work; no mandatory local-state verification. Reconcile known conflicting local work before changing affected files.
 
