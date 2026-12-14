@@ -23,7 +23,7 @@ What keeps the site on course. The full version is owned by `docs/planning/websi
 
 ## Resume
 
-Read `docs/ai-operations/tensa_website_resume_prompt.md`. It names eight lanes: Website SEO, Blog, Knowledge Base Articles, Local AI Model Recommender, Privacy-first Analytics, Continuity Product, Website Modernization, and Website Assistant. Then read `docs/ai-operations/operating_rules.md` and the selected V2 work log in `docs/logs/` (`website_seo.md`, `blog.md`, `knowledge_base.md`, `model_recommender.md`, `privacy_analytics.md`, `continuity_product.md`, `website_modernization.md`, or `website_assistant.md`). The log lists the task-specific sources to load; follow its references and the content-routing rules, not a whole-repo crawl.
+Read `docs/ai-operations/tensa_website_resume_prompt.md`. It names nine lanes: Website SEO, Blog, Knowledge Base Articles, Local AI Model Recommender, Privacy-first Analytics, Continuity Product, Website Modernization, Website Assistant, and Commercial Product Development. Then read `docs/ai-operations/operating_rules.md` and the selected V2 work log in `docs/logs/` (`website_seo.md`, `blog.md`, `knowledge_base.md`, `model_recommender.md`, `privacy_analytics.md`, `continuity_product.md`, `website_modernization.md`, `website_assistant.md`, or `commercial_product_development.md`). The log lists the task-specific sources to load; follow its references and the content-routing rules, not a whole-repo crawl.
 
 ## Where things are tracked
 
@@ -32,7 +32,7 @@ Read `docs/ai-operations/tensa_website_resume_prompt.md`. It names eight lanes: 
 - What each planning doc owns: `docs/planning/documentation_strategy.md`
 - Branding, deployment facts and open decisions: `docs/website_state.md`
 - What each top-level directory is for: `docs/infrastructure/tensa_repository_map.txt`
-- V2 evidence, decisions and next steps: the eight lane logs in `docs/logs/` (active menu controls which lane to load)
+- V2 evidence, decisions and next steps: the nine lane logs in `docs/logs/` (active menu controls which lane to load)
 - Business email configuration and operational checks: `docs/operations/business_email.md`
 - Local state / continuity check: `scripts/session_check.py`, used as instructed by the operating rules
 - The Claude prose-polish pass: `docs/ai-operations/claude/claude_website_polish_resume_prompt.md`, loaded only for a polish pass
