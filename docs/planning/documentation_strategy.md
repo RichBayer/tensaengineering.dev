@@ -108,6 +108,7 @@ The current core documentation set is:
     docs/planning/page_inventory.md
     docs/planning/internal_linking_strategy.md
     docs/planning/documentation_strategy.md
+    docs/planning/product_development_roadmap_20261214.md
     docs/planning/glossary_strategy.md
     docs/planning/content_style_guide.md
     docs/planning/knowledge_base_article_template.md
@@ -135,7 +136,7 @@ This is the first file a fresh session reads. It lives on `main`.
 It should include:
 
 - the date it was last updated
-- the two open lanes (website SEO and Blog) and their work-log pointers
+- the current open lanes and their work-log pointers
 - each lane's working branch
 - parked lanes and source pointers
 
@@ -890,6 +891,12 @@ Technical search discoverability belongs in:
 
 ---
 
+### docs/planning/product_development_roadmap_20261214.md
+
+Primary role: commercial product portfolio, candidate selection, feasibility priorities and cross-project ownership. The Commercial Product Development work log owns current gates and next actions; Continuity Product retains Starter scope, Doctrine owns execution methodology, and product repositories own implementation. Update when portfolio evidence or selection changes. No implementation authority or public content.
+
+---
+
 ## Future Planning Docs
 
 The following docs are recommended future additions.
@@ -1063,6 +1070,7 @@ The current documentation set is:
     docs/planning/page_inventory.md
     docs/planning/internal_linking_strategy.md
     docs/planning/documentation_strategy.md
+    docs/planning/product_development_roadmap_20261214.md
     docs/planning/glossary_strategy.md
     docs/planning/content_style_guide.md
     docs/planning/knowledge_base_article_template.md
