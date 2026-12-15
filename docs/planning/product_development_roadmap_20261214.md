@@ -42,6 +42,54 @@ The Products catalog should communicate a simple proposition: **Learn, create an
 
 A later homepage/landing-page modernization should make this broader company purpose clear publicly, with continuity-based products and free education as primary discovery paths and engineering projects as proof, research and future opportunities. This is a future website positioning task, not a live homepage edit. Preserve existing project explanations and the separate Starter commercial landing and Website Assistant lanes. Actual public HTML changes require local preview, validation and owner release approval under the website rules.
 
+## December 15 discovery — competitors, collaborators and editorial growth
+
+Qualitative discovery, not verified market share, search volume, traffic, backlinks, audience size, buyer demand or partnership interest. Public URLs below are research starting points observed during the December 15 discussion; refresh availability and current details before action. No outreach, account changes, submissions or purchases made. Owner sees wider applied-AI categories as potentially more engaging and less dependent on the crowded AI-coding market; that is a growth hypothesis to measure, not a traffic forecast.
+
+### Business models to study
+
+| Organization | Relevant model / question | Public reference |
+| --- | --- | --- |
+| AI Advantage | Broad practical AI education, guided implementation and paid programs; Tony Robbins and Dean Graziosi with Igor Pogany as head of AI education | https://aiadvantage.com/about/ |
+| God of Prompt | Digital AI workflow/toolkit packaging, bundles and context education; compare against evidence-backed continuity and teaching | https://godofprompt.ai/ |
+| Complete AI Training | Profession-specific educational paths; study audience segmentation | https://completeaitraining.com/ |
+| Daru Academy | Project-based learning across everyday and business use; study practical outcome-led lessons | https://darunews.com/en/academy/ |
+| Every | Especially relevant business-model analogue: experiment with AI, publish discoveries, develop products, monetize audience; study rather than copy subscription/staff model | https://every.to/on-every/every-s-master-plan and https://every.to/on-every/every-s-master-plan-part-ii |
+
+### Potential relationships, not approved outreach
+
+| Candidate | Possible shared interest | Public starting point |
+| --- | --- | --- |
+| Patrick Zgambo | Practical multidisciplinary AI projects, verification and multi-agent workflows | https://patrickz.ai/ |
+| The AI Lifestyle | Experimental AI projects, making and robotics | https://theailifestyle.com/ |
+| Kevin Tofel / AI for Everyone | Learning AI, local models, personal robotics | https://kevinctofel.beehiiv.com/p/ai-for-everyone-explained |
+| Beginners in AI | Accessible education for nontechnical users; continuity demonstrations | https://beginnersinai.org/contact/ |
+| Ethan Mollick / One Useful Thing | Human agency, AI education and evidence-led experiments; longer-term opportunity | https://www.oneusefulthing.org/ |
+| Teaching Tech | Beginner CAD, fabrication and robotics education | https://teachingtechyt.github.io/ |
+| CNC Kitchen | Reproducible maker experiments and engineering evidence | https://www.cnckitchen.com/ |
+| DroneBot Workshop | Electronics and robotics learning | https://dronebotworkshop.com/ |
+| DraftID | AI/CAD/fabrication workflows | https://www.youtube.com/channel/UCyXNOEUvnohS4yCWzHwQCEg |
+| CAD Intentions | CAD learning and design | https://cadintentions.com/ |
+| LightBurn community | Laser workflow learning, workshop demonstrations | https://forum.lightburnsoftware.com/ |
+| Snapmaker community | Beginner design and printing journey, project sharing | https://forum.snapmaker.com/ |
+| TrailForge / Print to Profit | Peer experiment in AI-assisted printing business, posted December 14; verify current thread before any engagement | https://forum.snapmaker.com/t/print-to-profit-the-trailforge-2027-experiment/44948 |
+
+Initial qualitative relationship shortlist: Patrick Zgambo, The AI Lifestyle, Kevin Tofel, Beginners in AI, Snapmaker peers. Every is a business-model study priority. Confirm activity, identities, contact paths, overlap, community rules, relevance and mutual benefit before any outreach. Do not infer willingness to collaborate or use follower counts as a substitute for fit.
+
+### Editorial and backlink opportunities
+
+Hackaday (https://hackaday.com/submit-a-tip/), Make (https://makezine.com/get-involved/), All3DP editor route (https://all3dp.com/authors/matthew-mensley/), Instructables (https://www.instructables.com/) and relevant educators/community publishers are candidate destinations for original experiments, tutorials, useful resources and editorial stories. Seek editorially earned links and genuine collaboration, not reciprocal-link schemes, bulk automated replies, paid links or manufactured articles. Check current submission and community rules. Google spam guidance: https://developers.google.com/search/docs/essentials/spam-policies.
+
+Time-sensitive opportunities reported in the December 15 research: Snapmaker Innovation Fund Phase 2 (deadline reported Dec 24 2026 23:59 UTC, https://forum.snapmaker.com/t/read-first-about-the-innovation-fund-phase-2-project-submission-category/43732/) and U1 Story Awards (deadline reported Jan 11 2027 23:59 UTC, https://www.snapmaker.com/200k-u1-3d-printers-milestone). Recheck eligibility, dates, prizes, entry terms, ownership and workload before any decision. Story documentation may be more realistic than a technical innovation submission for a beginner. Neither entry is authorized or promised; do not divert current product work to chase a deadline.
+
+### Broader website content direction
+
+Organize candidate content around what people want to accomplish, not AI news volume: learning with AI; software development; 3D printing and CAD; robotics and electronics; engineering and making (including laser cutting); Linux and home labs; business and productivity; research and experiments. These are candidate topic clusters, not approved new navigation or simultaneous publishing campaigns. Reuse genuine internal project journeys with owner-approved customer-safe evidence: beginner learning CAD with AI, first AI-designed printed part, mechanical design errors and verification, preserving a long-running project, robotics learning from physical prototypes. Show what succeeded, what failed, what was actually tested and how continuity helped; distinguish design from physical results. Free learning should naturally connect to relevant products without making every article an advertisement. Cross-category audience growth and backlinks are hypotheses; measure qualified visits, engagement, editorial references, customer activation and actual purchases where available.
+
+### Deferred Marketing redesign
+
+Owner explicitly wants a later redesign of TENSA Marketing under this commercial direction, not immediate expansion of the existing team. Previous week's expanded work nearly exhausted weekly usage (owner report; provider, exact measurement and attribution not established here). First resume Marketing's own authorities, review actual usage, runs, outputs and results; then propose a lean prioritization and budget model with bounded research, deduplication, cadence, stop conditions, meaningful outcome measures and owner approvals. Candidate responsibilities: creator and partner discovery, useful relationship building, collaborative experiments, editorial opportunities, evidence-led backlinks, market/customer research across applied-AI topics, turning genuine work into educational material. Prefer fewer high-value assignments over broad recurring surveillance or duplicative specialists. No additional schedules, director orders, outreach, spending or repository changes until owner selects and approves the Marketing redesign. Keep detailed research and ongoing relationship records in Marketing when that work is authorized; website owns public positioning and product priorities.
+
 ## Recovered backlog and evidence — historical December 14 baseline
 
 The historical source is [Continuity Product work log](../logs/continuity_product.md), including the December 11 additions (65932e3, b53ee3c, 07ce095, 2e091bb, 16b35a0, 70196e0). Preserve those records and their qualifications. No new product ideas are introduced here. Illustrative prices are not approved or validated.
